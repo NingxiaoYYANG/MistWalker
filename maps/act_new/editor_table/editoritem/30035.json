@@ -1,0 +1,190 @@
+{
+    "_custom_": true, 
+    "_ref_": 30035, 
+    "attached_442zhbNlEe+l45MMi7EuR3": [
+        3.0, 
+        0.0, 
+        0.0, 
+        0.0, 
+        0.0
+    ], 
+    "attached_NtlOWLNhEe+OQ5MMi7EuR0": [
+        10.0, 
+        0.0, 
+        0.0, 
+        0.0, 
+        0.0
+    ], 
+    "attached_XmmCG5isEe+xOC2hCpG9a3": [
+        60.0, 
+        0.0, 
+        0.0, 
+        0.0, 
+        0.0
+    ], 
+    "attached_ability": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "attached_agility": 0.0, 
+    "attached_critical_chance": 0.0, 
+    "attached_dodge_rate": 0.0, 
+    "attached_hRXt35qBEe+5uVlwdOEeKr": [
+        100.0, 
+        0.0, 
+        0.0, 
+        0.0, 
+        0.0
+    ], 
+    "attached_hit_rate": 0.0, 
+    "attached_hp_max": 0.0, 
+    "attached_hp_rec": 0.0, 
+    "attached_intelligence": 0.0, 
+    "attached_lwnuepqLEe+C9llwdOEeKv": [
+        200.0, 
+        0.0, 
+        0.0, 
+        0.0, 
+        0.0
+    ], 
+    "attached_passive_abilities": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "attached_pene_mag": 0.0, 
+    "attached_pene_phy": 0.0, 
+    "attached_strength": 0.0, 
+    "auto_use": false, 
+    "base_color_mod": 1, 
+    "base_tint_color": {
+        "__tuple__": true, 
+        "items": [
+            255, 
+            255, 
+            255, 
+            0.5
+        ]
+    }, 
+    "body_size": 2.0, 
+    "buy_res_list": [
+        [
+            "official_res_1", 
+            200
+        ]
+    ], 
+    "cd_type": "", 
+    "click_name_pick_up": false, 
+    "compose_list": [
+        [
+            30034, 
+            2
+        ]
+    ], 
+    "cur_charge": 0, 
+    "cur_stack": 1, 
+    "delete_on_discard": false, 
+    "desc": 1819534788, 
+    "description": 1819534788, 
+    "disable_overlapping": false, 
+    "discard_enable": true, 
+    "discard_when_dead": true, 
+    "drop_stay_time": 9999, 
+    "effect_list": [], 
+    "fresnel_color": [
+        242, 
+        156, 
+        80, 
+        1.0
+    ], 
+    "fresnel_emissive_color_strength": 1, 
+    "fresnel_exp": 10, 
+    "hp_max": 100, 
+    "icon": 134231347, 
+    "init_stock": 5, 
+    "item_billboard_type": 1, 
+    "key": 30035, 
+    "kv": {
+        "DMP\u6700\u5927\u5b50\u5f39\u6570": {
+            "annotation": "", 
+            "desc": "", 
+            "etype": 2, 
+            "key": "DMP\u6700\u5927\u5b50\u5f39\u6570", 
+            "prop_cls": "PFloat", 
+            "remark": "", 
+            "show_in_attr": true, 
+            "sort": 1, 
+            "type": 1, 
+            "value": 60.0
+        }, 
+        "key_value": {
+            "annotation": "", 
+            "desc": "", 
+            "etype": 0, 
+            "key": "key_value", 
+            "prop_cls": "PText", 
+            "remark": "", 
+            "show_in_attr": true, 
+            "sort": 0, 
+            "type": 0, 
+            "value": "30035"
+        }
+    }, 
+    "level": 1, 
+    "material_alpha": 0, 
+    "material_change": 0, 
+    "material_color": {
+        "__tuple__": true, 
+        "items": [
+            255, 
+            255, 
+            255
+        ]
+    }, 
+    "material_color_intensity": 0, 
+    "max_stock": 5, 
+    "maximum_charging": 5, 
+    "maximum_stacking": 1, 
+    "model": 207842, 
+    "model_opacity": 1, 
+    "name": -1880092896, 
+    "name_margin": {
+        "__tuple__": true, 
+        "items": [
+            0, 
+            0, 
+            0, 
+            0
+        ]
+    }, 
+    "name_not_occlusion": false, 
+    "precondition_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "preview_name_click_range": false, 
+    "refresh_interval": 1, 
+    "sale_enable": true, 
+    "sell_res_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "sound_event_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "stack_type": 0, 
+    "start_rft": 1, 
+    "suffix": "30035", 
+    "tags": {
+        "__tuple__": true, 
+        "items": [
+            "\u8fdc\u7a0b", 
+            "\u6b66\u5668"
+        ]
+    }, 
+    "uid": "30035", 
+    "use_base_tint_color": true, 
+    "use_consume": 1, 
+    "use_fresnel": true, 
+    "use_virtual_light": false
+}

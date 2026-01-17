@@ -1,0 +1,3836 @@
+{
+    "1024": {}, 
+    "2048": {
+        "1000000039": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }, 
+            "id": 1000000039, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        2, 
+                        4294963505
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -33, 
+                        1689
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000057": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000057, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        3, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        36, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000091": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000091, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -104, 
+                        1401046492
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        109, 
+                        1960295546
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000093": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000093, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -34, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -2, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000094": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000094, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -34, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        37, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000096": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000096, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        39, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        36, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000097": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000097, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        39, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000098": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000098, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -34, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        112, 
+                        2662879724
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000099": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000099, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        3, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -39, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000100": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000100, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        3, 
+                        205989897
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -80, 
+                        761323434
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000101": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000101, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        75, 
+                        816043786
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -2, 
+                        1288490189
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000102": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000102, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -71, 
+                        522296520
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -1, 
+                        1905682096
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000103": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000103, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -71, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        38, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000105": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000105, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -34, 
+                        1049
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        72, 
+                        2117
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000107": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }, 
+            "id": 1000000107, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        41, 
+                        755573977
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -106, 
+                        3553029692
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000108": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000108, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        114, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -12, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000109": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000109, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        76, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        68, 
+                        2705829396
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000110": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000110, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        6, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        108, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000111": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000111, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -142, 
+                        2073379951
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -4, 
+                        758807143
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000112": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000112, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -70, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -41, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000113": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000113, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        6, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        150, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000114": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000114, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -31, 
+                        3221225472
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        150, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000115": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000115, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -38, 
+                        3680591872
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -113, 
+                        3798859776
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000116": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000116, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        3, 
+                        3235004416
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -117, 
+                        3487039488
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000117": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000117, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        39, 
+                        2784854016
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -113, 
+                        2525691904
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000118": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000118, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -110, 
+                        1783169024
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -75, 
+                        717946880
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000119": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000119, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -110, 
+                        3670114304
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -117, 
+                        3487170560
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000120": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000120, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -73, 
+                        951910400
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -115, 
+                        3658153984
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000121": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000121, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        79, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        110, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000122": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000122, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        43, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        150, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000123": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000123, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        80, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        149, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000125": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000125, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -104, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        191, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000126": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000126, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -107, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        39, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000127": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000127, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -143, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        39, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000128": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000128, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -142, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        78, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000130": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000130, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -68, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        150, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000131": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000131, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        76, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -111, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000137": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000137, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -66, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        220, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000138": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000138, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -33, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -156, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000139": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000139, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        44, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -156, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000140": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000140, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        46, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        220, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000146": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000146, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        147, 
+                        1081540608
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        36, 
+                        1320067072
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000147": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000147, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        148, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        75, 
+                        4166118277
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000148": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000148, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        4, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        184, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000149": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000149, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        4, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        219, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000178": {
+            "color": {
+                "__tuple__": true, 
+                "items": [
+                    191, 
+                    155, 
+                    191, 
+                    255
+                ]
+            }, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    69, 
+                    812302336
+                ]
+            }, 
+            "id": 1000000178, 
+            "name": "\u5185\u5708", 
+            "placed_lock": false, 
+            "placed_visibility": false, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -34, 
+                        2147483648
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -33, 
+                        2147483648
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    68, 
+                    1183678464
+                ]
+            }
+        }, 
+        "1000000181": {
+            "color": {
+                "__tuple__": true, 
+                "items": [
+                    13, 
+                    36, 
+                    166, 
+                    255
+                ]
+            }, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    216, 
+                    1606090752
+                ]
+            }, 
+            "id": 1000000181, 
+            "name": "\u4e2d\u5708", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -111, 
+                        3368910848
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -106, 
+                        3338108928
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    221, 
+                    927137792
+                ]
+            }
+        }, 
+        "1000000182": {
+            "color": {
+                "__tuple__": true, 
+                "items": [
+                    13, 
+                    36, 
+                    166, 
+                    255
+                ]
+            }, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -450, 
+                    0
+                ]
+            }, 
+            "id": 1000000182, 
+            "name": "\u5916\u5708", 
+            "placed_lock": false, 
+            "placed_visibility": false, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -225, 
+                        0
+                    ], 
+                    [
+                        -1, 
+                        4294963200
+                    ], 
+                    [
+                        225, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    450, 
+                    0
+                ]
+            }
+        }, 
+        "1000000204": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -128, 
+                    0
+                ]
+            }, 
+            "id": 1000000204, 
+            "name": "Level3", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        118, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -89, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    128, 
+                    0
+                ]
+            }
+        }, 
+        "1000000205": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -128, 
+                    0
+                ]
+            }, 
+            "id": 1000000205, 
+            "name": "Level3", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        118, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        216, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    128, 
+                    0
+                ]
+            }
+        }, 
+        "1000000206": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -128, 
+                    0
+                ]
+            }, 
+            "id": 1000000206, 
+            "name": "Level3", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -243, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        211, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    128, 
+                    0
+                ]
+            }
+        }, 
+        "1000000207": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -128, 
+                    0
+                ]
+            }, 
+            "id": 1000000207, 
+            "name": "Level3", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -243, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -89, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    128, 
+                    0
+                ]
+            }
+        }, 
+        "1000000208": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000208, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -104, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        150, 
+                        2405181686
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000209": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000209, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -110, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -157, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000210": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000210, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -72, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -157, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    33, 
+                    0
+                ]
+            }
+        }, 
+        "1000000213": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000213, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -212, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        74, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000214": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000214, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -210, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -4, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000215": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000215, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -72, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -190, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    33, 
+                    0
+                ]
+            }
+        }, 
+        "1000000216": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -32, 
+                    0
+                ]
+            }, 
+            "id": 1000000216, 
+            "name": "Level1", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -110, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -190, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    32, 
+                    0
+                ]
+            }
+        }, 
+        "1000000217": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000217, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        180, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -12, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000218": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -64, 
+                    0
+                ]
+            }, 
+            "id": 1000000218, 
+            "name": "Level2", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        182, 
+                        0
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        74, 
+                        0
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 7, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    64, 
+                    0
+                ]
+            }
+        }, 
+        "1000000219": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    817135616
+                ]
+            }, 
+            "id": 1000000219, 
+            "name": "\u4e2d\u5708\u672a\u89e3\u95011", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -42, 
+                        3616473088
+                    ], 
+                    [
+                        -1, 
+                        4294963200
+                    ], 
+                    [
+                        39, 
+                        2198536192
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    82, 
+                    2465529856
+                ]
+            }
+        }, 
+        "1000000220": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    84, 
+                    2011250688
+                ]
+            }, 
+            "id": 1000000220, 
+            "name": "\u4e2d\u5708\u672a\u89e3\u95012", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        38, 
+                        2240053248
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -42, 
+                        2783985664
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    3, 
+                    2878570496
+                ]
+            }
+        }, 
+        "1000000221": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3264167936
+                ]
+            }, 
+            "id": 1000000221, 
+            "name": "\u4e2d\u5708\u672a\u89e3\u95013", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -42, 
+                        3111419904
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -45, 
+                        3804282880
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    83, 
+                    1408073728
+                ]
+            }
+        }, 
+        "1000000222": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    84, 
+                    1524236288
+                ]
+            }, 
+            "id": 1000000222, 
+            "name": "\u4e2d\u5708\u672a\u89e3\u95014", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -43, 
+                        2325725184
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -42, 
+                        1565622272
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    3, 
+                    3119718400
+                ]
+            }
+        }, 
+        "1000000223": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    226, 
+                    3997990912
+                ]
+            }, 
+            "id": 1000000223, 
+            "name": "\u5916\u5708\u672a\u89e3\u95011", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        144, 
+                        1702690816
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -113, 
+                        1058406400
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    8, 
+                    2467987456
+                ]
+            }
+        }, 
+        "1000000224": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    7, 
+                    2942664704
+                ]
+            }, 
+            "id": 1000000224, 
+            "name": "\u5916\u5708\u672a\u89e3\u95012", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -152, 
+                        465371136
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        111, 
+                        3870097408
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    304, 
+                    2687434752
+                ]
+            }
+        }, 
+        "1000000226": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    5, 
+                    3913187328
+                ]
+            }, 
+            "id": 1000000226, 
+            "name": "\u5916\u5708\u672a\u89e3\u95013", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -152, 
+                        2118713344
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -117, 
+                        1854504960
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    296, 
+                    4026466304
+                ]
+            }
+        }, 
+        "1000000227": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    228, 
+                    1675853824
+                ]
+            }, 
+            "id": 1000000227, 
+            "name": "\u5916\u5708\u672a\u89e3\u95014", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -155, 
+                        673710080
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -115, 
+                        2041479168
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    8, 
+                    3721363456
+                ]
+            }
+        }
+    }, 
+    "4096": {}, 
+    "8192": {}, 
+    "32768": {
+        "999999999": {
+            "camera_dist": 11.999994373892632, 
+            "far": 1000.0, 
+            "focus_max_dist": 400.0, 
+            "focus_min_dist": 10.0, 
+            "focus_x": 266.9466857910156, 
+            "focus_y": 0.0, 
+            "focus_z": 278.6647644042969, 
+            "fov": 35.0, 
+            "fov_disabled": true, 
+            "id": 999999999, 
+            "is_origin_cam": true, 
+            "is_ortho": false, 
+            "name": "\u521d\u59cb\u955c\u5934", 
+            "ortho_scale": 1.0, 
+            "pitch": 0.23099817219822785, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "roll": 0.0, 
+            "set_camera_conf_realtime": false, 
+            "type": 32768, 
+            "yaw": 0.4176001892589025
+        }
+    }, 
+    "65536": {}, 
+    "131072": {
+        "10000": {
+            "auto_on_terrain": false, 
+            "id": 10000, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.996078431372549, 
+                    0.596078431372549, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 100.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 5.0, 
+            "name": "\u5e8a\u5149\u6e90", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        266, 
+                        532905336
+                    ], 
+                    [
+                        1, 
+                        2147483611
+                    ], 
+                    [
+                        279, 
+                        2502783561
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    -2, 
+                    1843415740
+                ]
+            }
+        }, 
+        "10003": {
+            "auto_on_terrain": false, 
+            "id": 10003, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.0, 
+                    0.396078431372549, 
+                    0.996078431372549
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 200.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 2.0, 
+            "name": "\u7535\u8111\u70b9\u5149\u6e90", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        271, 
+                        2562959360
+                    ], 
+                    [
+                        1, 
+                        2040109491
+                    ], 
+                    [
+                        282, 
+                        1715597312
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10005": {
+            "auto_on_terrain": false, 
+            "id": 10005, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    1.0, 
+                    1.0, 
+                    1.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 200.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 2.0, 
+            "name": "\u67aa\u68b0\u533a\u5149\u6e90", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        268, 
+                        2300111638
+                    ], 
+                    [
+                        1, 
+                        1889785573
+                    ], 
+                    [
+                        284, 
+                        3485508169
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    -2, 
+                    1843415740
+                ]
+            }
+        }, 
+        "10006": {
+            "auto_on_terrain": false, 
+            "id": 10006, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.8509803921568627, 
+                    0.3215686274509804, 
+                    0.01568627450980392
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 100.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 1.5, 
+            "name": "\u70b9\u5149\u6e90", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        268, 
+                        2674021717
+                    ], 
+                    [
+                        0, 
+                        1245540385
+                    ], 
+                    [
+                        281, 
+                        3537728853
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10008": {
+            "auto_on_terrain": false, 
+            "id": 10008, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.0, 
+                    0.996078431372549, 
+                    0.14901960784313725
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 200.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 5.0, 
+            "name": "\u51fa\u53e3\u7eff\u706f", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        267, 
+                        4186733334
+                    ], 
+                    [
+                        1, 
+                        1374389497
+                    ], 
+                    [
+                        275, 
+                        3517801033
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    -2, 
+                    1843415740
+                ]
+            }
+        }, 
+        "10010": {
+            "auto_on_terrain": false, 
+            "id": 10010, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.996078431372549, 
+                    0.36470588235294116, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 20.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 0.8, 
+            "name": "\u4e27\u5c38\u56fe\u9274\u5149\u6e90", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        269, 
+                        3713309952
+                    ], 
+                    [
+                        0, 
+                        2619930180
+                    ], 
+                    [
+                        278, 
+                        1736893440
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10011": {
+            "auto_on_terrain": false, 
+            "id": 10011, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.0, 
+                    0.996078431372549, 
+                    0.8823529411764706
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 10.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 1.0, 
+            "name": "\u533b\u7597\u7bb1", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        265, 
+                        1400359702
+                    ], 
+                    [
+                        0, 
+                        3264175105
+                    ], 
+                    [
+                        279, 
+                        3290530377
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    -2, 
+                    1843415740
+                ]
+            }
+        }, 
+        "10012": {
+            "auto_on_terrain": false, 
+            "id": 10012, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568627450981, 
+                    0.5803921568627451, 
+                    0.996078431372549
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 200.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 1.0, 
+            "name": "\u8fd1\u6218\u5149\u6e90", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        270, 
+                        335227670
+                    ], 
+                    [
+                        1, 
+                        1030792113
+                    ], 
+                    [
+                        277, 
+                        777986633
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    -2, 
+                    1843415740
+                ]
+            }
+        }, 
+        "10014": {
+            "auto_on_terrain": false, 
+            "id": 10014, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.0, 
+                    0.16470588235294117, 
+                    0.996078431372549
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 10.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 1.0, 
+            "name": "\u6536\u97f3\u673a", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        267, 
+                        1580223254
+                    ], 
+                    [
+                        0, 
+                        1675037204
+                    ], 
+                    [
+                        280, 
+                        508371529
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    -2, 
+                    1843415740
+                ]
+            }
+        }
+    }, 
+    "262144": {
+        "10001": {
+            "auto_on_terrain": false, 
+            "id": 10001, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.996078431372549, 
+                    0.8862745098039215, 
+                    0.5843137254901961
+                ]
+            }, 
+            "light_inner_angle": 1.0, 
+            "light_intensity": 100.0, 
+            "light_out_angle": 73.0, 
+            "light_range": 5.0, 
+            "name": "\u805a\u5149\u706f", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    685415932
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        271, 
+                        1043036755
+                    ], 
+                    [
+                        0, 
+                        1411819480
+                    ], 
+                    [
+                        266, 
+                        2317834400
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    1, 
+                    2718255264
+                ]
+            }, 
+            "type": 262144, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    -2, 
+                    1159611265
+                ]
+            }
+        }
+    }, 
+    "1048576": {
+        "10002": {
+            "fog_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.996078431372549, 
+                    0.996078431372549, 
+                    0.996078431372549, 
+                    1.0
+                ]
+            }, 
+            "fog_density": 0.27, 
+            "fog_height": 5.0, 
+            "fog_speed": 1.58, 
+            "id": 10002, 
+            "name": "\u5c40\u90e8\u96fe", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        270, 
+                        331284875
+                    ], 
+                    [
+                        3, 
+                        2141963920
+                    ], 
+                    [
+                        267, 
+                        3895002359
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "scale": {
+                "__tuple__": true, 
+                "items": [
+                    24.28000000002794, 
+                    13.239999999990687, 
+                    18.15999999991618
+                ]
+            }, 
+            "type": 1048576, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }
+    }, 
+    "2097152": {}, 
+    "4194304": {}, 
+    "134217728": {}
+}

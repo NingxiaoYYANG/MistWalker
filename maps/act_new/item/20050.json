@@ -1,0 +1,179 @@
+{
+    "local_variable": {
+        "612397058": {
+            "variable_dict": {}, 
+            "variable_length_dict": {}
+        }, 
+        "1597210626": {
+            "variable_dict": {}, 
+            "variable_length_dict": {}
+        }
+    }, 
+    "trigger_dict": {
+        "612397058": {
+            "action": [
+                [
+                    1649907479, 
+                    "\u4f24\u5bb3\u52a0\u6210", 
+                    612397058, 
+                    "action_type"
+                ], 
+                {
+                    "action_type": "ADD_ATTR", 
+                    "args_list": [
+                        {
+                            "arg_type": 100006, 
+                            "args_list": [], 
+                            "sub_type": "GET_UNIT_FROM_EVENT"
+                        }, 
+                        {
+                            "arg_type": 100300, 
+                            "args_list": [
+                                "ATTR_BASE"
+                            ], 
+                            "sub_type": 1
+                        }, 
+                        {
+                            "arg_type": 100042, 
+                            "args_list": [
+                                "critical_chance"
+                            ], 
+                            "sub_type": 1
+                        }, 
+                        {
+                            "arg_type": 100000, 
+                            "args_list": [
+                                25.0
+                            ], 
+                            "sub_type": 1
+                        }
+                    ], 
+                    "bp": false, 
+                    "element_id": 612397058907528, 
+                    "enable": true
+                }
+            ], 
+            "call_enabled": true, 
+            "condition": [], 
+            "enabled": true, 
+            "event": [
+                {
+                    "args_list": [], 
+                    "element_id": 612397058000002, 
+                    "enable": true, 
+                    "event_type": "ITEM_ADD_TO_PKG_EVENT"
+                }
+            ], 
+            "group_id": 20050, 
+            "p_trigger_id": null, 
+            "trigger_id": 612397058, 
+            "trigger_name": "\u73a9\u5bb6\u83b7\u5f97\u6b64build", 
+            "valid": true, 
+            "var_data": [
+                {}, 
+                {}, 
+                []
+            ]
+        }, 
+        "1597210626": {
+            "action": [
+                {
+                    "action_type": "ADD_ATTR", 
+                    "args_list": [
+                        {
+                            "arg_type": 100006, 
+                            "args_list": [], 
+                            "sub_type": "GET_UNIT_FROM_EVENT"
+                        }, 
+                        {
+                            "arg_type": 100300, 
+                            "args_list": [
+                                "ATTR_BASE"
+                            ], 
+                            "sub_type": 1
+                        }, 
+                        {
+                            "arg_type": 100042, 
+                            "args_list": [
+                                "critical_chance"
+                            ], 
+                            "sub_type": 1
+                        }, 
+                        {
+                            "arg_type": 100000, 
+                            "args_list": [
+                                -25.0
+                            ], 
+                            "sub_type": 1
+                        }
+                    ], 
+                    "bp": false, 
+                    "element_id": 612397058907528, 
+                    "enable": true
+                }
+            ], 
+            "call_enabled": true, 
+            "condition": [], 
+            "enabled": true, 
+            "event": [
+                {
+                    "args_list": [], 
+                    "element_id": 1597210626000099, 
+                    "enable": true, 
+                    "event_type": "ITEM_REMOVE_FROM_PKG_EVENT"
+                }
+            ], 
+            "group_id": 20050, 
+            "p_trigger_id": null, 
+            "trigger_id": 1597210626, 
+            "trigger_name": "\u73a9\u5bb6\u5931\u53bb\u6b64build", 
+            "valid": true, 
+            "var_data": [
+                {}, 
+                {}, 
+                []
+            ]
+        }
+    }, 
+    "trigger_group_info": [
+        {
+            "_trigger_group_": true, 
+            "group": [
+                {
+                    "__tuple__": true, 
+                    "items": [
+                        612397058, 
+                        "\u73a9\u5bb6\u83b7\u5f97\u6b64build"
+                    ]
+                }, 
+                {
+                    "__tuple__": true, 
+                    "items": [
+                        1597210626, 
+                        "\u73a9\u5bb6\u5931\u53bb\u6b64build"
+                    ]
+                }
+            ], 
+            "key": 20050, 
+            "name": "20050"
+        }
+    ], 
+    "trigger_version": "1.2", 
+    "variable_dict": {
+        "DYNAMIC_TRIGGER_INSTANCE": {
+            "\u8fd1\u6218": 0
+        }
+    }, 
+    "variable_group_info": [
+        {
+            "__tuple__": true, 
+            "items": [
+                "\u8fd1\u6218", 
+                "\u8fd1\u6218"
+            ]
+        }
+    ], 
+    "variable_length_dict": {
+        "\u8fd1\u6218": 0
+    }
+}

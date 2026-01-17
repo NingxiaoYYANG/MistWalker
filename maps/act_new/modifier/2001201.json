@@ -1,0 +1,95 @@
+{
+    "local_variable": {
+        "675803138": {
+            "variable_dict": {}, 
+            "variable_length_dict": {}
+        }, 
+        "1210957825": {
+            "variable_dict": {}, 
+            "variable_length_dict": {}
+        }
+    }, 
+    "trigger_dict": {
+        "675803138": {
+            "action": [], 
+            "call_enabled": true, 
+            "condition": [], 
+            "enabled": true, 
+            "event": [
+                {
+                    "args_list": [], 
+                    "element_id": 675803138000001, 
+                    "enable": true, 
+                    "event_type": "OBTAIN_MODIFIER"
+                }, 
+                {
+                    "args_list": [], 
+                    "element_id": 675803138000004, 
+                    "enable": true, 
+                    "event_type": "MODIFIER_ADDTION"
+                }
+            ], 
+            "group_id": 2001201, 
+            "p_trigger_id": null, 
+            "trigger_id": 675803138, 
+            "trigger_name": "\u65b0\u5efa\u89e6\u53d1\u5668_2", 
+            "valid": true, 
+            "var_data": [
+                {}, 
+                {}, 
+                []
+            ]
+        }, 
+        "1210957825": {
+            "action": [], 
+            "call_enabled": true, 
+            "condition": [], 
+            "enabled": true, 
+            "event": [
+                {
+                    "args_list": [], 
+                    "element_id": 1210957825000043, 
+                    "enable": true, 
+                    "event_type": "LOSS_MODIFIER"
+                }
+            ], 
+            "group_id": 2001201, 
+            "p_trigger_id": null, 
+            "trigger_id": 1210957825, 
+            "trigger_name": "\u65b0\u5efa\u89e6\u53d1\u5668", 
+            "valid": true, 
+            "var_data": [
+                {}, 
+                {}, 
+                []
+            ]
+        }
+    }, 
+    "trigger_group_info": [
+        {
+            "_trigger_group_": true, 
+            "group": [
+                {
+                    "__tuple__": true, 
+                    "items": [
+                        1210957825, 
+                        "\u65b0\u5efa\u89e6\u53d1\u5668"
+                    ]
+                }, 
+                {
+                    "__tuple__": true, 
+                    "items": [
+                        675803138, 
+                        "\u65b0\u5efa\u89e6\u53d1\u5668_2"
+                    ]
+                }
+            ], 
+            "key": 2001201, 
+            "name": "2001201"
+        }
+    ], 
+    "trigger_version": "1.2", 
+    "variable_dict": {}, 
+    "variable_group_info": [], 
+    "variable_length_dict": {}
+}

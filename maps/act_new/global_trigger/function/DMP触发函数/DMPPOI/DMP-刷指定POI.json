@@ -1,0 +1,1015 @@
+{
+    "action": [
+        {
+            "action_type": "LOAD_SUB_SCENE", 
+            "args_list": [
+                {
+                    "arg_type": 100004, 
+                    "args_list": [
+                        {
+                            "arg_type": 100009, 
+                            "args_list": [
+                                [
+                                    "RECTANGLE", 
+                                    "指定区域", 
+                                    "local"
+                                ]
+                            ], 
+                            "sub_type": 7
+                        }
+                    ], 
+                    "sub_type": "RECTANGLE_C_POINT"
+                }, 
+                {
+                    "arg_type": 900002, 
+                    "args_list": [
+                        {
+                            "arg_type": 100011, 
+                            "args_list": [
+                                "9f829f78-0b8f-4218-bfcf-d90fd71a2a14"
+                            ], 
+                            "sub_type": 1
+                        }, 
+                        {
+                            "arg_type": 100002, 
+                            "args_list": [
+                                {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        "INTEGER", 
+                                        "关卡值索引", 
+                                        "local"
+                                    ]
+                                }
+                            ], 
+                            "sub_type": 6
+                        }, 
+                        {
+                            "arg_type": 100003, 
+                            "args_list": [
+                                "POItype"
+                            ], 
+                            "sub_type": 1
+                        }
+                    ], 
+                    "sub_type": "GET_MAP_TABLE_VAR_ND"
+                }, 
+                {
+                    "arg_type": 100001, 
+                    "args_list": [
+                        true
+                    ], 
+                    "sub_type": 1
+                }, 
+                {
+                    "arg_type": 100001, 
+                    "args_list": [
+                        true
+                    ], 
+                    "sub_type": 1
+                }, 
+                {
+                    "arg_type": 100001, 
+                    "args_list": [
+                        true
+                    ], 
+                    "sub_type": 1
+                }, 
+                {
+                    "arg_type": 100001, 
+                    "args_list": [
+                        true
+                    ], 
+                    "sub_type": 1
+                }, 
+                {
+                    "arg_type": 100001, 
+                    "args_list": [
+                        true
+                    ], 
+                    "sub_type": 1
+                }, 
+                {
+                    "arg_type": 100001, 
+                    "args_list": [
+                        true
+                    ], 
+                    "sub_type": 1
+                }, 
+                {
+                    "arg_type": 100001, 
+                    "args_list": [
+                        true
+                    ], 
+                    "sub_type": 1
+                }
+            ], 
+            "bp": false, 
+            "element_id": 1287090202975652, 
+            "enable": true, 
+            "op_arg": [
+                null
+            ], 
+            "op_arg_enable": [
+                false
+            ]
+        }, 
+        {
+            "action_type": "SWITCH", 
+            "args_list": [
+                {
+                    "arg_type": 100002, 
+                    "args_list": [
+                        {
+                            "__tuple__": true, 
+                            "items": [
+                                "INTEGER", 
+                                "关卡值索引", 
+                                "local"
+                            ]
+                        }
+                    ], 
+                    "sub_type": 6
+                }, 
+                {
+                    "arg_type": 100022, 
+                    "args_list": [
+                        [
+                            1412146904, 
+                            "POI001逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        1
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "ed518486-526a-410d-ad7b-109a593fc203"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000183, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000184, 
+                            "enable": true
+                        }, 
+                        [
+                            1392840423, 
+                            "POI002逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        2
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "df8344e3-6cb6-4c50-8b78-c4af9fd27129"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000185, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000186, 
+                            "enable": true
+                        }, 
+                        [
+                            1846007022, 
+                            "POI003逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        3
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "9ee8f57c-3457-4ba6-84e3-931cc6e1d2c8"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000187, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000188, 
+                            "enable": true
+                        }, 
+                        [
+                            2077425333, 
+                            "POI004逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        4
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "f9b46400-231c-4114-8bc0-0c4ba2f0f0d7"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000189, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000190, 
+                            "enable": true
+                        }, 
+                        [
+                            1026978467, 
+                            "POI005逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        5
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "f63d2184-75cc-45e3-a535-c1ef3ea97b04"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000191, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000192, 
+                            "enable": true
+                        }, 
+                        [
+                            1719085401, 
+                            "POI006逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        6
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "cf8c9009-0384-4003-8ecb-a11f3ea083bd"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000193, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000194, 
+                            "enable": true
+                        }, 
+                        [
+                            1051846649, 
+                            "POI007逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        7
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "60a02507-85cc-42ba-a6c9-a44b11bab113"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000195, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000196, 
+                            "enable": true
+                        }, 
+                        [
+                            1712867481, 
+                            "POI008逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        8
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "43295ffb-2c28-4b44-8926-c906c290acd4"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000197, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000198, 
+                            "enable": true
+                        }, 
+                        [
+                            1509821210, 
+                            "POI009逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        9
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "33bfb83c-6cb8-49c3-bc02-233d4f29a514"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000199, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000200, 
+                            "enable": true
+                        }, 
+                        [
+                            1939771716, 
+                            "POI010逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        10
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "366e0984-9e9b-42fe-ad21-67eb69ecf53c"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000201, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000202, 
+                            "enable": true
+                        }, 
+                        [
+                            1518941064, 
+                            "POI011逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        11
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "60a02507-85cc-42ba-a6c9-a44b11bab113"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777000203, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777000204, 
+                            "enable": true
+                        }, 
+                        [
+                            1718471051, 
+                            "POI012逻辑", 
+                            1113542777, 
+                            "action_type"
+                        ], 
+                        {
+                            "action_type": "CASE", 
+                            "args_list": [
+                                {
+                                    "arg_type": 100002, 
+                                    "args_list": [
+                                        12
+                                    ], 
+                                    "sub_type": 1
+                                }, 
+                                {
+                                    "arg_type": 100022, 
+                                    "args_list": [
+                                        {
+                                            "action_type": "CALL_TRIGGER_FUNC", 
+                                            "args_list": [
+                                                {
+                                                    "arg_type": 100177, 
+                                                    "args_list": [
+                                                        {
+                                                            "arg_type": 100011, 
+                                                            "args_list": [
+                                                                "793835d3-7a44-45a6-932d-eccb123da0d7"
+                                                            ], 
+                                                            "sub_type": 1
+                                                        }, 
+                                                        {
+                                                            "arg_type": 100009, 
+                                                            "args_list": [
+                                                                [
+                                                                    "RECTANGLE", 
+                                                                    "指定区域", 
+                                                                    "local"
+                                                                ]
+                                                            ], 
+                                                            "sub_type": 7
+                                                        }
+                                                    ], 
+                                                    "op_arg": [
+                                                        null
+                                                    ], 
+                                                    "op_arg_enable": [
+                                                        false
+                                                    ], 
+                                                    "sub_type": "3677c2b7955011efa7bfada425a01c36"
+                                                }
+                                            ], 
+                                            "bp": false, 
+                                            "call_rt_arg_idxes": [], 
+                                            "element_id": 1113542777978489, 
+                                            "enable": true
+                                        }
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "bp": false, 
+                            "element_id": 1113542777978472, 
+                            "enable": true
+                        }
+                    ], 
+                    "sub_type": 1
+                }
+            ], 
+            "bp": false, 
+            "element_id": 1287090202974296, 
+            "enable": true
+        }
+    ], 
+    "call_enabled": true, 
+    "condition": [], 
+    "enabled": true, 
+    "event": [], 
+    "func_category": "t_function", 
+    "func_comment": "", 
+    "func_des": "函数描述{指定区域}{关卡值索引}", 
+    "func_id": "3f0781e6b37911efbed3930c8bb12e47", 
+    "func_name": "DMP-刷指定POI", 
+    "func_param_list": [
+        {
+            "__tuple__": true, 
+            "items": [
+                "指定区域", 
+                true
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "关卡值索引", 
+                true
+            ]
+        }
+    ], 
+    "group_id": "Dz7kmLNUEe+6O5MMi7EuR8", 
+    "is_func": true, 
+    "is_official_func": false, 
+    "p_trigger_id": null, 
+    "trigger_id": 1113542777, 
+    "trigger_name": "DMP-刷指定POI", 
+    "valid": true, 
+    "var_data": [
+        {
+            "FLOAT": {
+                "修正后x点": 0.0, 
+                "修正后y点": 0.0, 
+                "区域中心x点": 0.0, 
+                "区域中心y点": 0.0
+            }, 
+            "INTEGER": {
+                "currIndex": 0, 
+                "x余": 0, 
+                "y余": 0, 
+                "关卡值索引": 0, 
+                "随机结果": 1
+            }, 
+            "MAP": {}, 
+            "RECTANGLE": {
+                "指定区域": 0
+            }
+        }, 
+        {
+            "currIndex": 0, 
+            "x余": 0, 
+            "y余": 0, 
+            "修正后x点": 0, 
+            "修正后y点": 0, 
+            "关卡值索引": 0, 
+            "区域中心x点": 0, 
+            "区域中心y点": 0, 
+            "指定区域": 0, 
+            "随机结果": 0
+        }, 
+        [
+            "currIndex", 
+            "随机结果", 
+            "指定区域", 
+            "关卡值索引", 
+            "x余", 
+            "y余", 
+            "修正后x点", 
+            "修正后y点", 
+            "区域中心x点", 
+            "区域中心y点"
+        ]
+    ]
+}

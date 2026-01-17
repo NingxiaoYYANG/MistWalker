@@ -1,0 +1,656 @@
+{
+    "data": {
+        "adapter_option": [
+            false, 
+            false, 
+            false, 
+            false, 
+            0, 
+            0, 
+            0, 
+            0
+        ], 
+        "anchor": {
+            "__tuple__": true, 
+            "items": [
+                0.5, 
+                0.5
+            ]
+        }, 
+        "can_drag": false, 
+        "children": [
+            {
+                "adapter_option": [
+                    true, 
+                    true, 
+                    true, 
+                    true, 
+                    0.0, 
+                    0.0, 
+                    0.0, 
+                    0.0
+                ], 
+                "anchor": {
+                    "__tuple__": true, 
+                    "items": [
+                        0.5, 
+                        0.5
+                    ]
+                }, 
+                "can_drag": false, 
+                "children": [
+                    {
+                        "adapter_option": [
+                            true, 
+                            true, 
+                            true, 
+                            true, 
+                            0.0, 
+                            0.0, 
+                            0.0, 
+                            0.0
+                        ], 
+                        "anchor": {
+                            "__tuple__": true, 
+                            "items": [
+                                0.5, 
+                                0.5
+                            ]
+                        }, 
+                        "can_drag": false, 
+                        "cap_insets": {
+                            "__tuple__": true, 
+                            "items": [
+                                44.0, 
+                                42.0, 
+                                44.0, 
+                                42.0
+                            ]
+                        }, 
+                        "children": [], 
+                        "color": [
+                            255, 
+                            255, 
+                            255, 
+                            255
+                        ], 
+                        "comp_type": "Image", 
+                        "event_list": [], 
+                        "hover_child": "", 
+                        "image": 134234251, 
+                        "is_scale9_enable": false, 
+                        "name": "\u6247\u5f62\u56fe\u7247", 
+                        "opacity": 0.4, 
+                        "open_adapter": false, 
+                        "pos_data": {
+                            "__tuple__": true, 
+                            "items": [
+                                150.0, 
+                                150.0, 
+                                50.0, 
+                                50.0, 
+                                0, 
+                                0
+                            ]
+                        }, 
+                        "prefab_sub_key": "d5345af5-bb88-49e0-bf3b-ea6a95b6efb7", 
+                        "rotation": 0, 
+                        "scale": {
+                            "__tuple__": true, 
+                            "items": [
+                                1, 
+                                1
+                            ]
+                        }, 
+                        "scene_ui_name": null, 
+                        "size": {
+                            "__tuple__": true, 
+                            "items": [
+                                300.0, 
+                                300.0
+                            ]
+                        }, 
+                        "size_adaptive": false, 
+                        "swallow_touches": false, 
+                        "type": 4, 
+                        "visible": true
+                    }, 
+                    {
+                        "adapter_option": [
+                            true, 
+                            true, 
+                            true, 
+                            true, 
+                            120.0, 
+                            90.0, 
+                            90.0, 
+                            120.0
+                        ], 
+                        "anchor": {
+                            "__tuple__": true, 
+                            "items": [
+                                0.5, 
+                                0.5
+                            ]
+                        }, 
+                        "can_drag": false, 
+                        "can_shift_item_across_units": false, 
+                        "children": [
+                            {
+                                "adapter_option": [
+                                    true, 
+                                    true, 
+                                    true, 
+                                    true, 
+                                    0.0, 
+                                    0.0, 
+                                    0.0, 
+                                    0.0
+                                ], 
+                                "anchor": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        0.5, 
+                                        0.5
+                                    ]
+                                }, 
+                                "can_drag": false, 
+                                "cap_insets": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        -1, 
+                                        -1, 
+                                        0, 
+                                        0
+                                    ]
+                                }, 
+                                "children": [], 
+                                "color": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        255, 
+                                        255, 
+                                        255, 
+                                        255
+                                    ]
+                                }, 
+                                "comp_type": "Image", 
+                                "event_list": [], 
+                                "hover_child": "", 
+                                "image": 120833, 
+                                "is_scale9_enable": false, 
+                                "name": "equip_bg_img", 
+                                "opacity": 0.0, 
+                                "open_adapter": true, 
+                                "pos_data": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        45.0, 
+                                        45.0, 
+                                        50.0, 
+                                        50.0, 
+                                        1, 
+                                        1
+                                    ]
+                                }, 
+                                "prefab_sub_key": "592e651a-4c1a-4a6a-afb1-2276403949c9", 
+                                "rotation": 0, 
+                                "scale": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        1, 
+                                        1
+                                    ]
+                                }, 
+                                "scene_ui_name": null, 
+                                "size": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        90.0, 
+                                        90.0
+                                    ]
+                                }, 
+                                "size_adaptive": false, 
+                                "swallow_touches": false, 
+                                "type": 4, 
+                                "visible": true
+                            }, 
+                            {
+                                "adapter_option": [
+                                    true, 
+                                    true, 
+                                    true, 
+                                    true, 
+                                    0.0, 
+                                    0.0, 
+                                    0.0, 
+                                    0.0
+                                ], 
+                                "anchor": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        0.5, 
+                                        0.5
+                                    ]
+                                }, 
+                                "can_drag": false, 
+                                "cap_insets": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        21.0, 
+                                        21.0, 
+                                        21.0, 
+                                        21.0
+                                    ]
+                                }, 
+                                "children": [], 
+                                "color": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        255, 
+                                        255, 
+                                        255, 
+                                        255
+                                    ]
+                                }, 
+                                "comp_type": "Image", 
+                                "event_list": [], 
+                                "hover_child": "", 
+                                "image": 106484, 
+                                "is_scale9_enable": false, 
+                                "name": "equip_icon_img", 
+                                "opacity": 1.0, 
+                                "open_adapter": true, 
+                                "pos_data": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        45.0, 
+                                        45.0, 
+                                        50.0, 
+                                        50.0, 
+                                        1, 
+                                        1
+                                    ]
+                                }, 
+                                "prefab_sub_key": "ac595f72-58a6-401e-86b8-114c52786f07", 
+                                "rotation": 0, 
+                                "scale": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        1, 
+                                        1
+                                    ]
+                                }, 
+                                "scene_ui_name": null, 
+                                "size": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        90.0, 
+                                        90.0
+                                    ]
+                                }, 
+                                "size_adaptive": false, 
+                                "swallow_touches": false, 
+                                "type": 4, 
+                                "visible": true
+                            }, 
+                            {
+                                "adapter_option": [
+                                    true, 
+                                    true, 
+                                    true, 
+                                    true, 
+                                    53.666666746139526, 
+                                    -0.33333325386047363, 
+                                    30.10470477609634, 
+                                    -20.580895223903653
+                                ], 
+                                "alignment": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        2, 
+                                        0
+                                    ]
+                                }, 
+                                "anchor": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        0.5, 
+                                        0.5
+                                    ]
+                                }, 
+                                "bold": false, 
+                                "border": true, 
+                                "can_drag": false, 
+                                "children": [], 
+                                "comp_type": "TextLabel", 
+                                "event_list": [], 
+                                "font": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        "MSYH", 
+                                        30
+                                    ]
+                                }, 
+                                "font_color": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        255, 
+                                        255, 
+                                        255, 
+                                        255
+                                    ]
+                                }, 
+                                "font_min_size": 15, 
+                                "gradient": false, 
+                                "gradient_bl_color": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        255, 
+                                        255, 
+                                        255, 
+                                        255
+                                    ]
+                                }, 
+                                "gradient_br_color": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        255, 
+                                        255, 
+                                        255, 
+                                        255
+                                    ]
+                                }, 
+                                "gradient_tl_color": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        255, 
+                                        255, 
+                                        255, 
+                                        255
+                                    ]
+                                }, 
+                                "gradient_tr_color": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        255, 
+                                        255, 
+                                        255, 
+                                        255
+                                    ]
+                                }, 
+                                "hover_child": "", 
+                                "italics": false, 
+                                "label_effect": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        false, 
+                                        false, 
+                                        false, 
+                                        false, 
+                                        true, 
+                                        false
+                                    ]
+                                }, 
+                                "line_space": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        0, 
+                                        0
+                                    ]
+                                }, 
+                                "name": "equip_stack_label", 
+                                "opacity": 1.0, 
+                                "open_adapter": true, 
+                                "over_pattern": false, 
+                                "pos_data": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        70.3428, 
+                                        18.0, 
+                                        78.1587, 
+                                        20.0, 
+                                        1, 
+                                        1
+                                    ]
+                                }, 
+                                "prefab_sub_key": "4372060c-3d4a-4991-8ece-314ade2d7662", 
+                                "review_word": false, 
+                                "rotation": 0, 
+                                "scale": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        1, 
+                                        1
+                                    ]
+                                }, 
+                                "scene_ui_name": null, 
+                                "shadow": false, 
+                                "size": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        80.47619044780731, 
+                                        36.66666650772095
+                                    ]
+                                }, 
+                                "strike_through": false, 
+                                "strike_through_color": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        0, 
+                                        0, 
+                                        0, 
+                                        255
+                                    ]
+                                }, 
+                                "strike_through_size": 0, 
+                                "swallow_touches": false, 
+                                "text": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        "1", 
+                                        false
+                                    ]
+                                }, 
+                                "text_bind": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        null, 
+                                        null
+                                    ]
+                                }, 
+                                "text_border_color": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        0, 
+                                        0, 
+                                        0, 
+                                        255
+                                    ]
+                                }, 
+                                "text_border_width": 1, 
+                                "text_format": "", 
+                                "text_italic_radius": 0.5, 
+                                "text_shadow_color": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        123, 
+                                        123, 
+                                        123, 
+                                        255
+                                    ]
+                                }, 
+                                "text_shadow_offset": {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        0, 
+                                        0
+                                    ]
+                                }, 
+                                "type": 3, 
+                                "typewriter_effect": 0, 
+                                "typewriter_space": 0, 
+                                "under_line": false, 
+                                "visible": true
+                            }
+                        ], 
+                        "comp_type": "Equip_Slot", 
+                        "drag_operation": 0, 
+                        "equip_bg_img": "7060e2fb-923a-4283-b501-a661951bd695", 
+                        "equip_cd_progress": "none_ref", 
+                        "equip_charge_label": "none_ref", 
+                        "equip_disabled_img": "none_ref", 
+                        "equip_icon_img": "bbf647a4-9985-4018-a75a-facd1ecafe5e", 
+                        "equip_stack_label": "2d201c32-9b5e-4c1f-8ec1-54e9cdaec5ae", 
+                        "event_list": [], 
+                        "hover_child": "", 
+                        "is_bind_unit": false, 
+                        "name": "\u6d88\u8017\u54c1\u680f", 
+                        "opacity": 1.0, 
+                        "open_adapter": true, 
+                        "pos_data": {
+                            "__tuple__": true, 
+                            "items": [
+                                135.0, 
+                                135.0, 
+                                45.0, 
+                                45.0, 
+                                1, 
+                                1
+                            ]
+                        }, 
+                        "prefab_sub_key": "f7700357-2677-4449-9ae6-479fbe667d19", 
+                        "rotation": 0, 
+                        "scale": {
+                            "__tuple__": true, 
+                            "items": [
+                                1, 
+                                1
+                            ]
+                        }, 
+                        "scene_ui_name": null, 
+                        "short_cut": 0, 
+                        "short_cut_2": 0, 
+                        "short_cut_smart_cast": 0, 
+                        "short_cut_smart_cast_2": 0, 
+                        "size": {
+                            "__tuple__": true, 
+                            "items": [
+                                90.0, 
+                                90.0
+                            ]
+                        }, 
+                        "slot_index": 0, 
+                        "slot_type": 0, 
+                        "swallow_touches": true, 
+                        "type": 20, 
+                        "use_operation": 1, 
+                        "visible": true
+                    }
+                ], 
+                "clip_enabled": false, 
+                "clipping_type": 1, 
+                "color": {
+                    "__tuple__": true, 
+                    "items": [
+                        255, 
+                        255, 
+                        255, 
+                        0
+                    ]
+                }, 
+                "comp_type": "Layout", 
+                "event_list": [], 
+                "hover_child": "", 
+                "mask_image": 100445, 
+                "name": "\u6247\u5f62\u63a7\u4ef6", 
+                "opacity": 1.0, 
+                "open_adapter": true, 
+                "pos_data": {
+                    "__tuple__": true, 
+                    "items": [
+                        150.0, 
+                        150.0, 
+                        50.0, 
+                        50.0, 
+                        0, 
+                        0
+                    ]
+                }, 
+                "prefab_sub_key": "4cde9e62-b027-4b17-a021-5513567704ec", 
+                "rotation": 0, 
+                "scale": {
+                    "__tuple__": true, 
+                    "items": [
+                        1, 
+                        1
+                    ]
+                }, 
+                "scene_ui_name": null, 
+                "size": {
+                    "__tuple__": true, 
+                    "items": [
+                        300.0, 
+                        300.0
+                    ]
+                }, 
+                "swallow_touches": false, 
+                "type": 7, 
+                "visible": true
+            }
+        ], 
+        "clip_enabled": false, 
+        "clipping_type": 1, 
+        "color": {
+            "__tuple__": true, 
+            "items": [
+                255, 
+                255, 
+                255, 
+                0
+            ]
+        }, 
+        "comp_type": "Layout", 
+        "custom_kv": {}, 
+        "event_list": [], 
+        "hover_child": "", 
+        "mask_image": 100445, 
+        "name": "\u6247\u5f62\u6d88\u8017\u54c1\u680f\u4f4d", 
+        "opacity": 1.0, 
+        "open_adapter": false, 
+        "pos_data": {
+            "__tuple__": true, 
+            "items": [
+                960.0, 
+                540.0, 
+                50.0, 
+                50.0, 
+                1, 
+                1
+            ]
+        }, 
+        "prefab_key": "3e0a8b0e-c421-4e15-b649-720f9d5af856", 
+        "prefab_sub_key": null, 
+        "rotation": 0, 
+        "scale": {
+            "__tuple__": true, 
+            "items": [
+                0.7, 
+                0.7
+            ]
+        }, 
+        "scene_ui_name": null, 
+        "size": {
+            "__tuple__": true, 
+            "items": [
+                300.0, 
+                300.0
+            ]
+        }, 
+        "swallow_touches": false, 
+        "type": 7, 
+        "visible": true
+    }, 
+    "key": "3e0a8b0e-c421-4e15-b649-720f9d5af856", 
+    "name": "\u6247\u5f62\u6d88\u8017\u54c1\u680f\u4f4d"
+}

@@ -1,0 +1,171 @@
+{
+    "unit": {
+        "1": {
+            "components": {
+                "__attr": {
+                    "hp_percent": 100, 
+                    "level": 1, 
+                    "mp_percent": 100
+                }, 
+                "ability": {
+                    "2_1": [
+                        134250276, 
+                        1
+                    ], 
+                    "2_2": [
+                        134248865, 
+                        1
+                    ]
+                }, 
+                "camp": {
+                    "role_id": 1
+                }, 
+                "display": {
+                    "real_scale": [
+                        1.0, 
+                        1.0, 
+                        1.0
+                    ]
+                }, 
+                "drop_item": null, 
+                "item": {}, 
+                "movement": {
+                    "pitch": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "position": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                1, 
+                                3337945088
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                13, 
+                                2864119808
+                            ]
+                        ]
+                    }, 
+                    "roll": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "yaw": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            1406544590
+                        ]
+                    }
+                }
+            }, 
+            "custom_material_data": {}, 
+            "editor_component": {
+                "placed_lock": false, 
+                "placed_visibility": false, 
+                "use_obj_attrs": true
+            }, 
+            "entity_id": 134239723, 
+            "kv_component": {
+                "Attack1": {
+                    "annotation": "", 
+                    "desc": "", 
+                    "etype": 23, 
+                    "key": "Attack1", 
+                    "prop_cls": "PInt", 
+                    "remark": "", 
+                    "show_in_attr": true, 
+                    "sort": 0, 
+                    "type": 7, 
+                    "value": 134250276
+                }, 
+                "Attack2": {
+                    "annotation": "", 
+                    "desc": "", 
+                    "etype": 23, 
+                    "key": "Attack2", 
+                    "prop_cls": "PInt", 
+                    "remark": "", 
+                    "show_in_attr": true, 
+                    "sort": 1, 
+                    "type": 7, 
+                    "value": 134248865
+                }, 
+                "num_attack": {
+                    "annotation": "", 
+                    "desc": "", 
+                    "etype": 1, 
+                    "key": "num_attack", 
+                    "prop_cls": "PInt", 
+                    "remark": "", 
+                    "show_in_attr": true, 
+                    "sort": 2, 
+                    "type": 2, 
+                    "value": 1
+                }, 
+                "\u5f53\u524d\u5b50\u5f39\u5269\u4f59\u6570": {
+                    "annotation": "", 
+                    "desc": "", 
+                    "etype": 0, 
+                    "key": "\u5f53\u524d\u5b50\u5f39\u5269\u4f59\u6570", 
+                    "prop_cls": "PText", 
+                    "remark": "", 
+                    "show_in_attr": true, 
+                    "sort": 4, 
+                    "type": 0, 
+                    "value": "\u221e"
+                }, 
+                "\u5f53\u524d\u6b66\u5668\u5b50\u5f39\u7c7b\u578b": {
+                    "annotation": "", 
+                    "desc": "", 
+                    "etype": 0, 
+                    "key": "\u5f53\u524d\u6b66\u5668\u5b50\u5f39\u7c7b\u578b", 
+                    "prop_cls": "PText", 
+                    "remark": "", 
+                    "show_in_attr": true, 
+                    "sort": 3, 
+                    "type": 0, 
+                    "value": "\u8fd1\u6218"
+                }, 
+                "\u5f53\u524d\u6fc0\u6d3b\u7269\u54c1\u680f": {
+                    "annotation": "", 
+                    "desc": "", 
+                    "etype": 40, 
+                    "key": "\u5f53\u524d\u6fc0\u6d3b\u7269\u54c1\u680f", 
+                    "prop_cls": "PInt", 
+                    "remark": "", 
+                    "show_in_attr": true, 
+                    "sort": 5, 
+                    "type": 34, 
+                    "value": "723ece19-d68d-47b6-9380-82f0ef2839cf"
+                }, 
+                "\u5f53\u524d\u6fc0\u6d3b\u7269\u54c1\u680fid": {
+                    "annotation": "", 
+                    "desc": "", 
+                    "etype": 1, 
+                    "key": "\u5f53\u524d\u6fc0\u6d3b\u7269\u54c1\u680fid", 
+                    "prop_cls": "PInt", 
+                    "remark": "", 
+                    "show_in_attr": true, 
+                    "sort": 6, 
+                    "type": 2, 
+                    "value": 1
+                }
+            }, 
+            "name": "\u7537\u6027\u82f1\u96c4\u6a21\u677f", 
+            "type": 1, 
+            "unit_id": 1
+        }
+    }
+}

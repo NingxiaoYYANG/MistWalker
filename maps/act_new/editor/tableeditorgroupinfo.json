@@ -1,0 +1,367 @@
+[
+ {
+  "name": "\u5b58\u6863\u76f8\u5173", 
+  "key": "zMpK9-6gEe+lQ3E0sUifD-", 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     "f13544fd-1a82-4147-907c-e96dcafd7008", 
+     "\u5b58\u6863\u76f8\u5173\u8868"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "f8b652a4-df26-4a70-b173-b056a4084fdb", 
+     "\u521d\u59cbachieve"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "27fecc07-ccc9-4756-bd95-b19d54e59be7", 
+     "\u521d\u59cbpoi_pass_count"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "f6ee2ca1-4600-4cd7-9365-ffd34d03dd59", 
+     "\u521d\u59cbbuildachieve"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "bf444e6e-5d8f-448f-9736-6e4d8e161737", 
+     "\u521d\u59cb\u5956\u52b1\u8868"
+    ]
+   }
+  ]
+ }, 
+ {
+  "name": "\u5c40\u5916\u53c2\u6570", 
+  "key": "b2we99-HEe+QpR9vZCHT9T", 
+  "group": []
+ }, 
+ {
+  "name": "\u7f81\u7eca", 
+  "key": "z-+Klqi0Ee+wCfPsUkQE7b", 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     "4b24e3bd-b720-4f7a-bdb4-06a5454ab3a1", 
+     "DMP_\u7f81\u7eca"
+    ]
+   }
+  ]
+ }, 
+ {
+  "name": "POI", 
+  "key": "3Hpjw5VPEe+Xsa2kJaAcNn", 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     "9f829f78-0b8f-4218-bfcf-d90fd71a2a14", 
+     "POI_all_level"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "a9440fe6-2bed-4e63-88c8-fc1ae2ecdbcf", 
+     "POI_level1"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "331b1855-d096-4fc4-b9ae-14725e53e693", 
+     "POI_level2"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "c43ba717-932d-4587-b80d-dfdc82ef87a9", 
+     "POI_level3"
+    ]
+   }, 
+   {
+    "name": "\u5546\u4eba", 
+    "key": "ZapeMq+rEe+rhWWcv8uxNn", 
+    "group": [
+     {
+      "__tuple__": true, 
+      "items": [
+       "204b5924-1612-475d-bf70-2b4d3046748e", 
+       "POI000_area"
+      ]
+     }
+    ]
+   }, 
+   {
+    "name": "level1\u7ea7\u5173\u5361\u5217\u8868", 
+    "key": "p6AZFpuhEe+LSjn3204GJj", 
+    "group": [
+     {
+      "__tuple__": true, 
+      "items": [
+       "ed518486-526a-410d-ad7b-109a593fc203", 
+       "POI001_area"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "f9b46400-231c-4114-8bc0-0c4ba2f0f0d7", 
+       "POI004_area"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "f63d2184-75cc-45e3-a535-c1ef3ea97b04", 
+       "POI005_area"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "cf8c9009-0384-4003-8ecb-a11f3ea083bd", 
+       "POI006_area"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "43295ffb-2c28-4b44-8926-c906c290acd4", 
+       "POI008_area"
+      ]
+     }
+    ]
+   }, 
+   {
+    "name": "level2\u7ea7\u5173\u5361\u5217\u8868", 
+    "key": "ApWGtLDLEe+EC601PYIX5h", 
+    "group": [
+     {
+      "__tuple__": true, 
+      "items": [
+       "df8344e3-6cb6-4c50-8b78-c4af9fd27129", 
+       "POI002_area"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "9ee8f57c-3457-4ba6-84e3-931cc6e1d2c8", 
+       "POI003_area"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "60a02507-85cc-42ba-a6c9-a44b11bab113", 
+       "POI0011_area"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "33bfb83c-6cb8-49c3-bc02-233d4f29a514", 
+       "POI009_area"
+      ]
+     }
+    ]
+   }, 
+   {
+    "name": "level3\u7ea7\u5173\u5361\u5217\u8868", 
+    "key": "JXRSWbJkEe+-yNkUsi0owE", 
+    "group": [
+     {
+      "__tuple__": true, 
+      "items": [
+       "366e0984-9e9b-42fe-ad21-67eb69ecf53c", 
+       "POI0010_area"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "793835d3-7a44-45a6-932d-eccb123da0d7", 
+       "POI0012_area"
+      ]
+     }
+    ]
+   }
+  ]
+ }, 
+ {
+  "name": "\u6389\u843d", 
+  "key": "gvrk0JmvEe+On0llG0liXf", 
+  "group": [
+   {
+    "name": "\u6389\u843d\u7ec4", 
+    "key": "5sDYYK8QEe+dN+tXShFe9l", 
+    "group": [
+     {
+      "__tuple__": true, 
+      "items": [
+       "95f86816-c5d0-4c14-b803-fc3f9288c1ee", 
+       "\u4e00\u7ea7\u5b9d\u7bb1_drop_set_001"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "46835808-2502-42fa-9475-14a5c7c89767", 
+       "\u5f00\u5c40\u5b9d\u7bb1"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "6def54a7-b792-49e9-addb-cbabd00e5690", 
+       "\u602a\u6389\u843d\u7ec4_drop_set_001"
+      ]
+     }
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "4b870f7c-c729-4ff0-8913-a6f9adda7e08", 
+     "\u901a\u7528\u6389\u843d_drop_set_001"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "fa9f63e5-8e66-4247-b0f4-dc90bfabf73c", 
+     "\u5546\u4eba\u5546\u54c1_drop_set"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "74a206d8-e5cb-48ae-b562-f853ac2d2ca4", 
+     "\u901a\u7528\u6389\u843d_drop_set_001_\u7834\u89e3\u7248"
+    ]
+   }
+  ]
+ }, 
+ {
+  "name": "\u539f\u751f", 
+  "key": "oG50dpReEe+8El0CIDWbQH", 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     "1fdb747e-ac1b-41c8-a127-ebc9bc2d08ee", 
+     "\u5c5e\u6027\u6761\u76ee\u914d\u7f6e"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "b4bacdbd-e366-4d98-883d-de2464b4c56d", 
+     "\u5c5e\u6027\u8868"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "c12eda15-dde1-4c00-8eb1-b95731373126", 
+     "\u6280\u80fd\u8868"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "328598bc-b979-49d5-825f-66a0c256660b", 
+     "\u7269\u54c1\u8868"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "308de828-5a3c-40bb-b486-006fc1296c71", 
+     "\u7269\u54c1\u8bf4\u660e_\u5e38\u91cf\u8868"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "a7548560-49eb-4942-a81b-c7c4a26b684d", 
+     "\u7269\u54c1\u914d\u7f6e\u8868"
+    ]
+   }
+  ]
+ }, 
+ {
+  "name": "\u6b66\u5668\u7cfb\u7edf", 
+  "key": "E+nxJJuiEe+wQjn3204GJv", 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     "f4c66e84-e37f-4a6d-b439-e463a6c8641a", 
+     "DMP_weapon02"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "7a784805-6107-4920-9188-08c5aa7e41f7", 
+     "DMP_\u7269\u54c1_\u540d\u79f0"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "f806f2d8-f7be-48ac-991d-9510d3a1ab28", 
+     "DMP_weapon_\u5408\u6210"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "7948dfc3-cdf7-4fba-a21e-c3998599cf20", 
+     "DMP_\u6d88\u8017\u54c1_\u9b54\u6cd5\u6548\u679c"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "61648528-ebdb-402f-9467-d1036f57e931", 
+     "DMP\u6b66\u5668\u8868"
+    ]
+   }
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "dda30c11-fe33-43fb-956e-1690a52c873e", 
+   "Main_map_area"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "a860a614-6e39-4eb3-88cc-ae0ee5384acc", 
+   "debuff"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "60d153b7-6c04-4dcc-b03c-c1e39ad607a9", 
+   "Gameconfig"
+  ]
+ }
+]

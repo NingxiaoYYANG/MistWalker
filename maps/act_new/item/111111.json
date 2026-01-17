@@ -1,0 +1,196 @@
+{
+    "local_variable": {
+        "123113474": {
+            "variable_dict": {
+                "ITEM_ENTITY": {
+                    "\u521b\u5efa\u7684\u7269\u54c1": 0
+                }
+            }, 
+            "variable_length_dict": {
+                "\u521b\u5efa\u7684\u7269\u54c1": 0
+            }
+        }
+    }, 
+    "trigger_dict": {
+        "123113474": {
+            "action": [
+                {
+                    "action_type": "CALL_TRIGGER_FUNC", 
+                    "args_list": [
+                        {
+                            "arg_type": 100177, 
+                            "args_list": [
+                                {
+                                    "arg_type": 100011, 
+                                    "args_list": [
+                                        "0c70c781-c1e3-49be-b6bd-2ae1f38bbbd9"
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "op_arg": [], 
+                            "op_arg_enable": [], 
+                            "sub_type": "4cb6a69dafbc11efb149659cbfcbb136"
+                        }, 
+                        {
+                            "arg_type": 100032, 
+                            "args_list": [
+                                {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        "ITEM_NAME", 
+                                        "\u968f\u673a\u7269\u54c1\u7c7b\u578b", 
+                                        "actor"
+                                    ]
+                                }
+                            ], 
+                            "sub_type": 2
+                        }
+                    ], 
+                    "bp": false, 
+                    "call_rt_arg_idxes": [
+                        0
+                    ], 
+                    "element_id": 1314222081000027, 
+                    "enable": true
+                }, 
+                {
+                    "action_type": "CREATE_ITEM", 
+                    "args_list": [
+                        {
+                            "arg_type": 100004, 
+                            "args_list": [
+                                {
+                                    "arg_type": 100031, 
+                                    "args_list": [], 
+                                    "sub_type": "TRIGGER_ITEM_ENTITY"
+                                }
+                            ], 
+                            "sub_type": "ITEM_ENTITY_POINT"
+                        }, 
+                        {
+                            "arg_type": 100032, 
+                            "args_list": [
+                                {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        "ITEM_NAME", 
+                                        "\u968f\u673a\u7269\u54c1\u7c7b\u578b", 
+                                        "actor"
+                                    ]
+                                }
+                            ], 
+                            "sub_type": 2
+                        }, 
+                        {
+                            "arg_type": 100025, 
+                            "args_list": [
+                                32
+                            ], 
+                            "sub_type": 1
+                        }
+                    ], 
+                    "bp": false, 
+                    "element_id": 123113474000016, 
+                    "enable": true, 
+                    "op_arg": [
+                        null
+                    ], 
+                    "op_arg_enable": [
+                        false
+                    ]
+                }, 
+                {
+                    "action_type": "UNIT_DEL_ITEM", 
+                    "args_list": [
+                        {
+                            "arg_type": 100006, 
+                            "args_list": [], 
+                            "sub_type": "GET_UNIT_FROM_EVENT"
+                        }, 
+                        {
+                            "arg_type": 100032, 
+                            "args_list": [
+                                {
+                                    "__tuple__": true, 
+                                    "items": [
+                                        "ITEM_NAME", 
+                                        "\u968f\u673a\u7269\u54c1\u7c7b\u578b", 
+                                        "actor"
+                                    ]
+                                }
+                            ], 
+                            "sub_type": 2
+                        }
+                    ], 
+                    "bp": false, 
+                    "element_id": 123113474000115, 
+                    "enable": true
+                }
+            ], 
+            "call_enabled": true, 
+            "condition": [], 
+            "enabled": true, 
+            "event": [
+                {
+                    "args_list": [], 
+                    "element_id": 123113474000003, 
+                    "enable": true, 
+                    "event_type": "ITEM_ADD_TO_PKG_EVENT"
+                }
+            ], 
+            "group_id": 111111, 
+            "p_trigger_id": null, 
+            "trigger_id": 123113474, 
+            "trigger_name": "\u88ab\u8d2d\u4e70", 
+            "valid": false, 
+            "var_data": [
+                {
+                    "ITEM_ENTITY": {
+                        "\u521b\u5efa\u7684\u7269\u54c1": 0
+                    }
+                }, 
+                {
+                    "\u521b\u5efa\u7684\u7269\u54c1": 0
+                }, 
+                [
+                    "\u521b\u5efa\u7684\u7269\u54c1"
+                ]
+            ]
+        }
+    }, 
+    "trigger_group_info": [
+        {
+            "_trigger_group_": true, 
+            "group": [
+                {
+                    "__tuple__": true, 
+                    "items": [
+                        123113474, 
+                        "\u88ab\u8d2d\u4e70"
+                    ]
+                }
+            ], 
+            "key": 111111, 
+            "name": "111111"
+        }
+    ], 
+    "trigger_version": "1.2", 
+    "variable_dict": {
+        "ITEM_NAME": {
+            "\u968f\u673a\u7269\u54c1\u7c7b\u578b": 0
+        }
+    }, 
+    "variable_group_info": [
+        {
+            "__tuple__": true, 
+            "items": [
+                "\u968f\u673a\u7269\u54c1\u7c7b\u578b", 
+                "\u968f\u673a\u7269\u54c1\u7c7b\u578b"
+            ]
+        }
+    ], 
+    "variable_length_dict": {
+        "\u968f\u673a\u7269\u54c1\u7c7b\u578b": 0
+    }
+}

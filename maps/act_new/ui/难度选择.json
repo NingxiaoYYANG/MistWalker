@@ -1,0 +1,547 @@
+{
+    "adapt_mode": 2, 
+    "anim_data": {}, 
+    "auto_create": true, 
+    "children": [
+        {
+            "adapter_option": [
+                false, 
+                false, 
+                false, 
+                false, 
+                126.2499, 
+                303.7501, 
+                728.2002, 
+                672.256
+            ], 
+            "anchor": {
+                "__tuple__": true, 
+                "items": [
+                    0.5093, 
+                    0.5
+                ]
+            }, 
+            "children": [
+                {
+                    "adapter_option": [
+                        true, 
+                        true, 
+                        true, 
+                        true, 
+                        0.1341, 
+                        -0.1341, 
+                        -15.9389, 
+                        -14.0612
+                    ], 
+                    "cap_insets": {
+                        "__tuple__": true, 
+                        "items": [
+                            146.0, 
+                            185.0, 
+                            146.0, 
+                            185.0
+                        ]
+                    }, 
+                    "children": [
+                        {
+                            "alignment": {
+                                "__tuple__": true, 
+                                "items": [
+                                    2, 
+                                    8
+                                ]
+                            }, 
+                            "children": [], 
+                            "event_list": [], 
+                            "font": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "HKXinZongYiW9", 
+                                    30
+                                ]
+                            }, 
+                            "name": "title", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    187.0001, 
+                                    539.5963, 
+                                    44.8131, 
+                                    90.4955, 
+                                    0, 
+                                    0
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    200.0, 
+                                    50.0
+                                ]
+                            }, 
+                            "text": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "\u9009\u62e9\u96be\u5ea6", 
+                                    false
+                                ]
+                            }, 
+                            "type": 3, 
+                            "uid": "c9477c58-763c-41e9-bc07-af8ec4da807d"
+                        }, 
+                        {
+                            "children": [], 
+                            "event_list": [
+                                {
+                                    "action_list": [], 
+                                    "enabled": true, 
+                                    "name": "\u96be\u5ea6\u4e00", 
+                                    "not_wait_network": false, 
+                                    "sound_id": null, 
+                                    "type": 28
+                                }, 
+                                {
+                                    "action_list": [
+                                        {
+                                            "anim_duration": 0.1, 
+                                            "anim_id": null, 
+                                            "anim_type": 5, 
+                                            "comp": "f7561828-4561-4acd-bd0c-955037f427dd", 
+                                            "ease_type": 32, 
+                                            "name": "Show_12", 
+                                            "open_timeline": true, 
+                                            "type": 2
+                                        }
+                                    ], 
+                                    "enabled": true, 
+                                    "name": "\u96be\u5ea6\u4e00_1", 
+                                    "not_wait_network": false, 
+                                    "sound_id": null, 
+                                    "time": 0.05, 
+                                    "type": 23
+                                }
+                            ], 
+                            "font": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "HKXinZongYiW9", 
+                                    28
+                                ]
+                            }, 
+                            "name": "\u96be\u5ea6\u4e00", 
+                            "normal_cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    16.0, 
+                                    9.0, 
+                                    16.0, 
+                                    9.0
+                                ]
+                            }, 
+                            "normal_picture": 133650, 
+                            "normal_text": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "\u96be\u5ea6\u4e00", 
+                                    false
+                                ]
+                            }, 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    208.6445, 
+                                    447.2015, 
+                                    50.0, 
+                                    75.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    260.0, 
+                                    60.0
+                                ]
+                            }, 
+                            "type": 1, 
+                            "uid": "f7561828-4561-4acd-bd0c-955037f427dd"
+                        }, 
+                        {
+                            "children": [], 
+                            "event_list": [
+                                {
+                                    "action_list": [], 
+                                    "enabled": true, 
+                                    "name": "\u96be\u5ea6\u4e8c", 
+                                    "not_wait_network": false, 
+                                    "sound_id": null, 
+                                    "type": 28
+                                }, 
+                                {
+                                    "action_list": [
+                                        {
+                                            "anim_duration": 0.1, 
+                                            "anim_id": null, 
+                                            "anim_type": 5, 
+                                            "comp": "9fca7acc-bc57-4e84-8408-9db27e6c8aa2", 
+                                            "ease_type": 0, 
+                                            "name": "Show_13", 
+                                            "open_timeline": true, 
+                                            "type": 2
+                                        }
+                                    ], 
+                                    "enabled": true, 
+                                    "name": "\u96be\u5ea6\u4e8c_1", 
+                                    "not_wait_network": false, 
+                                    "sound_id": null, 
+                                    "time": 0.05, 
+                                    "type": 23
+                                }
+                            ], 
+                            "font": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "HKXinZongYiW9", 
+                                    28
+                                ]
+                            }, 
+                            "name": "\u96be\u5ea6\u4e8c", 
+                            "normal_cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    16.0, 
+                                    9.0, 
+                                    16.0, 
+                                    9.0
+                                ]
+                            }, 
+                            "normal_picture": 133650, 
+                            "normal_text": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "\u96be\u5ea6\u4e8c", 
+                                    false
+                                ]
+                            }, 
+                            "opacity": 0.5, 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    208.6445, 
+                                    357.7612, 
+                                    50.0, 
+                                    60.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    260.0, 
+                                    60.0
+                                ]
+                            }, 
+                            "type": 1, 
+                            "uid": "9fca7acc-bc57-4e84-8408-9db27e6c8aa2"
+                        }, 
+                        {
+                            "children": [], 
+                            "event_list": [
+                                {
+                                    "action_list": [], 
+                                    "enabled": true, 
+                                    "name": "\u96be\u5ea6\u4e09", 
+                                    "not_wait_network": false, 
+                                    "sound_id": null, 
+                                    "type": 28
+                                }, 
+                                {
+                                    "action_list": [
+                                        {
+                                            "anim_duration": 0.1, 
+                                            "anim_id": null, 
+                                            "anim_type": 5, 
+                                            "comp": "0e82c7c5-df0f-4bfa-8cb0-e51af82679d4", 
+                                            "ease_type": 0, 
+                                            "name": "Show_14", 
+                                            "open_timeline": true, 
+                                            "type": 2
+                                        }
+                                    ], 
+                                    "enabled": true, 
+                                    "name": "\u96be\u5ea6\u4e09_1", 
+                                    "not_wait_network": false, 
+                                    "sound_id": null, 
+                                    "time": 0.05, 
+                                    "type": 23
+                                }
+                            ], 
+                            "font": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "HKXinZongYiW9", 
+                                    28
+                                ]
+                            }, 
+                            "name": "\u96be\u5ea6\u4e09", 
+                            "normal_cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    16.0, 
+                                    9.0, 
+                                    16.0, 
+                                    9.0
+                                ]
+                            }, 
+                            "normal_picture": 133650, 
+                            "normal_text": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "\u96be\u5ea6\u4e09", 
+                                    false
+                                ]
+                            }, 
+                            "opacity": 0.5, 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    208.6445, 
+                                    268.3209, 
+                                    50.0, 
+                                    45.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    260.0, 
+                                    60.0
+                                ]
+                            }, 
+                            "type": 1, 
+                            "uid": "0e82c7c5-df0f-4bfa-8cb0-e51af82679d4"
+                        }, 
+                        {
+                            "children": [], 
+                            "event_list": [
+                                {
+                                    "action_list": [], 
+                                    "enabled": true, 
+                                    "name": "\u96be\u5ea6\u56db", 
+                                    "not_wait_network": false, 
+                                    "sound_id": null, 
+                                    "type": 28
+                                }, 
+                                {
+                                    "action_list": [
+                                        {
+                                            "anim_duration": 0.1, 
+                                            "anim_id": null, 
+                                            "anim_type": 5, 
+                                            "comp": "ee560529-a562-4119-9e4b-5f34a14092e5", 
+                                            "ease_type": 0, 
+                                            "name": "Show_15", 
+                                            "open_timeline": true, 
+                                            "type": 2
+                                        }
+                                    ], 
+                                    "enabled": true, 
+                                    "name": "\u96be\u5ea6\u56db_1", 
+                                    "not_wait_network": false, 
+                                    "sound_id": null, 
+                                    "time": 0.05, 
+                                    "type": 23
+                                }
+                            ], 
+                            "font": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "HKXinZongYiW9", 
+                                    28
+                                ]
+                            }, 
+                            "name": "\u96be\u5ea6\u56db", 
+                            "normal_cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    16.0, 
+                                    9.0, 
+                                    16.0, 
+                                    9.0
+                                ]
+                            }, 
+                            "normal_picture": 133650, 
+                            "normal_text": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "\u96be\u5ea6\u56db", 
+                                    false
+                                ]
+                            }, 
+                            "opacity": 0.5, 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    208.6445, 
+                                    178.8806, 
+                                    50.0, 
+                                    30.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    260.0, 
+                                    60.0
+                                ]
+                            }, 
+                            "type": 1, 
+                            "uid": "ee560529-a562-4119-9e4b-5f34a14092e5"
+                        }
+                    ], 
+                    "color": {
+                        "__tuple__": true, 
+                        "items": [
+                            101, 
+                            182, 
+                            191, 
+                            255
+                        ]
+                    }, 
+                    "event_list": [], 
+                    "image": 100455, 
+                    "name": "\u96be\u5ea6\u9009\u62e9bg", 
+                    "open_adapter": true, 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            192.7056, 
+                            298.0002, 
+                            49.7576, 
+                            49.9775, 
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            417.289, 
+                            596.2687
+                        ]
+                    }, 
+                    "type": 4, 
+                    "uid": "190248a3-e7e1-41f3-a219-971619b70946"
+                }, 
+                {
+                    "cap_insets": {
+                        "__tuple__": true, 
+                        "items": [
+                            12.0, 
+                            12.0, 
+                            12.0, 
+                            12.0
+                        ]
+                    }, 
+                    "children": [], 
+                    "event_list": [
+                        {
+                            "action_list": [
+                                {
+                                    "anim_duration": 1.0, 
+                                    "anim_id": null, 
+                                    "anim_type": 0, 
+                                    "comp": "54c9987f-1d67-4501-b64d-074337abfcc8", 
+                                    "ease_type": 0, 
+                                    "name": "Hide_11", 
+                                    "open_timeline": true, 
+                                    "type": 3
+                                }
+                            ], 
+                            "enabled": true, 
+                            "name": "\u9009\u62e9\u96be\u5ea6\u8fd4\u56de\u6309\u94ae", 
+                            "not_wait_network": false, 
+                            "sound_id": null, 
+                            "type": 28
+                        }
+                    ], 
+                    "image": 109808, 
+                    "name": "\u8fd4\u56de\u6309\u94ae", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            44.0002, 
+                            574.9998, 
+                            11.3611, 
+                            96.433, 
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            50.4, 
+                            42.4
+                        ]
+                    }, 
+                    "type": 4, 
+                    "uid": "67ad9377-bbc5-41b8-9e7a-210d2b748302"
+                }
+            ], 
+            "event_list": [], 
+            "name": "\u96be\u5ea6\u9009\u62e9", 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    995.207, 
+                    717.5822, 
+                    51.8337, 
+                    66.4428, 
+                    0, 
+                    0
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    387.2889, 
+                    596.2687
+                ]
+            }, 
+            "type": 7, 
+            "uid": "54c9987f-1d67-4501-b64d-074337abfcc8", 
+            "visible": false
+        }
+    ], 
+    "name": "\u96be\u5ea6\u9009\u62e9", 
+    "opacity": 1.0, 
+    "script_name": "", 
+    "type": 2, 
+    "ui_anims": [], 
+    "uid": "18275907-f297-4788-adb1-1757726e50e7", 
+    "visible": false, 
+    "zorder": 401
+}

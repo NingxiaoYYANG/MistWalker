@@ -1,0 +1,193 @@
+[
+ {
+  "name": "code_ui_custom_panel_tree", 
+  "key": 2147483647, 
+  "group": [
+   {
+    "name": "\u5c40\u5916UI", 
+    "key": "1bWxft-GEe+ruh9vZCHT9c", 
+    "group": [
+     {
+      "name": "\u5f00\u59cb\u754c\u9762", 
+      "key": "sSWtZN7ZEe+H4tWYUvwrWh", 
+      "group": [
+       {
+        "__tuple__": true, 
+        "items": [
+         "4a5befd5-b0de-4d66-b946-5121aba46d3a", 
+         "\u5c40\u5916UI"
+        ]
+       }, 
+       {
+        "__tuple__": true, 
+        "items": [
+         "f633d490-40f2-4cd9-83c3-df56dbef3a1c", 
+         "\u63a2\u7d22\u8fdb\u5ea6"
+        ]
+       }, 
+       {
+        "__tuple__": true, 
+        "items": [
+         "af8f5527-3640-4b99-8a33-460118a3df84", 
+         "\u7b49\u5f85tips"
+        ]
+       }
+      ]
+     }
+    ]
+   }, 
+   {
+    "name": "\u4e3b\u5173\u5361UI", 
+    "key": "xXVkeZ6UEe+iYIF58Q9fxB", 
+    "group": [
+     {
+      "__tuple__": true, 
+      "items": [
+       "GUD", 
+       "GUD"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "panel_1", 
+       "Guide"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "18b31823-7262-4908-8a88-3f727622d699", 
+       "\u7f81\u7eca"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "7029d6cb-b7c1-4fc6-936d-f2b5c6f67bef", 
+       "\u80cc\u5305\u7cfb\u7edf"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "35274c25-43dc-428d-9e1c-0e4135e65b74", 
+       "\u7269\u54c1\u8bf4\u660e"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "b285a646-7f84-4180-b55d-630b19f8e610", 
+       "panel_2"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "5faa25b6-3853-48cd-af5b-b4828dadeabc", 
+       "panel"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "9e278a95-d028-40c1-9b14-545bc005f006", 
+       "panel_3"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "a787629b-7c53-405f-842d-00b0f19aeb68", 
+       "\u89d2\u8272HUD"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "d8c445dd-4210-437b-b164-790f54276dbf", 
+       "\u62fe\u53d6\u7269\u54c1\u663e\u793a"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "948ddbbe-9c30-43a0-a44f-bf38fb128244", 
+       "\u62fe\u53d6\u7269\u54c1\u63d0\u793a"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "5f3ca9a0-0c71-4f0f-aaa3-58a07c7eab1d", 
+       "\u6d88\u8017\u54c1\u83dc\u5355"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "2c905122-35cb-4717-b1ed-fd31598d14dd", 
+       "\u6210\u5c31\u63d0\u793a"
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       "50f5980b-2292-4193-96c9-755bc8fe0209", 
+       "\u611f\u67d3\u72b6\u6001"
+      ]
+     }
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "18275907-f297-4788-adb1-1757726e50e7", 
+     "\u96be\u5ea6\u9009\u62e9"
+    ]
+   }
+  ]
+ }, 
+ {
+  "name": "code_ui_preset_panel_tree", 
+  "key": 2147483646, 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     "LoadingPanel", 
+     "LoadingPanel"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "f09f15f5-e2d0-441e-be6f-325a88472a01", 
+     "LogoPanel"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "loss", 
+     "loss"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "win", 
+     "win"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "33f0362d-5a70-45e2-850b-d89082015a64", 
+     "CommonTip"
+    ]
+   }
+  ]
+ }
+]

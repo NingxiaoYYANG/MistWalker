@@ -1,0 +1,35 @@
+{
+    "anims": {}, 
+    "box": {
+        "__tuple__": true, 
+        "items": [
+            -0.2389799952507019, 
+            -0.0, 
+            -0.41702800989151, 
+            0.23895299434661865, 
+            0.9999960064888, 
+            0.4170050024986267
+        ]
+    }, 
+    "custom": true, 
+    "graph": "Char/Graph/common.graph", 
+    "graph_info": {
+        "graph": "Char/Graph/common.graph", 
+        "head_bone": "", 
+        "root_bone": "", 
+        "upper_bone": ""
+    }, 
+    "meshes": {
+        "__tuple__": true, 
+        "items": [
+            "custom_model/134259196/tripo_node_5f3df943"
+        ]
+    }, 
+    "model_id": 134259196, 
+    "name": "\u5764", 
+    "physics_meshes": [
+        "custom_model/134259196/AutoPhy_Mesh_tripo_node_5f3df943"
+    ], 
+    "preview_icon": "UP1ModelPreview/134259196", 
+    "skeleton": "134259196\\base.skeleton"
+}

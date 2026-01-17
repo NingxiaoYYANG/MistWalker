@@ -1,0 +1,217 @@
+{
+    "_custom_": true, 
+    "_ref_": 30016, 
+    "attach_model_list": [
+        {
+            "anim_relate": {
+                "anim_map_list": [], 
+                "default_anim": "None", 
+                "is_loop": true
+            }, 
+            "base_color_mod": 1, 
+            "base_tint_color": [
+                124, 
+                66, 
+                16, 
+                1.0
+            ], 
+            "follow_rotate": 0, 
+            "fresnel_color": [
+                255, 
+                255, 
+                255, 
+                0.5
+            ], 
+            "fresnel_emissive_color_strength": 1.0, 
+            "fresnel_exp": 10.0, 
+            "has_anim": true, 
+            "model": 208805, 
+            "model_opacity": 1.0, 
+            "offset": {
+                "__tuple__": true, 
+                "items": [
+                    0.0724, 
+                    0.0, 
+                    -0.030299999999999997
+                ]
+            }, 
+            "offset_follow_scale": true, 
+            "rotate": {
+                "__tuple__": true, 
+                "items": [
+                    0.0, 
+                    0.0, 
+                    0.0
+                ]
+            }, 
+            "scale": {
+                "__tuple__": true, 
+                "items": [
+                    0.3, 
+                    0.3, 
+                    0.3
+                ]
+            }, 
+            "size_follow_scale": true, 
+            "socket": "attack2", 
+            "use_base_tint_color": true, 
+            "use_fresnel": false, 
+            "use_virtual_light": false
+        }
+    ], 
+    "attached_CZqawpgKEe+Yql-A4PTfCj": [
+        0.0, 
+        0.0, 
+        0.0, 
+        0.0, 
+        0.0
+    ], 
+    "attached_XmmCG5isEe+xOC2hCpG9a3": [
+        0.0, 
+        0.0, 
+        0.0, 
+        0.0, 
+        0.0
+    ], 
+    "attached_ability": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "attached_agility": 0.0, 
+    "attached_critical_chance": 0.0, 
+    "attached_dodge_rate": 0.0, 
+    "attached_hit_rate": 0.0, 
+    "attached_hp_max": 0.0, 
+    "attached_hp_rec": 0.0, 
+    "attached_intelligence": 0.0, 
+    "attached_passive_abilities": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "attached_pene_mag": 0.0, 
+    "attached_pene_phy": 0.0, 
+    "attached_strength": 0.0, 
+    "auto_use": false, 
+    "base_color_mod": 1, 
+    "base_tint_color": {
+        "__tuple__": true, 
+        "items": [
+            255, 
+            255, 
+            255, 
+            0.5
+        ]
+    }, 
+    "body_size": 1.0, 
+    "buy_res_list": [
+        [
+            "official_res_1", 
+            5
+        ]
+    ], 
+    "cd_type": "", 
+    "compose_list": [
+        [
+            10001, 
+            2
+        ]
+    ], 
+    "cur_charge": 0, 
+    "cur_stack": 1, 
+    "delete_on_discard": false, 
+    "desc": 956180536, 
+    "description": 956180536, 
+    "disable_overlapping": false, 
+    "discard_enable": true, 
+    "discard_when_dead": true, 
+    "drop_stay_time": 9999, 
+    "effect_list": [], 
+    "fresnel_color": {
+        "__tuple__": true, 
+        "items": [
+            255, 
+            255, 
+            255, 
+            0.5
+        ]
+    }, 
+    "fresnel_emissive_color_strength": 1, 
+    "fresnel_exp": 10, 
+    "hp_max": 100, 
+    "icon": 134272854, 
+    "init_stock": 5, 
+    "item_billboard_type": 1, 
+    "key": 30016, 
+    "kv": {
+        "DMP\u6700\u5927\u5b50\u5f39\u6570": {
+            "annotation": "", 
+            "desc": "", 
+            "etype": 2, 
+            "key": "DMP\u6700\u5927\u5b50\u5f39\u6570", 
+            "prop_cls": "PFloat", 
+            "remark": "", 
+            "show_in_attr": true, 
+            "type": 1, 
+            "value": 0.0
+        }, 
+        "key_value": {
+            "annotation": "", 
+            "desc": "", 
+            "etype": 0, 
+            "key": "key_value", 
+            "prop_cls": "PText", 
+            "remark": "", 
+            "show_in_attr": true, 
+            "sort": 0, 
+            "type": 0, 
+            "value": "30016"
+        }
+    }, 
+    "level": 1, 
+    "material_alpha": 0, 
+    "material_change": 0, 
+    "material_color": {
+        "__tuple__": true, 
+        "items": [
+            255, 
+            255, 
+            255
+        ]
+    }, 
+    "material_color_intensity": 0, 
+    "max_stock": 5, 
+    "maximum_charging": 5, 
+    "maximum_stacking": 2, 
+    "model": 208805, 
+    "model_opacity": 1, 
+    "name": 1454438273, 
+    "precondition_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "refresh_interval": 1, 
+    "sale_enable": true, 
+    "sell_res_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "sound_event_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "stack_type": 0, 
+    "start_rft": 1, 
+    "suffix": "30016", 
+    "tags": {
+        "__tuple__": true, 
+        "items": [
+            "\u8fd1\u6218", 
+            "\u6b66\u5668"
+        ]
+    }, 
+    "uid": "30016", 
+    "use_base_tint_color": true, 
+    "use_consume": 1, 
+    "use_fresnel": true, 
+    "use_virtual_light": false
+}

@@ -1,0 +1,40 @@
+{
+    "_custom_": true, 
+    "_ref_": 134234379, 
+    "description": -1616568317, 
+    "fade_in_time": 1.0, 
+    "fade_out_time": 1.0, 
+    "group": 0, 
+    "height_fog": false, 
+    "height_fog_color": [
+        174, 
+        0, 
+        17
+    ], 
+    "height_fog_density": 1.0, 
+    "icon": 100000, 
+    "key": 134234379, 
+    "kv": {}, 
+    "max_dist": 1000, 
+    "min_dist": 0, 
+    "name": -922509572, 
+    "priority": 1.0, 
+    "sound_id": 1, 
+    "sound_id_list": [
+        {
+            "probability": 100, 
+            "sound_id": 134256857, 
+            "volume": 100
+        }
+    ], 
+    "speed": 1, 
+    "suffix": "", 
+    "tags": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "total_time": 0.417361111111, 
+    "type": 0, 
+    "uid": "134234379", 
+    "volume": 100
+}

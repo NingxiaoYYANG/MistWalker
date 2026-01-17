@@ -1,0 +1,39 @@
+{
+    "describe": 513831905, 
+    "editor_res": false, 
+    "key": 201256, 
+    "map_name": "h70t3", 
+    "model_id": 210205, 
+    "name": 155927549, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Modern", 
+            "code_Doomsday", 
+            "code_FPS", 
+            "code_Metal", 
+            "code_Grey", 
+            "code_Trunk", 
+            "P7(\u672b\u4e16\u751f\u5b58\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/201256", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Prop,code_box", 
+    "rigidbody_offset": [
+        0.0, 
+        0.2809, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_201256"
+}

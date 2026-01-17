@@ -1,0 +1,37 @@
+{
+    "describe": -696692095, 
+    "editor_res": false, 
+    "key": 104112, 
+    "map_name": "H69\u8bf8\u795e\u9ec4\u660f3", 
+    "model_id": 280214, 
+    "name": -1861518004, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Magical", 
+            "code_Middle ages", 
+            "code_Yellow", 
+            "code_Wooden", 
+            "code_Trunk", 
+            "P1(\u897f\u65b9\u795e\u8bdd\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/104112", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Prop,code_box", 
+    "rigidbody_offset": [
+        0.0, 
+        0.16190000000000002, 
+        0.0
+    ], 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_104112"
+}

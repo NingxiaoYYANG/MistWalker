@@ -1,0 +1,12 @@
+{
+    "DMP丢弃背包栏物品.json": 2, 
+    "DMP刷新物品栏.json": 5, 
+    "DMP查询物品栏物品.json": 8, 
+    "DMP查询背包栏物品.json": 3, 
+    "DMP根据标签丢弃物品栏物品.json": 9, 
+    "DMP检测物品栏是否满.json": 0, 
+    "DMP检测背包栏是否满.json": 1, 
+    "DMP武器切换.json": 6, 
+    "DMP获取当前激活物品栏id.json": 7, 
+    "DMP获取当前激活物品栏的物品复制.json": 4
+}

@@ -1,0 +1,114 @@
+{
+    "action": [
+        {
+            "action_type": "SEND_CUSTOM_EVENT", 
+            "args_list": [
+                {
+                    "arg_type": 100238, 
+                    "args_list": [
+                        1188911319
+                    ], 
+                    "sub_type": 1
+                }, 
+                {
+                    "arg_type": 100000, 
+                    "args_list": [
+                        [
+                            "FLOAT", 
+                            "使用血条层数", 
+                            "local"
+                        ]
+                    ], 
+                    "sub_type": 2
+                }, 
+                {
+                    "arg_type": 100070, 
+                    "args_list": [
+                        [
+                            "UI_COMP", 
+                            "血条UI", 
+                            "local"
+                        ]
+                    ], 
+                    "sub_type": "VARIABLE"
+                }, 
+                {
+                    "arg_type": 100006, 
+                    "args_list": [
+                        [
+                            "UNIT_ENTITY", 
+                            "单位", 
+                            "local"
+                        ]
+                    ], 
+                    "sub_type": 11
+                }
+            ], 
+            "bp": false, 
+            "element_id": 994664503000001, 
+            "enable": true
+        }
+    ], 
+    "call_enabled": false, 
+    "condition": [], 
+    "enabled": true, 
+    "event": [], 
+    "func_category": "t_function", 
+    "func_comment": "", 
+    "func_des": "更换血条{血条UI}的绑定单位为{单位}，使用血条层数{使用血条层数}", 
+    "func_id": "f0cd44a1c19b11eeaba730d042e90e85", 
+    "func_name": "街机血条-更换血条绑定单位", 
+    "func_param_list": [
+        {
+            "__tuple__": true, 
+            "items": [
+                "血条UI", 
+                true
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "单位", 
+                true
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "使用血条层数", 
+                true
+            ]
+        }
+    ], 
+    "group_id": "aij6SK19Ee+JmONYoOfhVc", 
+    "is_func": true, 
+    "is_official_func": false, 
+    "p_trigger_id": null, 
+    "trigger_id": 994664503, 
+    "trigger_name": "街机血条-更换血条绑定单位", 
+    "valid": false, 
+    "var_data": [
+        {
+            "FLOAT": {
+                "使用血条层数": 0.0
+            }, 
+            "UI_COMP": {
+                "血条UI": ""
+            }, 
+            "UNIT_ENTITY": {
+                "单位": 0
+            }
+        }, 
+        {
+            "使用血条层数": 0, 
+            "单位": 0, 
+            "血条UI": 0
+        }, 
+        [
+            "血条UI", 
+            "使用血条层数", 
+            "单位"
+        ]
+    ]
+}

@@ -1,0 +1,3740 @@
+{
+    "-2146738044": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134269933, 
+        "prop_key": "name"
+    }, 
+    "-2121073022": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 11115, 
+        "prop_key": "desc"
+    }, 
+    "-2120614501": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134255360, 
+        "prop_key": "desc"
+    }, 
+    "-2119864989": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134278171, 
+        "prop_key": "name"
+    }, 
+    "-2101492248": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20022, 
+        "prop_key": "name"
+    }, 
+    "-2091671376": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134219970, 
+        "prop_key": "name"
+    }, 
+    "-2077430002": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20043, 
+        "prop_key": "name"
+    }, 
+    "-2067646423": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2004701, 
+        "prop_key": "name"
+    }, 
+    "-2064455585": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30026, 
+        "prop_key": "desc"
+    }, 
+    "-2056157488": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 10001002, 
+        "prop_key": "name"
+    }, 
+    "-2053178870": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134267303, 
+        "prop_key": "name"
+    }, 
+    "-2047124536": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30035, 
+        "prop_key": "name"
+    }, 
+    "-2044188479": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20063, 
+        "prop_key": "desc"
+    }, 
+    "-2040763966": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2006301, 
+        "prop_key": "desc"
+    }, 
+    "-2036550804": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30024, 
+        "prop_key": "desc"
+    }, 
+    "-2035034455": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30003, 
+        "prop_key": "name"
+    }, 
+    "-2015083161": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272064, 
+        "prop_key": "name"
+    }, 
+    "-2004066765": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001701, 
+        "prop_key": "name"
+    }, 
+    "-1992902817": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134251678, 
+        "prop_key": "desc"
+    }, 
+    "-1986344520": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30002, 
+        "prop_key": "desc"
+    }, 
+    "-1976147318": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30025, 
+        "prop_key": "name"
+    }, 
+    "-1969599943": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134266708, 
+        "prop_key": "name"
+    }, 
+    "-1956058193": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134246568, 
+        "prop_key": "name"
+    }, 
+    "-1940418724": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30001, 
+        "prop_key": "desc"
+    }, 
+    "-1935667697": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 111113, 
+        "prop_key": "desc"
+    }, 
+    "-1934262414": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20006, 
+        "prop_key": "name"
+    }, 
+    "-1927453816": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30018, 
+        "prop_key": "name"
+    }, 
+    "-1912769878": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134253647, 
+        "prop_key": "desc"
+    }, 
+    "-1907516740": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134221730, 
+        "prop_key": "name"
+    }, 
+    "-1896744202": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20023, 
+        "prop_key": "desc"
+    }, 
+    "-1895292142": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30010, 
+        "prop_key": "name"
+    }, 
+    "-1891095605": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30021, 
+        "prop_key": "desc"
+    }, 
+    "-1880900340": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134251711, 
+        "prop_key": "name"
+    }, 
+    "-1880092896": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30035, 
+        "prop_key": "name"
+    }, 
+    "-1854950674": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20056, 
+        "prop_key": "desc"
+    }, 
+    "-1839309790": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134239744, 
+        "prop_key": "name"
+    }, 
+    "-1809207179": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30022, 
+        "prop_key": "name"
+    }, 
+    "-1804581779": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1001, 
+        "prop_key": "name"
+    }, 
+    "-1795481569": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20023, 
+        "prop_key": "name"
+    }, 
+    "-1792229576": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20013, 
+        "prop_key": "desc"
+    }, 
+    "-1784693627": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30015, 
+        "prop_key": "name"
+    }, 
+    "-1782212633": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1002, 
+        "prop_key": "name"
+    }, 
+    "-1772983976": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 11116, 
+        "prop_key": "desc"
+    }, 
+    "-1771296351": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20069, 
+        "prop_key": "name"
+    }, 
+    "-1760209245": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 10001, 
+        "prop_key": "name"
+    }, 
+    "-1753351508": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30024, 
+        "prop_key": "name"
+    }, 
+    "-1749101175": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20065, 
+        "prop_key": "name"
+    }, 
+    "-1741073856": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134282744, 
+        "prop_key": "name"
+    }, 
+    "-1740650517": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20032, 
+        "prop_key": "desc"
+    }, 
+    "-1730263825": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134247560, 
+        "prop_key": "desc"
+    }, 
+    "-1727705127": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134251711, 
+        "prop_key": "desc"
+    }, 
+    "-1703870586": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134235583, 
+        "prop_key": "desc"
+    }, 
+    "-1692369394": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134283123, 
+        "prop_key": "name"
+    }, 
+    "-1682476646": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134239843, 
+        "prop_key": "name"
+    }, 
+    "-1680147923": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134279166, 
+        "prop_key": "name"
+    }, 
+    "-1670619940": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134267514, 
+        "prop_key": "desc"
+    }, 
+    "-1669256715": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1010, 
+        "prop_key": "name"
+    }, 
+    "-1666540845": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134243434, 
+        "prop_key": "name"
+    }, 
+    "-1664947594": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134251678, 
+        "prop_key": "name"
+    }, 
+    "-1659994519": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134227556, 
+        "prop_key": "desc"
+    }, 
+    "-1657630348": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001101, 
+        "prop_key": "desc"
+    }, 
+    "-1646373301": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134279298, 
+        "prop_key": "name"
+    }, 
+    "-1631912763": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1006, 
+        "prop_key": "name"
+    }, 
+    "-1630573290": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30023, 
+        "prop_key": "name"
+    }, 
+    "-1624677199": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20042, 
+        "prop_key": "desc"
+    }, 
+    "-1616879148": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20060, 
+        "prop_key": "name"
+    }, 
+    "-1582308789": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134273184, 
+        "prop_key": "name"
+    }, 
+    "-1569992673": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20071, 
+        "prop_key": "name"
+    }, 
+    "-1551338297": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3004501, 
+        "prop_key": "name"
+    }, 
+    "-1551200699": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20059, 
+        "prop_key": "name"
+    }, 
+    "-1534578993": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134280119, 
+        "prop_key": "desc"
+    }, 
+    "-1533221584": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30008, 
+        "prop_key": "name"
+    }, 
+    "-1529314283": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1004, 
+        "prop_key": "desc"
+    }, 
+    "-1525891262": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20006, 
+        "prop_key": "desc"
+    }, 
+    "-1523054868": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134237316, 
+        "prop_key": "name"
+    }, 
+    "-1521279445": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 400005, 
+        "prop_key": "name"
+    }, 
+    "-1519028443": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 10001002, 
+        "prop_key": "desc"
+    }, 
+    "-1503359399": {
+        "editor_type": "projectile_all", 
+        "index_type": "object_editor", 
+        "item_key": 134259384, 
+        "prop_key": "name"
+    }, 
+    "-1497577835": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 10001001, 
+        "prop_key": "desc"
+    }, 
+    "-1492012413": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134277780, 
+        "prop_key": "desc"
+    }, 
+    "-1487326794": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134265815, 
+        "prop_key": "name"
+    }, 
+    "-1484505593": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20007, 
+        "prop_key": "desc"
+    }, 
+    "-1470832133": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134246652, 
+        "prop_key": "name"
+    }, 
+    "-1460115915": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1010, 
+        "prop_key": "name"
+    }, 
+    "-1459390427": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134246310, 
+        "prop_key": "name"
+    }, 
+    "-1459377792": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134254067, 
+        "prop_key": "name"
+    }, 
+    "-1458992816": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30020, 
+        "prop_key": "name"
+    }, 
+    "-1458660478": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134276366, 
+        "prop_key": "name"
+    }, 
+    "-1458001317": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20036, 
+        "prop_key": "desc"
+    }, 
+    "-1455673944": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134253822, 
+        "prop_key": "name"
+    }, 
+    "-1454088141": {
+        "editor_type": "projectile_all", 
+        "index_type": "object_editor", 
+        "item_key": 134249479, 
+        "prop_key": "name"
+    }, 
+    "-1452834540": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30014, 
+        "prop_key": "name"
+    }, 
+    "-1441844203": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20003, 
+        "prop_key": "name"
+    }, 
+    "-1440978297": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20020, 
+        "prop_key": "desc"
+    }, 
+    "-1437517666": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 10002, 
+        "prop_key": "name"
+    }, 
+    "-1415398756": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134226563, 
+        "prop_key": "name"
+    }, 
+    "-1411156119": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1029, 
+        "prop_key": "name"
+    }, 
+    "-1407622795": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 40007, 
+        "prop_key": "name"
+    }, 
+    "-1399193771": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134276219, 
+        "prop_key": "desc"
+    }, 
+    "-1387954038": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134274155, 
+        "prop_key": "name"
+    }, 
+    "-1387603538": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134221659, 
+        "prop_key": "name"
+    }, 
+    "-1385810700": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2004001, 
+        "prop_key": "desc"
+    }, 
+    "-1366583527": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1018, 
+        "prop_key": "name"
+    }, 
+    "-1355415409": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134258647, 
+        "prop_key": "name"
+    }, 
+    "-1351967239": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20069, 
+        "prop_key": "desc"
+    }, 
+    "-1348035210": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30014, 
+        "prop_key": "desc"
+    }, 
+    "-1347866057": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134241089, 
+        "prop_key": "name"
+    }, 
+    "-1346487088": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134260206, 
+        "prop_key": "name"
+    }, 
+    "-1341756935": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 10001007, 
+        "prop_key": "name"
+    }, 
+    "-1340716597": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20002, 
+        "prop_key": "name"
+    }, 
+    "-1340077732": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134233190, 
+        "prop_key": "desc"
+    }, 
+    "-1333436773": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30019, 
+        "prop_key": "name"
+    }, 
+    "-1332541485": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20012, 
+        "prop_key": "name"
+    }, 
+    "-1329741514": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1003, 
+        "prop_key": "name"
+    }, 
+    "-1309239186": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134247560, 
+        "prop_key": "name"
+    }, 
+    "-1282889239": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30032, 
+        "prop_key": "desc"
+    }, 
+    "-1282442386": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134271600, 
+        "prop_key": "name"
+    }, 
+    "-1281702030": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134275523, 
+        "prop_key": "name"
+    }, 
+    "-1281105791": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30022, 
+        "prop_key": "desc"
+    }, 
+    "-1272703604": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30013, 
+        "prop_key": "desc"
+    }, 
+    "-1270503662": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134232791, 
+        "prop_key": "name"
+    }, 
+    "-1269168120": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20047, 
+        "prop_key": "desc"
+    }, 
+    "-1266099594": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20015, 
+        "prop_key": "name"
+    }, 
+    "-1255804907": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134278531, 
+        "prop_key": "desc"
+    }, 
+    "-1246496070": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 4000502, 
+        "prop_key": "desc"
+    }, 
+    "-1237586698": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134277484, 
+        "prop_key": "name"
+    }, 
+    "-1233523468": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30025, 
+        "prop_key": "desc"
+    }, 
+    "-1232695614": {
+        "editor_type": "projectile_all", 
+        "index_type": "object_editor", 
+        "item_key": 134243653, 
+        "prop_key": "name"
+    }, 
+    "-1225857133": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134262634, 
+        "prop_key": "name"
+    }, 
+    "-1224055010": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134268772, 
+        "prop_key": "name"
+    }, 
+    "-1221381743": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 400001, 
+        "prop_key": "name"
+    }, 
+    "-1219855746": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30009, 
+        "prop_key": "name"
+    }, 
+    "-1218160696": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20010, 
+        "prop_key": "desc"
+    }, 
+    "-1216199992": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134242475, 
+        "prop_key": "name"
+    }, 
+    "-1213607071": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20030, 
+        "prop_key": "name"
+    }, 
+    "-1198677374": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30009, 
+        "prop_key": "desc"
+    }, 
+    "-1178332697": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134266893, 
+        "prop_key": "name"
+    }, 
+    "-1163473170": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134282937, 
+        "prop_key": "name"
+    }, 
+    "-1159805542": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1027, 
+        "prop_key": "name"
+    }, 
+    "-1157443573": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2004002, 
+        "prop_key": "name"
+    }, 
+    "-1155838818": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30024, 
+        "prop_key": "name"
+    }, 
+    "-1155572104": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30028, 
+        "prop_key": "desc"
+    }, 
+    "-1136402045": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1014, 
+        "prop_key": "name"
+    }, 
+    "-1133249097": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134246100, 
+        "prop_key": "desc"
+    }, 
+    "-1131488315": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134260891, 
+        "prop_key": "desc"
+    }, 
+    "-1127784433": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134245618, 
+        "prop_key": "name"
+    }, 
+    "-1122735859": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134270661, 
+        "prop_key": "name"
+    }, 
+    "-1092359869": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20042, 
+        "prop_key": "name"
+    }, 
+    "-1084509476": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134276000, 
+        "prop_key": "name"
+    }, 
+    "-1080670478": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134228276, 
+        "prop_key": "name"
+    }, 
+    "-1076636183": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134265106, 
+        "prop_key": "name"
+    }, 
+    "-1070255086": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20056, 
+        "prop_key": "name"
+    }, 
+    "-1064717843": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30029, 
+        "prop_key": "desc"
+    }, 
+    "-1056711472": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134237709, 
+        "prop_key": "desc"
+    }, 
+    "-1046660925": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50023, 
+        "prop_key": "name"
+    }, 
+    "-1022316992": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 20040001, 
+        "prop_key": "name"
+    }, 
+    "-1017537339": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50025, 
+        "prop_key": "name"
+    }, 
+    "-1008417469": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001201, 
+        "prop_key": "name"
+    }, 
+    "-996557666": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001701, 
+        "prop_key": "desc"
+    }, 
+    "-992091924": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3002201, 
+        "prop_key": "name"
+    }, 
+    "-991809384": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134251381, 
+        "prop_key": "name"
+    }, 
+    "-988831820": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134270758, 
+        "prop_key": "name"
+    }, 
+    "-987926949": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30020, 
+        "prop_key": "desc"
+    }, 
+    "-984821018": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20001, 
+        "prop_key": "desc"
+    }, 
+    "-982776506": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20048, 
+        "prop_key": "name"
+    }, 
+    "-975890884": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134248279, 
+        "prop_key": "name"
+    }, 
+    "-957316002": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20048, 
+        "prop_key": "desc"
+    }, 
+    "-956805008": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20004, 
+        "prop_key": "desc"
+    }, 
+    "-945268344": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20059, 
+        "prop_key": "desc"
+    }, 
+    "-923423061": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134277209, 
+        "prop_key": "desc"
+    }, 
+    "-922509572": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 134234379, 
+        "prop_key": "name"
+    }, 
+    "-920172584": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134228764, 
+        "prop_key": "name"
+    }, 
+    "-918524357": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30033, 
+        "prop_key": "name"
+    }, 
+    "-918384109": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 111112, 
+        "prop_key": "desc"
+    }, 
+    "-915571234": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1007, 
+        "prop_key": "name"
+    }, 
+    "-900658681": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30006, 
+        "prop_key": "name"
+    }, 
+    "-898342777": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134262586, 
+        "prop_key": "name"
+    }, 
+    "-891609906": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134220262, 
+        "prop_key": "name"
+    }, 
+    "-886539287": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30008, 
+        "prop_key": "name"
+    }, 
+    "-884407050": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20068, 
+        "prop_key": "desc"
+    }, 
+    "-883092400": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30028, 
+        "prop_key": "name"
+    }, 
+    "-860234967": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20039, 
+        "prop_key": "desc"
+    }, 
+    "-858040205": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20062, 
+        "prop_key": "name"
+    }, 
+    "-843131717": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1001, 
+        "prop_key": "desc"
+    }, 
+    "-841572101": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1003, 
+        "prop_key": "name"
+    }, 
+    "-839657399": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134275642, 
+        "prop_key": "name"
+    }, 
+    "-837123808": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20025, 
+        "prop_key": "desc"
+    }, 
+    "-821118586": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20064, 
+        "prop_key": "name"
+    }, 
+    "-814106358": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134239913, 
+        "prop_key": "name"
+    }, 
+    "-811662008": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134271550, 
+        "prop_key": "desc"
+    }, 
+    "-801886863": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 201357159, 
+        "prop_key": "name"
+    }, 
+    "-797740679": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134283177, 
+        "prop_key": "name"
+    }, 
+    "-796390175": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134246202, 
+        "prop_key": "name"
+    }, 
+    "-785776890": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134231116, 
+        "prop_key": "name"
+    }, 
+    "-785115659": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30020, 
+        "prop_key": "name"
+    }, 
+    "-777112149": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2005201, 
+        "prop_key": "name"
+    }, 
+    "-760801715": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134243540, 
+        "prop_key": "name"
+    }, 
+    "-756101298": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134220978, 
+        "prop_key": "name"
+    }, 
+    "-720709396": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 201343123, 
+        "prop_key": "name"
+    }, 
+    "-713054068": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134246568, 
+        "prop_key": "desc"
+    }, 
+    "-712541897": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134231693, 
+        "prop_key": "name"
+    }, 
+    "-710284441": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30009, 
+        "prop_key": "name"
+    }, 
+    "-710079628": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 4000502, 
+        "prop_key": "name"
+    }, 
+    "-708137774": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20053, 
+        "prop_key": "name"
+    }, 
+    "-707870404": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134254823, 
+        "prop_key": "desc"
+    }, 
+    "-707212185": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20058, 
+        "prop_key": "desc"
+    }, 
+    "-702850137": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001201, 
+        "prop_key": "desc"
+    }, 
+    "-700972750": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3004101, 
+        "prop_key": "name"
+    }, 
+    "-700624888": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30033, 
+        "prop_key": "desc"
+    }, 
+    "-698511445": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134239723, 
+        "prop_key": "name"
+    }, 
+    "-695901545": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2006001, 
+        "prop_key": "desc"
+    }, 
+    "-688285182": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30019, 
+        "prop_key": "name"
+    }, 
+    "-686475780": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30005, 
+        "prop_key": "name"
+    }, 
+    "-684954830": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20061, 
+        "prop_key": "name"
+    }, 
+    "-683167838": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134277209, 
+        "prop_key": "name"
+    }, 
+    "-674705673": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134254200, 
+        "prop_key": "name"
+    }, 
+    "-671385175": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30017, 
+        "prop_key": "name"
+    }, 
+    "-664100877": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20019, 
+        "prop_key": "name"
+    }, 
+    "-662339563": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20046, 
+        "prop_key": "desc"
+    }, 
+    "-661398264": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30019, 
+        "prop_key": "desc"
+    }, 
+    "-661256030": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134234549, 
+        "prop_key": "name"
+    }, 
+    "-659937870": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30030, 
+        "prop_key": "desc"
+    }, 
+    "-657158342": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134276000, 
+        "prop_key": "desc"
+    }, 
+    "-654625734": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1008, 
+        "prop_key": "name"
+    }, 
+    "-649665792": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134273799, 
+        "prop_key": "name"
+    }, 
+    "-648024362": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134246100, 
+        "prop_key": "name"
+    }, 
+    "-638529495": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30008, 
+        "prop_key": "desc"
+    }, 
+    "-636076212": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50004, 
+        "prop_key": "name"
+    }, 
+    "-635527484": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30021, 
+        "prop_key": "name"
+    }, 
+    "-626122141": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3006501, 
+        "prop_key": "name"
+    }, 
+    "-625269497": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2005201, 
+        "prop_key": "desc"
+    }, 
+    "-620061432": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134282937, 
+        "prop_key": "desc"
+    }, 
+    "-614439162": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134281283, 
+        "prop_key": "name"
+    }, 
+    "-601767343": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134255300, 
+        "prop_key": "name"
+    }, 
+    "-592805230": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 4000602, 
+        "prop_key": "name"
+    }, 
+    "-584078086": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134248861, 
+        "prop_key": "name"
+    }, 
+    "-540403196": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30031, 
+        "prop_key": "desc"
+    }, 
+    "-533437020": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30003, 
+        "prop_key": "desc"
+    }, 
+    "-518753651": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20060, 
+        "prop_key": "desc"
+    }, 
+    "-518362904": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134224498, 
+        "prop_key": "name"
+    }, 
+    "-516559218": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3000201, 
+        "prop_key": "name"
+    }, 
+    "-514683990": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3000401, 
+        "prop_key": "name"
+    }, 
+    "-513961876": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3002501, 
+        "prop_key": "name"
+    }, 
+    "-512186182": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20070, 
+        "prop_key": "desc"
+    }, 
+    "-510660247": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134231683, 
+        "prop_key": "desc"
+    }, 
+    "-509187629": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1009, 
+        "prop_key": "name"
+    }, 
+    "-506254143": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 30001, 
+        "prop_key": "desc"
+    }, 
+    "-474755027": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134264356, 
+        "prop_key": "name"
+    }, 
+    "-465974370": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30012, 
+        "prop_key": "name"
+    }, 
+    "-464945347": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1022, 
+        "prop_key": "name"
+    }, 
+    "-463896193": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20016, 
+        "prop_key": "name"
+    }, 
+    "-452799905": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272739, 
+        "prop_key": "desc"
+    }, 
+    "-429097498": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272059, 
+        "prop_key": "name"
+    }, 
+    "-426590850": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 11118, 
+        "prop_key": "desc"
+    }, 
+    "-422310914": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3004401, 
+        "prop_key": "name"
+    }, 
+    "-420343114": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1020, 
+        "prop_key": "name"
+    }, 
+    "-414137787": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30030, 
+        "prop_key": "name"
+    }, 
+    "-396597625": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30001, 
+        "prop_key": "name"
+    }, 
+    "-383027763": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134260891, 
+        "prop_key": "name"
+    }, 
+    "-381501557": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134225817, 
+        "prop_key": "name"
+    }, 
+    "-380765767": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20044, 
+        "prop_key": "name"
+    }, 
+    "-372480312": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20034, 
+        "prop_key": "desc"
+    }, 
+    "-359137130": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134283021, 
+        "prop_key": "name"
+    }, 
+    "-349351054": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30007, 
+        "prop_key": "desc"
+    }, 
+    "-344036860": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134231664, 
+        "prop_key": "desc"
+    }, 
+    "-342947910": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20031, 
+        "prop_key": "desc"
+    }, 
+    "-328017709": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1002, 
+        "prop_key": "name"
+    }, 
+    "-324883809": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134253647, 
+        "prop_key": "name"
+    }, 
+    "-316678532": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20065, 
+        "prop_key": "desc"
+    }, 
+    "-315809681": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3005301, 
+        "prop_key": "name"
+    }, 
+    "-303690155": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30018, 
+        "prop_key": "name"
+    }, 
+    "-301959401": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20049, 
+        "prop_key": "name"
+    }, 
+    "-298853648": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1004, 
+        "prop_key": "name"
+    }, 
+    "-298111559": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2004001, 
+        "prop_key": "name"
+    }, 
+    "-294846582": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134235583, 
+        "prop_key": "name"
+    }, 
+    "-291976879": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134225449, 
+        "prop_key": "name"
+    }, 
+    "-280610579": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134267303, 
+        "prop_key": "desc"
+    }, 
+    "-272371080": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20035, 
+        "prop_key": "desc"
+    }, 
+    "-269827495": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134274467, 
+        "prop_key": "name"
+    }, 
+    "-262508090": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30033, 
+        "prop_key": "name"
+    }, 
+    "-250558894": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134264800, 
+        "prop_key": "desc"
+    }, 
+    "-241417312": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134267545, 
+        "prop_key": "name"
+    }, 
+    "-238831236": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20049, 
+        "prop_key": "desc"
+    }, 
+    "-234144018": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134231116, 
+        "prop_key": "desc"
+    }, 
+    "-225151461": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3001301, 
+        "prop_key": "name"
+    }, 
+    "-221415409": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134217950, 
+        "prop_key": "name"
+    }, 
+    "-214720379": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20022, 
+        "prop_key": "desc"
+    }, 
+    "-195476643": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134248861, 
+        "prop_key": "desc"
+    }, 
+    "-194507161": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20040, 
+        "prop_key": "name"
+    }, 
+    "-170170886": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1011, 
+        "prop_key": "name"
+    }, 
+    "-168005589": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3005401, 
+        "prop_key": "name"
+    }, 
+    "-159846964": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134267216, 
+        "prop_key": "name"
+    }, 
+    "-141528535": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30013, 
+        "prop_key": "name"
+    }, 
+    "-127897054": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134236539, 
+        "prop_key": "desc"
+    }, 
+    "-124942003": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134238894, 
+        "prop_key": "name"
+    }, 
+    "-117782398": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134230711, 
+        "prop_key": "desc"
+    }, 
+    "-113769970": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20038, 
+        "prop_key": "name"
+    }, 
+    "-104231428": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30034, 
+        "prop_key": "name"
+    }, 
+    "-90923446": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20033, 
+        "prop_key": "name"
+    }, 
+    "-80669383": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 20046001, 
+        "prop_key": "name"
+    }, 
+    "-36802783": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134262007, 
+        "prop_key": "desc"
+    }, 
+    "-34843090": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 4000702, 
+        "prop_key": "desc"
+    }, 
+    "-25133778": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134230711, 
+        "prop_key": "name"
+    }, 
+    "-15376801": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20028, 
+        "prop_key": "desc"
+    }, 
+    "-8494819": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3002401, 
+        "prop_key": "name"
+    }, 
+    "-8239786": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20033, 
+        "prop_key": "desc"
+    }, 
+    "-5760737": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1003, 
+        "prop_key": "desc"
+    }, 
+    "5135403": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134248342, 
+        "prop_key": "name"
+    }, 
+    "19948201": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134231664, 
+        "prop_key": "name"
+    }, 
+    "20917331": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134277296, 
+        "prop_key": "name"
+    }, 
+    "50009667": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134230152, 
+        "prop_key": "desc"
+    }, 
+    "61297023": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134238157, 
+        "prop_key": "name"
+    }, 
+    "68633965": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134259816, 
+        "prop_key": "name"
+    }, 
+    "76716425": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20014, 
+        "prop_key": "name"
+    }, 
+    "80104906": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30029, 
+        "prop_key": "name"
+    }, 
+    "84798075": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30025, 
+        "prop_key": "name"
+    }, 
+    "90654333": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20050, 
+        "prop_key": "name"
+    }, 
+    "117823638": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30015, 
+        "prop_key": "desc"
+    }, 
+    "129242889": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30031, 
+        "prop_key": "name"
+    }, 
+    "132535343": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134261680, 
+        "prop_key": "name"
+    }, 
+    "137119902": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3006401, 
+        "prop_key": "name"
+    }, 
+    "137735324": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134256821, 
+        "prop_key": "name"
+    }, 
+    "154865917": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134257661, 
+        "prop_key": "name"
+    }, 
+    "156952523": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20003, 
+        "prop_key": "desc"
+    }, 
+    "160153572": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 40005, 
+        "prop_key": "desc"
+    }, 
+    "160922040": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134251769, 
+        "prop_key": "name"
+    }, 
+    "169675721": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134233190, 
+        "prop_key": "name"
+    }, 
+    "169833703": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134268083, 
+        "prop_key": "name"
+    }, 
+    "171387865": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134224841, 
+        "prop_key": "name"
+    }, 
+    "172581058": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20045, 
+        "prop_key": "desc"
+    }, 
+    "172779432": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30006, 
+        "prop_key": "name"
+    }, 
+    "182910470": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1015, 
+        "prop_key": "name"
+    }, 
+    "190824244": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134219970, 
+        "prop_key": "desc"
+    }, 
+    "197514509": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20064, 
+        "prop_key": "desc"
+    }, 
+    "215644744": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20067, 
+        "prop_key": "name"
+    }, 
+    "221455842": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134264800, 
+        "prop_key": "name"
+    }, 
+    "223729363": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3006201, 
+        "prop_key": "name"
+    }, 
+    "224798403": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001901, 
+        "prop_key": "desc"
+    }, 
+    "238427353": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 100201, 
+        "prop_key": "name"
+    }, 
+    "243058294": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20025, 
+        "prop_key": "name"
+    }, 
+    "245725891": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3006301, 
+        "prop_key": "name"
+    }, 
+    "247814093": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20057, 
+        "prop_key": "desc"
+    }, 
+    "249854147": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134228197, 
+        "prop_key": "desc"
+    }, 
+    "254556690": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30010, 
+        "prop_key": "desc"
+    }, 
+    "261105881": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134259795, 
+        "prop_key": "name"
+    }, 
+    "265102788": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20012, 
+        "prop_key": "desc"
+    }, 
+    "268819491": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272648, 
+        "prop_key": "name"
+    }, 
+    "269298893": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1021, 
+        "prop_key": "name"
+    }, 
+    "275483513": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134267514, 
+        "prop_key": "name"
+    }, 
+    "294950079": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1030, 
+        "prop_key": "name"
+    }, 
+    "310523596": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134282501, 
+        "prop_key": "name"
+    }, 
+    "311320312": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50003, 
+        "prop_key": "name"
+    }, 
+    "313515649": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 40001, 
+        "prop_key": "name"
+    }, 
+    "322684554": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30012, 
+        "prop_key": "desc"
+    }, 
+    "323270187": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1006, 
+        "prop_key": "name"
+    }, 
+    "329017711": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134229492, 
+        "prop_key": "name"
+    }, 
+    "337881001": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 134255714, 
+        "prop_key": "name"
+    }, 
+    "339547582": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1004, 
+        "prop_key": "name"
+    }, 
+    "346947465": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 40004, 
+        "prop_key": "name"
+    }, 
+    "354136161": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20052, 
+        "prop_key": "desc"
+    }, 
+    "357754636": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134244379, 
+        "prop_key": "desc"
+    }, 
+    "359280184": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134262247, 
+        "prop_key": "desc"
+    }, 
+    "368456580": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134253453, 
+        "prop_key": "name"
+    }, 
+    "371670377": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20062, 
+        "prop_key": "desc"
+    }, 
+    "372413470": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20005, 
+        "prop_key": "name"
+    }, 
+    "372814138": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134269488, 
+        "prop_key": "desc"
+    }, 
+    "388043036": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3001401, 
+        "prop_key": "name"
+    }, 
+    "392519471": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20039, 
+        "prop_key": "name"
+    }, 
+    "393120439": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30004, 
+        "prop_key": "name"
+    }, 
+    "394496904": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134229551, 
+        "prop_key": "name"
+    }, 
+    "396793004": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20037, 
+        "prop_key": "name"
+    }, 
+    "396994992": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134278531, 
+        "prop_key": "name"
+    }, 
+    "403637502": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134243434, 
+        "prop_key": "desc"
+    }, 
+    "407345495": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134266885, 
+        "prop_key": "name"
+    }, 
+    "409214808": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50016, 
+        "prop_key": "desc"
+    }, 
+    "410571884": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1007, 
+        "prop_key": "name"
+    }, 
+    "415873921": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20053, 
+        "prop_key": "desc"
+    }, 
+    "417855390": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20046, 
+        "prop_key": "name"
+    }, 
+    "430855897": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272059, 
+        "prop_key": "desc"
+    }, 
+    "434675590": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1012, 
+        "prop_key": "name"
+    }, 
+    "437607214": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30018, 
+        "prop_key": "desc"
+    }, 
+    "446244119": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134220978, 
+        "prop_key": "desc"
+    }, 
+    "450637206": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2004002, 
+        "prop_key": "desc"
+    }, 
+    "455862104": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20021, 
+        "prop_key": "name"
+    }, 
+    "456517646": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134239105, 
+        "prop_key": "name"
+    }, 
+    "458051886": {
+        "editor_type": "projectile_all", 
+        "index_type": "object_editor", 
+        "item_key": 134278412, 
+        "prop_key": "name"
+    }, 
+    "461288974": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30005, 
+        "prop_key": "desc"
+    }, 
+    "516267956": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 10001005, 
+        "prop_key": "name"
+    }, 
+    "516495565": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1013, 
+        "prop_key": "name"
+    }, 
+    "518303866": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1008, 
+        "prop_key": "name"
+    }, 
+    "521654015": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134255294, 
+        "prop_key": "name"
+    }, 
+    "521978844": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20032, 
+        "prop_key": "name"
+    }, 
+    "522806624": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30017, 
+        "prop_key": "desc"
+    }, 
+    "525446847": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20019, 
+        "prop_key": "desc"
+    }, 
+    "534938431": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134253260, 
+        "prop_key": "name"
+    }, 
+    "541883402": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134221094, 
+        "prop_key": "name"
+    }, 
+    "546982924": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 40002, 
+        "prop_key": "name"
+    }, 
+    "554139346": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134271550, 
+        "prop_key": "name"
+    }, 
+    "557426132": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20041, 
+        "prop_key": "desc"
+    }, 
+    "570378562": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134241259, 
+        "prop_key": "name"
+    }, 
+    "570393779": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134224560, 
+        "prop_key": "name"
+    }, 
+    "576464166": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20030, 
+        "prop_key": "desc"
+    }, 
+    "578507326": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1012, 
+        "prop_key": "name"
+    }, 
+    "579631793": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134253281, 
+        "prop_key": "desc"
+    }, 
+    "593932888": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20009, 
+        "prop_key": "desc"
+    }, 
+    "599022814": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2006301, 
+        "prop_key": "name"
+    }, 
+    "599167507": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 40001, 
+        "prop_key": "desc"
+    }, 
+    "613108048": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134238818, 
+        "prop_key": "name"
+    }, 
+    "629312591": {
+        "editor_type": "projectile_all", 
+        "index_type": "object_editor", 
+        "item_key": 134271575, 
+        "prop_key": "name"
+    }, 
+    "646836675": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134235487, 
+        "prop_key": "desc"
+    }, 
+    "650313499": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20043, 
+        "prop_key": "desc"
+    }, 
+    "654506848": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20008, 
+        "prop_key": "name"
+    }, 
+    "663081369": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50003, 
+        "prop_key": "desc"
+    }, 
+    "679499249": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30023, 
+        "prop_key": "desc"
+    }, 
+    "702880984": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20055, 
+        "prop_key": "name"
+    }, 
+    "706600938": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 111113, 
+        "prop_key": "name"
+    }, 
+    "714448693": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134280119, 
+        "prop_key": "name"
+    }, 
+    "715814663": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30026, 
+        "prop_key": "name"
+    }, 
+    "717060596": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001001, 
+        "prop_key": "name"
+    }, 
+    "733052481": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134251624, 
+        "prop_key": "name"
+    }, 
+    "738693221": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 400003, 
+        "prop_key": "name"
+    }, 
+    "763274688": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134235010, 
+        "prop_key": "name"
+    }, 
+    "769919699": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30031, 
+        "prop_key": "name"
+    }, 
+    "782870112": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272663, 
+        "prop_key": "name"
+    }, 
+    "784035165": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134236539, 
+        "prop_key": "name"
+    }, 
+    "789270545": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134267542, 
+        "prop_key": "name"
+    }, 
+    "789619629": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 10001003, 
+        "prop_key": "name"
+    }, 
+    "797006540": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20051, 
+        "prop_key": "desc"
+    }, 
+    "800637988": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134246336, 
+        "prop_key": "name"
+    }, 
+    "805687959": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 40003, 
+        "prop_key": "name"
+    }, 
+    "814672351": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134223589, 
+        "prop_key": "name"
+    }, 
+    "820848621": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134228882, 
+        "prop_key": "name"
+    }, 
+    "842774442": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20018, 
+        "prop_key": "desc"
+    }, 
+    "851609228": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30017, 
+        "prop_key": "name"
+    }, 
+    "864542399": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20028, 
+        "prop_key": "name"
+    }, 
+    "864601137": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272739, 
+        "prop_key": "name"
+    }, 
+    "870904910": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30032, 
+        "prop_key": "name"
+    }, 
+    "880644546": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30023, 
+        "prop_key": "name"
+    }, 
+    "887247813": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 100203, 
+        "prop_key": "name"
+    }, 
+    "895369029": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134271527, 
+        "prop_key": "name"
+    }, 
+    "897398836": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 60004, 
+        "prop_key": "name"
+    }, 
+    "905307192": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1009, 
+        "prop_key": "name"
+    }, 
+    "919498296": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20061, 
+        "prop_key": "desc"
+    }, 
+    "934316419": {
+        "editor_type": "projectile_all", 
+        "index_type": "object_editor", 
+        "item_key": 201364742, 
+        "prop_key": "name"
+    }, 
+    "939252580": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272605, 
+        "prop_key": "name"
+    }, 
+    "942860635": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134278244, 
+        "prop_key": "name"
+    }, 
+    "946611356": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20071, 
+        "prop_key": "desc"
+    }, 
+    "947058062": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134220536, 
+        "prop_key": "name"
+    }, 
+    "953128845": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134237709, 
+        "prop_key": "name"
+    }, 
+    "954797030": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1024, 
+        "prop_key": "name"
+    }, 
+    "956180536": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30016, 
+        "prop_key": "desc"
+    }, 
+    "959071142": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272663, 
+        "prop_key": "desc"
+    }, 
+    "960749646": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134253281, 
+        "prop_key": "name"
+    }, 
+    "965272098": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134217813, 
+        "prop_key": "name"
+    }, 
+    "971027791": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134283188, 
+        "prop_key": "name"
+    }, 
+    "974299131": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134276219, 
+        "prop_key": "name"
+    }, 
+    "981503949": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20015, 
+        "prop_key": "desc"
+    }, 
+    "991653946": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 10001006, 
+        "prop_key": "name"
+    }, 
+    "1007025916": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001601, 
+        "prop_key": "name"
+    }, 
+    "1008105242": {
+        "editor_type": "projectile_all", 
+        "index_type": "object_editor", 
+        "item_key": 134226973, 
+        "prop_key": "name"
+    }, 
+    "1010583289": {
+        "editor_type": "projectile_all", 
+        "index_type": "object_editor", 
+        "item_key": 134237934, 
+        "prop_key": "name"
+    }, 
+    "1016993779": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1025, 
+        "prop_key": "name"
+    }, 
+    "1023192604": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30027, 
+        "prop_key": "name"
+    }, 
+    "1032139738": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134249917, 
+        "prop_key": "name"
+    }, 
+    "1034078418": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 40007, 
+        "prop_key": "desc"
+    }, 
+    "1037891163": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 400004, 
+        "prop_key": "name"
+    }, 
+    "1048321117": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 4000602, 
+        "prop_key": "desc"
+    }, 
+    "1050688115": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134264067, 
+        "prop_key": "name"
+    }, 
+    "1056194458": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134277780, 
+        "prop_key": "name"
+    }, 
+    "1067129032": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20017, 
+        "prop_key": "name"
+    }, 
+    "1072517109": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134227972, 
+        "prop_key": "name"
+    }, 
+    "1079431274": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001601, 
+        "prop_key": "desc"
+    }, 
+    "1089570957": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30004, 
+        "prop_key": "desc"
+    }, 
+    "1098752086": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134269488, 
+        "prop_key": "name"
+    }, 
+    "1104502444": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 4000601, 
+        "prop_key": "name"
+    }, 
+    "1106822548": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20029, 
+        "prop_key": "name"
+    }, 
+    "1121787187": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134233630, 
+        "prop_key": "name"
+    }, 
+    "1124155395": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134261470, 
+        "prop_key": "name"
+    }, 
+    "1151430315": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3005501, 
+        "prop_key": "name"
+    }, 
+    "1152910923": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20029, 
+        "prop_key": "desc"
+    }, 
+    "1163088186": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20009, 
+        "prop_key": "name"
+    }, 
+    "1175516950": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20011, 
+        "prop_key": "desc"
+    }, 
+    "1176255502": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3000501, 
+        "prop_key": "name"
+    }, 
+    "1179830354": {
+        "editor_type": "sound_all", 
+        "index_type": "object_editor", 
+        "item_key": 134226597, 
+        "prop_key": "name"
+    }, 
+    "1184959142": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50017, 
+        "prop_key": "name"
+    }, 
+    "1198810199": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50002, 
+        "prop_key": "name"
+    }, 
+    "1213970577": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134235221, 
+        "prop_key": "name"
+    }, 
+    "1215512854": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001101, 
+        "prop_key": "name"
+    }, 
+    "1222079075": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 40006, 
+        "prop_key": "desc"
+    }, 
+    "1227687745": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 101001, 
+        "prop_key": "desc"
+    }, 
+    "1231371613": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20014, 
+        "prop_key": "desc"
+    }, 
+    "1249271257": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20011, 
+        "prop_key": "name"
+    }, 
+    "1257862940": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20017, 
+        "prop_key": "desc"
+    }, 
+    "1271587671": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134237310, 
+        "prop_key": "name"
+    }, 
+    "1274716610": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134230152, 
+        "prop_key": "name"
+    }, 
+    "1294901282": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20027, 
+        "prop_key": "desc"
+    }, 
+    "1300728077": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134227881, 
+        "prop_key": "name"
+    }, 
+    "1302353694": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2004701, 
+        "prop_key": "desc"
+    }, 
+    "1316543595": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20034, 
+        "prop_key": "name"
+    }, 
+    "1319337624": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1017, 
+        "prop_key": "name"
+    }, 
+    "1328102028": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134258426, 
+        "prop_key": "name"
+    }, 
+    "1328661336": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20063, 
+        "prop_key": "name"
+    }, 
+    "1331141604": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 111114, 
+        "prop_key": "desc"
+    }, 
+    "1351710882": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134260506, 
+        "prop_key": "name"
+    }, 
+    "1362716115": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134256690, 
+        "prop_key": "name"
+    }, 
+    "1371475824": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30032, 
+        "prop_key": "name"
+    }, 
+    "1376697027": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134250276, 
+        "prop_key": "name"
+    }, 
+    "1380754456": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30007, 
+        "prop_key": "name"
+    }, 
+    "1398901430": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134240568, 
+        "prop_key": "name"
+    }, 
+    "1406725431": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134280278, 
+        "prop_key": "name"
+    }, 
+    "1425661506": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2006001, 
+        "prop_key": "name"
+    }, 
+    "1427014225": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1005, 
+        "prop_key": "name"
+    }, 
+    "1427174222": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134257385, 
+        "prop_key": "name"
+    }, 
+    "1437523884": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134264249, 
+        "prop_key": "name"
+    }, 
+    "1441406432": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134250257, 
+        "prop_key": "name"
+    }, 
+    "1451991103": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 4000501, 
+        "prop_key": "desc"
+    }, 
+    "1453869971": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134264356, 
+        "prop_key": "desc"
+    }, 
+    "1469236597": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20052, 
+        "prop_key": "name"
+    }, 
+    "1475829416": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20036, 
+        "prop_key": "name"
+    }, 
+    "1479511691": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001901, 
+        "prop_key": "name"
+    }, 
+    "1485510060": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20058, 
+        "prop_key": "name"
+    }, 
+    "1488611241": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30015, 
+        "prop_key": "name"
+    }, 
+    "1498027020": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134249071, 
+        "prop_key": "desc"
+    }, 
+    "1506502604": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3004301, 
+        "prop_key": "name"
+    }, 
+    "1511933736": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20004, 
+        "prop_key": "name"
+    }, 
+    "1525002594": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20070, 
+        "prop_key": "name"
+    }, 
+    "1527144091": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20010, 
+        "prop_key": "name"
+    }, 
+    "1539248994": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20007, 
+        "prop_key": "name"
+    }, 
+    "1541407141": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134242303, 
+        "prop_key": "name"
+    }, 
+    "1543821719": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134238062, 
+        "prop_key": "name"
+    }, 
+    "1563369305": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 20001, 
+        "prop_key": "name"
+    }, 
+    "1569196303": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20055, 
+        "prop_key": "desc"
+    }, 
+    "1576619760": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134231693, 
+        "prop_key": "desc"
+    }, 
+    "1578136308": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3004201, 
+        "prop_key": "name"
+    }, 
+    "1578972173": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1005, 
+        "prop_key": "name"
+    }, 
+    "1582996214": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20040, 
+        "prop_key": "desc"
+    }, 
+    "1593476763": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3000301, 
+        "prop_key": "name"
+    }, 
+    "1598416031": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20031, 
+        "prop_key": "name"
+    }, 
+    "1604930707": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30034, 
+        "prop_key": "name"
+    }, 
+    "1627183976": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3001201, 
+        "prop_key": "name"
+    }, 
+    "1629568573": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 134239678, 
+        "prop_key": "name"
+    }, 
+    "1643677396": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30027, 
+        "prop_key": "desc"
+    }, 
+    "1653137251": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 5002202, 
+        "prop_key": "name"
+    }, 
+    "1656597958": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134270790, 
+        "prop_key": "name"
+    }, 
+    "1664001162": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1023, 
+        "prop_key": "name"
+    }, 
+    "1664435397": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134223412, 
+        "prop_key": "name"
+    }, 
+    "1675328156": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272648, 
+        "prop_key": "desc"
+    }, 
+    "1675981457": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50023, 
+        "prop_key": "desc"
+    }, 
+    "1676769859": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20057, 
+        "prop_key": "name"
+    }, 
+    "1677125996": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134228197, 
+        "prop_key": "name"
+    }, 
+    "1688782776": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20002, 
+        "prop_key": "desc"
+    }, 
+    "1691035161": {
+        "editor_type": "projectile_all", 
+        "index_type": "object_editor", 
+        "item_key": 134234250, 
+        "prop_key": "name"
+    }, 
+    "1701040471": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3001501, 
+        "prop_key": "name"
+    }, 
+    "1704482736": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134239216, 
+        "prop_key": "name"
+    }, 
+    "1721477315": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20066, 
+        "prop_key": "desc"
+    }, 
+    "1735668564": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20037, 
+        "prop_key": "desc"
+    }, 
+    "1739898854": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20051, 
+        "prop_key": "name"
+    }, 
+    "1765258311": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20024, 
+        "prop_key": "name"
+    }, 
+    "1765355734": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20024, 
+        "prop_key": "desc"
+    }, 
+    "1765701168": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134262007, 
+        "prop_key": "name"
+    }, 
+    "1773304266": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30010, 
+        "prop_key": "name"
+    }, 
+    "1775885646": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 201328319, 
+        "prop_key": "name"
+    }, 
+    "1778867884": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1019, 
+        "prop_key": "name"
+    }, 
+    "1797092090": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50005, 
+        "prop_key": "name"
+    }, 
+    "1798663506": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134267767, 
+        "prop_key": "name"
+    }, 
+    "1809982351": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134220262, 
+        "prop_key": "desc"
+    }, 
+    "1811056017": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20026, 
+        "prop_key": "name"
+    }, 
+    "1813538985": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134253822, 
+        "prop_key": "desc"
+    }, 
+    "1813881585": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30014, 
+        "prop_key": "name"
+    }, 
+    "1817882859": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134277251, 
+        "prop_key": "name"
+    }, 
+    "1819380556": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20005, 
+        "prop_key": "desc"
+    }, 
+    "1819534788": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30035, 
+        "prop_key": "desc"
+    }, 
+    "1835244704": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3006101, 
+        "prop_key": "name"
+    }, 
+    "1841095702": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30006, 
+        "prop_key": "desc"
+    }, 
+    "1857061656": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20041, 
+        "prop_key": "name"
+    }, 
+    "1861999696": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134282501, 
+        "prop_key": "desc"
+    }, 
+    "1864554311": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20067, 
+        "prop_key": "desc"
+    }, 
+    "1865328697": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134241259, 
+        "prop_key": "desc"
+    }, 
+    "1868710633": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50016, 
+        "prop_key": "name"
+    }, 
+    "1878951064": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20016, 
+        "prop_key": "desc"
+    }, 
+    "1880777231": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 50017, 
+        "prop_key": "desc"
+    }, 
+    "1882359644": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134227556, 
+        "prop_key": "name"
+    }, 
+    "1884602940": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20018, 
+        "prop_key": "name"
+    }, 
+    "1885469841": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134221152, 
+        "prop_key": "name"
+    }, 
+    "1886737263": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134258647, 
+        "prop_key": "desc"
+    }, 
+    "1891323386": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20008, 
+        "prop_key": "desc"
+    }, 
+    "1892968532": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 40007, 
+        "prop_key": "desc"
+    }, 
+    "1900428244": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30022, 
+        "prop_key": "name"
+    }, 
+    "1909641248": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1002, 
+        "prop_key": "desc"
+    }, 
+    "1911263197": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30012, 
+        "prop_key": "name"
+    }, 
+    "1918442324": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 4000601, 
+        "prop_key": "desc"
+    }, 
+    "1930402899": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3002301, 
+        "prop_key": "name"
+    }, 
+    "1939573830": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 1, 
+        "prop_key": "name"
+    }, 
+    "1941680839": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3005201, 
+        "prop_key": "name"
+    }, 
+    "1947572357": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20050, 
+        "prop_key": "desc"
+    }, 
+    "1959848792": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134244379, 
+        "prop_key": "name"
+    }, 
+    "1968202875": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134246310, 
+        "prop_key": "desc"
+    }, 
+    "1978944947": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 3005101, 
+        "prop_key": "name"
+    }, 
+    "1994189447": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134232369, 
+        "prop_key": "name"
+    }, 
+    "1994802943": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134231683, 
+        "prop_key": "name"
+    }, 
+    "1999258786": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134254823, 
+        "prop_key": "name"
+    }, 
+    "2017987066": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30013, 
+        "prop_key": "name"
+    }, 
+    "2021475207": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20044, 
+        "prop_key": "desc"
+    }, 
+    "2024206584": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20035, 
+        "prop_key": "name"
+    }, 
+    "2039146897": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 40002, 
+        "prop_key": "desc"
+    }, 
+    "2053899689": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20038, 
+        "prop_key": "desc"
+    }, 
+    "2056658837": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134263851, 
+        "prop_key": "name"
+    }, 
+    "2064978532": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30034, 
+        "prop_key": "desc"
+    }, 
+    "2079352925": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20026, 
+        "prop_key": "desc"
+    }, 
+    "2083671891": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1026, 
+        "prop_key": "name"
+    }, 
+    "2089719851": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134239105, 
+        "prop_key": "desc"
+    }, 
+    "2090866795": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 30001, 
+        "prop_key": "desc"
+    }, 
+    "2091511615": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20068, 
+        "prop_key": "name"
+    }, 
+    "2103173223": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134272064, 
+        "prop_key": "desc"
+    }, 
+    "2110685205": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134225660, 
+        "prop_key": "name"
+    }, 
+    "2111755237": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30011, 
+        "prop_key": "desc"
+    }, 
+    "2118181055": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 2001001, 
+        "prop_key": "desc"
+    }, 
+    "2124759343": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 20021, 
+        "prop_key": "desc"
+    }, 
+    "2125247753": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 1016, 
+        "prop_key": "name"
+    }, 
+    "2127850844": {
+        "editor_type": "ability_all", 
+        "index_type": "object_editor", 
+        "item_key": 134248865, 
+        "prop_key": "name"
+    }, 
+    "2135535674": {
+        "editor_type": "modifier_all", 
+        "index_type": "object_editor", 
+        "item_key": 100101, 
+        "prop_key": "desc"
+    }, 
+    "2135985866": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 30007, 
+        "prop_key": "name"
+    }, 
+    "2138132841": {
+        "editor_type": "editor_item", 
+        "index_type": "object_editor", 
+        "item_key": 134238851, 
+        "prop_key": "name"
+    }
+}

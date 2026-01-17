@@ -1,0 +1,21 @@
+{
+    "create_stamp": "202306120000", 
+    "editor_stamp": "202306120000", 
+    "encrypt_sections": [
+        "archive_data", 
+        "global_archive_data", 
+        "archive_table_data"
+    ], 
+    "entry_map": {
+        "id": 175897143754968813980231418450497145602, 
+        "name": "act_new"
+    }, 
+    "lobby_map": {
+        "id": "", 
+        "name": ""
+    }, 
+    "phy_mode": "2.5d", 
+    "project_id": 271663708519831121207313504834757913117, 
+    "project_name": "ProjectName001", 
+    "version": 15
+}

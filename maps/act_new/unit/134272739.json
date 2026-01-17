@@ -1,0 +1,166 @@
+{
+    "local_variable": {
+        "1007489025": {
+            "variable_dict": {
+                "INTEGER": {
+                    "\u5faa\u73af\u4e2d\u7684\u73a9\u5bb6id": 0
+                }, 
+                "ITEM_NAME": {
+                    "\u968f\u673a\u7269\u54c1": 0
+                }
+            }, 
+            "variable_length_dict": {
+                "\u5faa\u73af\u4e2d\u7684\u73a9\u5bb6id": 0, 
+                "\u968f\u673a\u7269\u54c1": 10
+            }
+        }
+    }, 
+    "trigger_dict": {
+        "1007489025": {
+            "action": [
+                {
+                    "action_type": "CALL_TRIGGER_FUNC", 
+                    "args_list": [
+                        {
+                            "arg_type": 100177, 
+                            "args_list": [
+                                {
+                                    "arg_type": 100025, 
+                                    "args_list": [], 
+                                    "sub_type": "NONE_ROLE"
+                                }, 
+                                {
+                                    "arg_type": 100004, 
+                                    "args_list": [
+                                        {
+                                            "arg_type": 100006, 
+                                            "args_list": [], 
+                                            "sub_type": "GET_UNIT_FROM_EVENT"
+                                        }
+                                    ], 
+                                    "sub_type": "UNIT_ENTITY_POINT"
+                                }, 
+                                {
+                                    "arg_type": 100032, 
+                                    "args_list": [
+                                        111114
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "op_arg": [
+                                null
+                            ], 
+                            "op_arg_enable": [
+                                false
+                            ], 
+                            "sub_type": "8b456d69b1d511ef9d03152b275093e2"
+                        }
+                    ], 
+                    "bp": false, 
+                    "call_rt_arg_idxes": [], 
+                    "element_id": 363384833330225, 
+                    "enable": true
+                }, 
+                {
+                    "action_type": "CALL_TRIGGER_FUNC", 
+                    "args_list": [
+                        {
+                            "arg_type": 100177, 
+                            "args_list": [
+                                {
+                                    "arg_type": 100025, 
+                                    "args_list": [], 
+                                    "sub_type": "NONE_ROLE"
+                                }, 
+                                {
+                                    "arg_type": 100004, 
+                                    "args_list": [
+                                        {
+                                            "arg_type": 100006, 
+                                            "args_list": [], 
+                                            "sub_type": "CUR_UNIT"
+                                        }
+                                    ], 
+                                    "sub_type": "UNIT_ENTITY_POINT"
+                                }, 
+                                {
+                                    "arg_type": 100032, 
+                                    "args_list": [
+                                        11117
+                                    ], 
+                                    "sub_type": 1
+                                }
+                            ], 
+                            "op_arg": [
+                                null
+                            ], 
+                            "op_arg_enable": [
+                                false
+                            ], 
+                            "sub_type": "8b456d69b1d511ef9d03152b275093e2"
+                        }
+                    ], 
+                    "bp": false, 
+                    "call_rt_arg_idxes": [], 
+                    "element_id": 363384833330139, 
+                    "enable": true
+                }
+            ], 
+            "call_enabled": true, 
+            "condition": [], 
+            "enabled": true, 
+            "event": [
+                {
+                    "args_list": [], 
+                    "element_id": 1007489025000002, 
+                    "enable": true, 
+                    "event_type": "UNIT_DIE"
+                }
+            ], 
+            "group_id": 134272739, 
+            "p_trigger_id": null, 
+            "trigger_id": 1007489025, 
+            "trigger_name": "\u65b0\u5efa\u89e6\u53d1\u5668", 
+            "valid": true, 
+            "var_data": [
+                {
+                    "INTEGER": {
+                        "\u5faa\u73af\u4e2d\u7684\u73a9\u5bb6id": 0
+                    }, 
+                    "ITEM_NAME": {
+                        "\u968f\u673a\u7269\u54c1": 0
+                    }
+                }, 
+                {
+                    "\u5faa\u73af\u4e2d\u7684\u73a9\u5bb6id": 0, 
+                    "\u968f\u673a\u7269\u54c1": 10
+                }, 
+                [
+                    "\u968f\u673a\u7269\u54c1", 
+                    "\u5faa\u73af\u4e2d\u7684\u73a9\u5bb6id"
+                ]
+            ]
+        }
+    }, 
+    "trigger_group_info": [
+        {
+            "_trigger_group_": true, 
+            "group": [
+                {
+                    "__tuple__": true, 
+                    "items": [
+                        1007489025, 
+                        "\u65b0\u5efa\u89e6\u53d1\u5668"
+                    ]
+                }
+            ], 
+            "key": 134272739, 
+            "name": "134272739"
+        }
+    ], 
+    "trigger_version": "1.2", 
+    "variable_dict": {}, 
+    "variable_group_info": [], 
+    "variable_length_dict": {}
+}

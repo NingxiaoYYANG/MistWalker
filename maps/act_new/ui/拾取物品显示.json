@@ -1,0 +1,633 @@
+{
+    "adapt_mode": 1, 
+    "anim_data": {}, 
+    "auto_create": true, 
+    "children": [
+        {
+            "children": [
+                {
+                    "cap_insets": {
+                        "__tuple__": true, 
+                        "items": [
+                            30.0, 
+                            30.0, 
+                            30.0, 
+                            30.0
+                        ]
+                    }, 
+                    "children": [], 
+                    "color": {
+                        "__tuple__": true, 
+                        "items": [
+                            254, 
+                            254, 
+                            254, 
+                            254
+                        ]
+                    }, 
+                    "event_list": [], 
+                    "image": 904158, 
+                    "name": "bg", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            375.0, 
+                            137.5, 
+                            50.0, 
+                            55.0, 
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            750.0, 
+                            220.0
+                        ]
+                    }, 
+                    "type": 4, 
+                    "uid": "f81b4a7e-5294-4a47-a433-18fdb281f649"
+                }, 
+                {
+                    "children": [
+                        {
+                            "cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    42.0, 
+                                    42.0, 
+                                    42.0, 
+                                    42.0
+                                ]
+                            }, 
+                            "children": [], 
+                            "event_list": [], 
+                            "image": 134275447, 
+                            "name": "holder_bg", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    32.5, 
+                                    32.5, 
+                                    50.0, 
+                                    50.0, 
+                                    0, 
+                                    0
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    70.0, 
+                                    70.0
+                                ]
+                            }, 
+                            "type": 4, 
+                            "uid": "f6fa8a4a-4299-4302-adcd-e416a138dadf"
+                        }, 
+                        {
+                            "cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    20.0, 
+                                    20.0, 
+                                    20.0, 
+                                    20.0
+                                ]
+                            }, 
+                            "children": [], 
+                            "color": {
+                                "__tuple__": true, 
+                                "items": [
+                                    3, 
+                                    120, 
+                                    166, 
+                                    255
+                                ]
+                            }, 
+                            "event_list": [], 
+                            "image": 134233907, 
+                            "name": "frame", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    32.5, 
+                                    32.5, 
+                                    50.0, 
+                                    50.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    75.0, 
+                                    75.0
+                                ]
+                            }, 
+                            "type": 4, 
+                            "uid": "a03f6975-c22a-458d-9a7c-046a22a5e010"
+                        }, 
+                        {
+                            "cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    21.0, 
+                                    21.0, 
+                                    21.0, 
+                                    21.0
+                                ]
+                            }, 
+                            "children": [], 
+                            "event_list": [], 
+                            "image": 130637, 
+                            "name": "icon", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    32.5, 
+                                    32.5, 
+                                    50.0, 
+                                    50.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    65.0, 
+                                    65.0
+                                ]
+                            }, 
+                            "type": 4, 
+                            "uid": "97655c4e-7b27-415f-be2d-928be5c45e36"
+                        }
+                    ], 
+                    "event_list": [], 
+                    "name": "\u7269\u54c1holder", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            375.0, 
+                            237.5, 
+                            50.0, 
+                            95.0, 
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            65.0, 
+                            65.0
+                        ]
+                    }, 
+                    "type": 7, 
+                    "uid": "e8ad10ac-226b-4b54-bda7-cd5b3f42597e"
+                }, 
+                {
+                    "alignment": {
+                        "__tuple__": true, 
+                        "items": [
+                            2, 
+                            8
+                        ]
+                    }, 
+                    "children": [], 
+                    "event_list": [], 
+                    "font": {
+                        "__tuple__": true, 
+                        "items": [
+                            "HKXinZongYiW7", 
+                            35
+                        ]
+                    }, 
+                    "font_color": [
+                        255, 
+                        218, 
+                        161, 
+                        255
+                    ], 
+                    "name": "\u7269\u54c1\u540d\u79f0", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            375.0, 
+                            175.0, 
+                            50.0, 
+                            70.0, 
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            350.0, 
+                            50.0
+                        ]
+                    }, 
+                    "text": {
+                        "__tuple__": true, 
+                        "items": [
+                            "\u83f2\u5965\u5a1c\u7684\u6212\u5c3a", 
+                            false
+                        ]
+                    }, 
+                    "type": 3, 
+                    "uid": "a0600ad3-0fba-411a-bef6-c93c1ed13078"
+                }, 
+                {
+                    "alignment": {
+                        "__tuple__": true, 
+                        "items": [
+                            2, 
+                            8
+                        ]
+                    }, 
+                    "border": true, 
+                    "children": [], 
+                    "event_list": [], 
+                    "font": {
+                        "__tuple__": true, 
+                        "items": [
+                            "HKXinZongYiW7", 
+                            24
+                        ]
+                    }, 
+                    "label_effect": {
+                        "__tuple__": true, 
+                        "items": [
+                            false, 
+                            false, 
+                            false, 
+                            false, 
+                            true, 
+                            false
+                        ]
+                    }, 
+                    "name": "\u5546\u54c1\u6587\u672c", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            50.0002, 
+                            220.0, 
+                            6.6667, 
+                            88.0, 
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            100.0, 
+                            52.0
+                        ]
+                    }, 
+                    "text": {
+                        "__tuple__": true, 
+                        "items": [
+                            "\u5546\u54c1", 
+                            false
+                        ]
+                    }, 
+                    "text_border_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            163, 
+                            128, 
+                            97, 
+                            255
+                        ]
+                    }, 
+                    "text_border_width": 8, 
+                    "type": 3, 
+                    "uid": "cf3e5a04-d673-4aef-810c-2c11f090df63", 
+                    "visible": false
+                }, 
+                {
+                    "alignment": {
+                        "__tuple__": true, 
+                        "items": [
+                            2, 
+                            8
+                        ]
+                    }, 
+                    "children": [], 
+                    "event_list": [], 
+                    "font": {
+                        "__tuple__": true, 
+                        "items": [
+                            "HKXinZongYiW7", 
+                            15
+                        ]
+                    }, 
+                    "font_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            40, 
+                            135, 
+                            212, 
+                            254
+                        ]
+                    }, 
+                    "name": "\u7269\u54c1\u7f81\u7eca", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            375.0, 
+                            143.75, 
+                            50.0, 
+                            57.5, 
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            350.0, 
+                            50.0
+                        ]
+                    }, 
+                    "text": {
+                        "__tuple__": true, 
+                        "items": [
+                            "\u4f20\u5947\u7684\u83f2\u5965\u5a1c", 
+                            false
+                        ]
+                    }, 
+                    "type": 3, 
+                    "uid": "2594c10d-54f3-4af0-9a4c-04fa7be40a0e"
+                }, 
+                {
+                    "cap_insets": {
+                        "__tuple__": true, 
+                        "items": [
+                            28.0, 
+                            25.0, 
+                            28.0, 
+                            25.0
+                        ]
+                    }, 
+                    "children": [], 
+                    "event_list": [], 
+                    "image": 131790, 
+                    "name": "build\u6216\u6b66\u5668", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            375.0, 
+                            112.5, 
+                            50.0, 
+                            45.0, 
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            50.0, 
+                            50.0
+                        ]
+                    }, 
+                    "type": 4, 
+                    "uid": "4c71fbc7-92ea-4eb1-8b71-6da9f8bb2b5a"
+                }, 
+                {
+                    "alignment": {
+                        "__tuple__": true, 
+                        "items": [
+                            2, 
+                            8
+                        ]
+                    }, 
+                    "children": [], 
+                    "event_list": [], 
+                    "font": {
+                        "__tuple__": true, 
+                        "items": [
+                            "HKXinZongYiW7", 
+                            19
+                        ]
+                    }, 
+                    "name": "\u7269\u54c1\u63cf\u8ff0", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            375.0, 
+                            75.0, 
+                            50.0, 
+                            30.0, 
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            600.0, 
+                            100.0
+                        ]
+                    }, 
+                    "text": {
+                        "__tuple__": true, 
+                        "items": [
+                            "\u66ff\u6362\u8fd1\u6218\u6b66\u5668\u4e3a\u6212\u5c3a\uff0c\u8010\u529b\u6d88\u8017\u51cf\u5c1150%\uff1b\u653b\u901f+10%\uff1b\u66b4\u51fb+30% ", 
+                            false
+                        ]
+                    }, 
+                    "type": 3, 
+                    "uid": "aa3442b0-eeee-448d-b89c-1f350142cb9c"
+                }, 
+                {
+                    "children": [
+                        {
+                            "cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    10.0, 
+                                    10.0, 
+                                    10.0, 
+                                    10.0
+                                ]
+                            }, 
+                            "children": [], 
+                            "event_list": [], 
+                            "image": 134227227, 
+                            "name": "\u91d1\u5e01\u56fe\u6807", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    25.0, 
+                                    20.0, 
+                                    20.0, 
+                                    50.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    40.0, 
+                                    40.0
+                                ]
+                            }, 
+                            "type": 4, 
+                            "uid": "5aaaa9b6-be17-45bf-950f-523fb50de1c9"
+                        }, 
+                        {
+                            "children": [], 
+                            "event_list": [], 
+                            "font_color": {
+                                "__tuple__": true, 
+                                "items": [
+                                    242, 
+                                    156, 
+                                    80, 
+                                    255
+                                ]
+                            }, 
+                            "name": "\u94b1", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    87.5, 
+                                    20.0, 
+                                    70.0, 
+                                    50.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    80.0, 
+                                    40.0
+                                ]
+                            }, 
+                            "text": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "10", 
+                                    false
+                                ]
+                            }, 
+                            "type": 3, 
+                            "uid": "1c2fe099-6128-4e3a-bb90-06ce36852993"
+                        }
+                    ], 
+                    "event_list": [], 
+                    "name": "\u4ef7\u683c", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            675.0, 
+                            225.0, 
+                            90.0, 
+                            90.0, 
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            125.0, 
+                            40.0
+                        ]
+                    }, 
+                    "type": 7, 
+                    "uid": "874e0f72-a959-4301-bcad-9cf3ad19e154", 
+                    "visible": false
+                }
+            ], 
+            "event_list": [
+                {
+                    "action_list": [
+                        {
+                            "anim_duration": 3.0, 
+                            "anim_id": null, 
+                            "anim_type": 7, 
+                            "comp": "6bb21af1-7fc6-4bca-a7e4-b77566a74a0a", 
+                            "ease_type": 0, 
+                            "name": "Anim_2", 
+                            "open_timeline": false, 
+                            "type": 1
+                        }
+                    ], 
+                    "enabled": true, 
+                    "name": "\u7269\u54c1\u663e\u793a_\u6e10\u9690", 
+                    "not_wait_network": false, 
+                    "sound_id": null, 
+                    "type": -1
+                }
+            ], 
+            "name": "\u663e\u793a\u677f", 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    960.0, 
+                    810.0, 
+                    50.0, 
+                    75.0, 
+                    1, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    750.0, 
+                    250.0
+                ]
+            }, 
+            "type": 7, 
+            "uid": "6bb21af1-7fc6-4bca-a7e4-b77566a74a0a"
+        }
+    ], 
+    "name": "\u62fe\u53d6\u7269\u54c1\u663e\u793a", 
+    "opacity": 1.0, 
+    "script_name": "", 
+    "type": 2, 
+    "ui_anims": [], 
+    "uid": "d8c445dd-4210-437b-b164-790f54276dbf", 
+    "visible": false, 
+    "zorder": 399
+}

@@ -1,0 +1,70 @@
+{
+    "action": [
+        {
+            "action_type": "CALL_TRIGGER_FUNC", 
+            "args_list": [
+                {
+                    "arg_type": 100177, 
+                    "args_list": [
+                        {
+                            "arg_type": 100070, 
+                            "args_list": [
+                                [
+                                    "UI_COMP", 
+                                    "血条UI", 
+                                    "local"
+                                ]
+                            ], 
+                            "sub_type": "VARIABLE"
+                        }
+                    ], 
+                    "op_arg": [], 
+                    "op_arg_enable": [], 
+                    "sub_type": "351fcdf0936911eeb2e430d042e9144c"
+                }
+            ], 
+            "bp": false, 
+            "call_rt_arg_idxes": [], 
+            "element_id": 1231671352000001, 
+            "enable": true
+        }
+    ], 
+    "call_enabled": false, 
+    "condition": [], 
+    "enabled": true, 
+    "event": [], 
+    "func_category": "t_function", 
+    "func_comment": "", 
+    "func_des": "注销血条{血条UI}", 
+    "func_id": "25dde76ec19d11eea31730d042e90e85", 
+    "func_name": "街机血条-注销血条", 
+    "func_param_list": [
+        {
+            "__tuple__": true, 
+            "items": [
+                "血条UI", 
+                true
+            ]
+        }
+    ], 
+    "group_id": "aij6SK19Ee+JmONYoOfhVc", 
+    "is_func": true, 
+    "is_official_func": false, 
+    "p_trigger_id": null, 
+    "trigger_id": 1231671352, 
+    "trigger_name": "街机血条-注销血条", 
+    "valid": false, 
+    "var_data": [
+        {
+            "UI_COMP": {
+                "血条UI": ""
+            }
+        }, 
+        {
+            "血条UI": 0
+        }, 
+        [
+            "血条UI"
+        ]
+    ]
+}

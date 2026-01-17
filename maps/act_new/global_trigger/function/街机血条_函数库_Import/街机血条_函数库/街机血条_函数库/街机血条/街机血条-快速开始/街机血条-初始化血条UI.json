@@ -1,0 +1,185 @@
+{
+    "action": [
+        {
+            "action_type": "CALL_TRIGGER_FUNC", 
+            "args_list": [
+                {
+                    "arg_type": 100177, 
+                    "args_list": [
+                        {
+                            "arg_type": 100070, 
+                            "args_list": [
+                                [
+                                    "UI_COMP", 
+                                    "血条UI", 
+                                    "local"
+                                ]
+                            ], 
+                            "sub_type": "VARIABLE"
+                        }, 
+                        {
+                            "arg_type": 100002, 
+                            "args_list": [
+                                5
+                            ], 
+                            "sub_type": 1
+                        }, 
+                        {
+                            "arg_type": 100002, 
+                            "args_list": [
+                                10
+                            ], 
+                            "sub_type": 1
+                        }, 
+                        {
+                            "arg_type": 100001, 
+                            "args_list": [
+                                [
+                                    "BOOLEAN", 
+                                    "血条显示与存活状态同步", 
+                                    "local"
+                                ]
+                            ], 
+                            "sub_type": "VARIABLE"
+                        }
+                    ], 
+                    "op_arg": [], 
+                    "op_arg_enable": [], 
+                    "sub_type": "6823988f8dbe11eebbda30d042e9144c"
+                }
+            ], 
+            "bp": false, 
+            "call_rt_arg_idxes": [], 
+            "element_id": 457117750000001, 
+            "enable": true
+        }, 
+        {
+            "action_type": "SEND_CUSTOM_EVENT", 
+            "args_list": [
+                {
+                    "arg_type": 100238, 
+                    "args_list": [
+                        1188911319
+                    ], 
+                    "sub_type": 1
+                }, 
+                {
+                    "arg_type": 100000, 
+                    "args_list": [
+                        {
+                            "arg_type": 100002, 
+                            "args_list": [
+                                [
+                                    "INTEGER", 
+                                    "使用血条层数", 
+                                    "local"
+                                ]
+                            ], 
+                            "sub_type": 6
+                        }
+                    ], 
+                    "sub_type": "I2F"
+                }, 
+                {
+                    "arg_type": 100070, 
+                    "args_list": [
+                        [
+                            "UI_COMP", 
+                            "血条UI", 
+                            "local"
+                        ]
+                    ], 
+                    "sub_type": "VARIABLE"
+                }, 
+                {
+                    "arg_type": 100006, 
+                    "args_list": [
+                        [
+                            "UNIT_ENTITY", 
+                            "单位", 
+                            "local"
+                        ]
+                    ], 
+                    "sub_type": 11
+                }
+            ], 
+            "bp": false, 
+            "element_id": 457117750000002, 
+            "enable": true
+        }
+    ], 
+    "call_enabled": false, 
+    "condition": [], 
+    "enabled": true, 
+    "event": [], 
+    "func_category": "t_function", 
+    "func_comment": "", 
+    "func_des": "初始化血条UI{血条UI},绑定单位{单位}，使用血条数{使用血条层数}", 
+    "func_id": "8dfeed0fc19b11ee8ffc30d042e90e85", 
+    "func_name": "街机血条-初始化血条UI", 
+    "func_param_list": [
+        {
+            "__tuple__": true, 
+            "items": [
+                "血条UI", 
+                true
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "单位", 
+                true
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "使用血条层数", 
+                true
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "血条显示与存活状态同步", 
+                false
+            ]
+        }
+    ], 
+    "group_id": "aij6SK19Ee+JmONYoOfhVc", 
+    "is_func": true, 
+    "is_official_func": false, 
+    "p_trigger_id": null, 
+    "trigger_id": 457117750, 
+    "trigger_name": "街机血条-初始化血条UI", 
+    "valid": false, 
+    "var_data": [
+        {
+            "BOOLEAN": {
+                "血条显示与存活状态同步": false
+            }, 
+            "INTEGER": {
+                "使用血条层数": 0
+            }, 
+            "UI_COMP": {
+                "血条UI": ""
+            }, 
+            "UNIT_ENTITY": {
+                "单位": 0
+            }
+        }, 
+        {
+            "使用血条层数": 0, 
+            "单位": 0, 
+            "血条UI": 0, 
+            "血条显示与存活状态同步": 0
+        }, 
+        [
+            "血条UI", 
+            "使用血条层数", 
+            "血条显示与存活状态同步", 
+            "单位"
+        ]
+    ]
+}

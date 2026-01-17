@@ -1,0 +1,38 @@
+{
+    "describe": 355322136, 
+    "editor_res": false, 
+    "key": 200504, 
+    "map_name": "M4scene", 
+    "model_id": 280016, 
+    "name": 1231941560, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Magical", 
+            "code_Middle ages", 
+            "code_Prop", 
+            "code_Wooden", 
+            "code_Brown", 
+            "code_Chest"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/200504", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Prop", 
+    "rigidbody_offset": [
+        0.0, 
+        0.5045000000000001, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_200504"
+}

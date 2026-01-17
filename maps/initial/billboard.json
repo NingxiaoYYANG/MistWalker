@@ -1,0 +1,1038 @@
+{
+    "134279195": {
+        "name": "\u81ea\u5b9a\u4e49\u4e3b\u89d2\u8840\u6761", 
+        "node": {
+            "image": [
+                {
+                    "distinguish_foe": false, 
+                    "enemy_picture": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "enemy_picture_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "enemy_picture_scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "friend_picture": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "friend_picture_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "friend_picture_scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "hover_show": false, 
+                    "name": "\u8840\u6761\u5e95\u56fe", 
+                    "node_id": 1420989614, 
+                    "node_type": "picture", 
+                    "offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            -2.0, 
+                            11.0
+                        ]
+                    }, 
+                    "player_picture": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/dm22_bar_green_bg", 
+                            [
+                                392, 
+                                52
+                            ], 
+                            904529
+                        ]
+                    }, 
+                    "scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            0.7, 
+                            0.6
+                        ]
+                    }, 
+                    "show_type": "follow_object"
+                }, 
+                {
+                    "distinguish_foe": false, 
+                    "enemy_picture": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "enemy_picture_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "enemy_picture_scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "friend_picture": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "friend_picture_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "friend_picture_scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "hover_show": false, 
+                    "name": "\u8010\u529b\u6761\u5e95\u56fe", 
+                    "node_id": 1491992655, 
+                    "node_type": "picture", 
+                    "offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            -2.4422291333605344, 
+                            -9.115541733278937
+                        ]
+                    }, 
+                    "player_picture": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/dm22_bar_green_bg", 
+                            [
+                                392, 
+                                52
+                            ], 
+                            904529
+                        ]
+                    }, 
+                    "scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            0.7, 
+                            0.46
+                        ]
+                    }, 
+                    "show_type": "follow_object"
+                }, 
+                {
+                    "bind_attribute": "mp", 
+                    "calibration_png": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "distinguish_foe": true, 
+                    "enemy_blend_path": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "enemy_blood_bar": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "enemy_blood_bar_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "enemy_blood_bar_scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "enemy_calibration_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "friend_blend_path": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "friend_blood_bar": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_06", 
+                            [
+                                116, 
+                                8
+                            ], 
+                            134225
+                        ]
+                    }, 
+                    "friend_blood_bar_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "friend_blood_bar_scale ": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "friend_calibration_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "hit_points": 100, 
+                    "name": "\u8010\u529b\u6761", 
+                    "need_decline_effect": false, 
+                    "node_id": 1198148112, 
+                    "node_type": "picture_group", 
+                    "offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            -2.469154292647765, 
+                            -8.530845707352231
+                        ]
+                    }, 
+                    "player_blend_path": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "player_blood_bar": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            2.1, 
+                            0.86
+                        ]
+                    }, 
+                    "shield_com": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "shield_mag": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "shield_phy": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "show_calibration": false, 
+                    "show_type": "follow_object", 
+                    "use_shield": false
+                }, 
+                {
+                    "bind_attribute": "hp", 
+                    "calibration_png": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "distinguish_foe": true, 
+                    "enemy_blend_path": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "enemy_blood_bar": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "enemy_blood_bar_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "enemy_blood_bar_scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "enemy_calibration_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "friend_blend_path": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_04", 
+                            [
+                                116, 
+                                8
+                            ], 
+                            134223
+                        ]
+                    }, 
+                    "friend_blood_bar": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                116, 
+                                8
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "friend_blood_bar_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "friend_blood_bar_scale ": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "friend_calibration_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "hit_points": 100, 
+                    "name": "\u8840\u6761", 
+                    "need_decline_effect": true, 
+                    "node_id": 1258036655, 
+                    "node_type": "picture_group", 
+                    "offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            -3.0, 
+                            12.0
+                        ]
+                    }, 
+                    "player_blend_path": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_04", 
+                            [
+                                116, 
+                                8
+                            ], 
+                            134223
+                        ]
+                    }, 
+                    "player_blood_bar": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_07", 
+                            [
+                                116, 
+                                8
+                            ], 
+                            134226
+                        ]
+                    }, 
+                    "scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            2.2155172413793105, 
+                            2.0
+                        ]
+                    }, 
+                    "shield_com": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_08", 
+                            [
+                                116, 
+                                8
+                            ], 
+                            134227
+                        ]
+                    }, 
+                    "shield_mag": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_02", 
+                            [
+                                116, 
+                                8
+                            ], 
+                            134221
+                        ]
+                    }, 
+                    "shield_phy": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_04", 
+                            [
+                                116, 
+                                8
+                            ], 
+                            134223
+                        ]
+                    }, 
+                    "show_calibration": false, 
+                    "show_type": "follow_object", 
+                    "use_shield": true
+                }, 
+                {
+                    "distinguish_foe": false, 
+                    "enemy_picture": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "enemy_picture_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "enemy_picture_scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "friend_picture": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "friend_picture_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "friend_picture_scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "hover_show": false, 
+                    "name": "\u65b0\u7684\u56fe\u7247", 
+                    "node_id": 1149087780, 
+                    "node_type": "picture", 
+                    "offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            -4.752186588921276, 
+                            48.832153269471064
+                        ]
+                    }, 
+                    "player_picture": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/Tem_AVG_bs7", 
+                            [
+                                100, 
+                                72
+                            ], 
+                            133853
+                        ]
+                    }, 
+                    "scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            3.05, 
+                            0.5138888888888888
+                        ]
+                    }, 
+                    "show_type": "follow_object"
+                }, 
+                {
+                    "bind_attribute": "exp", 
+                    "calibration_png": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "distinguish_foe": false, 
+                    "enemy_blend_path": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "enemy_blood_bar": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "enemy_blood_bar_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "enemy_blood_bar_scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "enemy_calibration_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "friend_blend_path": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "friend_blood_bar": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "friend_blood_bar_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "friend_blood_bar_scale ": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "friend_calibration_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "hit_points": 100, 
+                    "name": "\u4e0a\u5f39\u8bfb\u6761", 
+                    "need_decline_effect": false, 
+                    "node_id": 1792569881, 
+                    "node_type": "picture_group", 
+                    "offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            -2.0, 
+                            -26.0
+                        ]
+                    }, 
+                    "player_blend_path": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "player_blood_bar": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_08", 
+                            [
+                                4, 
+                                4
+                            ], 
+                            134227
+                        ]
+                    }, 
+                    "scale": {
+                        "__tuple__": true, 
+                        "items": [
+                            65.75, 
+                            2.75
+                        ]
+                    }, 
+                    "shield_com": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "shield_mag": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "shield_phy": {
+                        "__tuple__": true, 
+                        "items": [
+                            "ui/RL_Blood-bar_03", 
+                            [
+                                122, 
+                                14
+                            ], 
+                            134222
+                        ]
+                    }, 
+                    "show_calibration": false, 
+                    "show_type": "follow_object", 
+                    "use_shield": false, 
+                    "visible": false
+                }
+            ], 
+            "text": [
+                {
+                    "bind_attribute": "name", 
+                    "distinguish_foe": false, 
+                    "foe_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            0.5, 
+                            0.5, 
+                            1
+                        ]
+                    }, 
+                    "foe_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "font": {
+                        "__tuple__": true, 
+                        "items": [
+                            "HKXinZongYiW7", 
+                            40, 
+                            4000005
+                        ]
+                    }, 
+                    "friend_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            0.5, 
+                            0.5, 
+                            1
+                        ]
+                    }, 
+                    "friend_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "hover_show": false, 
+                    "name": "\u73a9\u5bb6\u540d\u79f0", 
+                    "node_id": 1661218308, 
+                    "node_type": "text", 
+                    "offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            -1.5063448506865313, 
+                            93.99154019908462
+                        ]
+                    }, 
+                    "player_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            0.996078431372549, 
+                            0.996078431372549, 
+                            0.996078431372549, 
+                            1.0
+                        ]
+                    }, 
+                    "show_type": "name", 
+                    "stroke_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            0.0, 
+                            0.0, 
+                            0.0, 
+                            1.0
+                        ]
+                    }, 
+                    "stroke_width": 1, 
+                    "text": "", 
+                    "use_stroke": true, 
+                    "visible": true
+                }, 
+                {
+                    "bind_attribute": "name", 
+                    "distinguish_foe": false, 
+                    "foe_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            0.5, 
+                            0.5, 
+                            1
+                        ]
+                    }, 
+                    "foe_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "font": {
+                        "__tuple__": true, 
+                        "items": [
+                            "HKXinZongYiW9", 
+                            30, 
+                            4000006
+                        ]
+                    }, 
+                    "friend_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            0.5, 
+                            0.5, 
+                            1
+                        ]
+                    }, 
+                    "friend_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "hover_show": false, 
+                    "name": "\u5b50\u5f39", 
+                    "node_id": 1840209313, 
+                    "node_type": "text", 
+                    "offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            58.41399241436774, 
+                            46.70869440670893
+                        ]
+                    }, 
+                    "player_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            0.996078431372549, 
+                            0.996078431372549, 
+                            0.996078431372549, 
+                            1.0
+                        ]
+                    }, 
+                    "show_type": "name", 
+                    "stroke_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            0.0, 
+                            0.0, 
+                            0.0, 
+                            1.0
+                        ]
+                    }, 
+                    "stroke_width": 1, 
+                    "text": "", 
+                    "use_stroke": true, 
+                    "visible": true
+                }, 
+                {
+                    "bind_attribute": "name", 
+                    "distinguish_foe": false, 
+                    "foe_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            0.5, 
+                            0.5, 
+                            1
+                        ]
+                    }, 
+                    "foe_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "font": {
+                        "__tuple__": true, 
+                        "items": [
+                            "HKXinZongYiW9", 
+                            28, 
+                            4000006
+                        ]
+                    }, 
+                    "friend_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            1, 
+                            0.5, 
+                            0.5, 
+                            1
+                        ]
+                    }, 
+                    "friend_offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "hover_show": false, 
+                    "name": "\u5f39\u836f\u7c7b\u578b", 
+                    "node_id": 1724048714, 
+                    "node_type": "text", 
+                    "offset": {
+                        "__tuple__": true, 
+                        "items": [
+                            -70.79894539715939, 
+                            47.66662860079474
+                        ]
+                    }, 
+                    "player_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            0.996078431372549, 
+                            0.996078431372549, 
+                            0.996078431372549, 
+                            1.0
+                        ]
+                    }, 
+                    "show_type": "name", 
+                    "stroke_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            0.0, 
+                            0.0, 
+                            0.0, 
+                            1.0
+                        ]
+                    }, 
+                    "stroke_width": 1, 
+                    "text": "\u5f39\u836f\uff1a", 
+                    "use_stroke": true, 
+                    "visible": true
+                }
+            ]
+        }
+    }, 
+    "batch_png_size": [
+        {
+            "__tuple__": true, 
+            "items": [
+                512, 
+                128
+            ]
+        }
+    ]
+}

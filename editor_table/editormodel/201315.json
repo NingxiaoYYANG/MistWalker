@@ -1,0 +1,47 @@
+{
+    "describe": 58550490, 
+    "editor_res": false, 
+    "key": 201315, 
+    "map_name": "h70t3", 
+    "model_id": 210273, 
+    "name": -1341152764, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Modern", 
+            "code_Doomsday", 
+            "code_FPS", 
+            "code_Street facilities", 
+            "code_Paper", 
+            "code_Blue", 
+            "code_Billboard", 
+            "P7(\u672b\u4e16\u751f\u5b58\u7cfb\u5217)"
+        ]
+    }, 
+    "pickbound": {
+        "__tuple__": true, 
+        "items": [
+            1.0, 
+            0.79
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/201315", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Prop,code_Street furniture", 
+    "rigidbody_offset": [
+        0.0, 
+        0.395, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_201315"
+}

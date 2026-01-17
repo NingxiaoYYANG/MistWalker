@@ -1,0 +1,93 @@
+{
+    "describe": -489344043, 
+    "editor_res": false, 
+    "key": 207552, 
+    "map_name": "dm9\u89d2\u8272", 
+    "model_id": 557514, 
+    "name": -1316933700, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "\u5199\u5b9e", 
+            "\u82f1\u96c4", 
+            "\u73b0\u4ee3", 
+            "\u4e9a\u6d32", 
+            "\u7537\u6027", 
+            "\u6210\u5e74", 
+            "\u5f3a\u58ee", 
+            "\u9ec4\u8272", 
+            "P17(\u90fd\u5e02\u672b\u4e16\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/207552", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_Role,code_Hero", 
+    "rigidbody_offset": [
+        0.0, 
+        0.9142, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {
+        "attack1": {
+            "__tuple__": true, 
+            "items": [
+                "attack1", 
+                "biped-L-Weapon-Bone", 
+                0.0, 
+                -0.012009554542601109, 
+                0.004823886323720217, 
+                0.0, 
+                0.0, 
+                0.0
+            ]
+        }, 
+        "attack2": {
+            "__tuple__": true, 
+            "items": [
+                "attack2", 
+                "biped-R-Weapon-Bone", 
+                0.0, 
+                -0.013383697718381882, 
+                -0.02079581469297409, 
+                0.0, 
+                0.0, 
+                0.0
+            ]
+        }, 
+        "default_1": {
+            "__tuple__": true, 
+            "items": [
+                "default_1", 
+                "Scene Root", 
+                0.0, 
+                1.2829278707504272, 
+                0.332802414894104, 
+                0.0, 
+                0.0, 
+                0.0
+            ]
+        }, 
+        "head": {
+            "__tuple__": true, 
+            "items": [
+                "head", 
+                "biped-Head", 
+                0.0, 
+                0.0, 
+                0.0, 
+                0.0, 
+                0.0, 
+                1.5707963267948966
+            ]
+        }
+    }, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_207552"
+}

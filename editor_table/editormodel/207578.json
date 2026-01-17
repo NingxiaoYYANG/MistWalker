@@ -1,0 +1,39 @@
+{
+    "describe": -2137284780, 
+    "editor_res": false, 
+    "key": 207578, 
+    "map_name": "dm11", 
+    "model_id": 556026, 
+    "name": 569300316, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "\u5199\u5b9e", 
+            "\u53e4\u4ee3", 
+            "\u51b7\u5175\u5668", 
+            "\u5200", 
+            "\u7ea2\u8272", 
+            "\u94f6\u8272", 
+            "P18(\u56fd\u98ce\u6b66\u4fa0\u7cfb\u5217)"
+        ]
+    }, 
+    "pickbound": {
+        "__tuple__": true, 
+        "items": [
+            1.0, 
+            0.05
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/207578", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_Role,code_Weapon", 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_207578"
+}

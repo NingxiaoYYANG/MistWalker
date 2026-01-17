@@ -1,0 +1,55 @@
+{
+    "adapt_mode": 2, 
+    "anim_data": {}, 
+    "auto_create": true, 
+    "children": [
+        {
+            "bg_image": 999, 
+            "block_scrolling": true, 
+            "cap_insets": {
+                "__tuple__": true, 
+                "items": [
+                    42.0, 
+                    42.0, 
+                    42.0, 
+                    42.0
+                ]
+            }, 
+            "children": [], 
+            "event_list": [], 
+            "layout_type": 1, 
+            "margin": 10.0, 
+            "name": "stack", 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    1719.9994, 
+                    855.0004, 
+                    89.5833, 
+                    79.1667, 
+                    0, 
+                    0
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    400.0, 
+                    450.0
+                ]
+            }, 
+            "type": 10, 
+            "uid": "af426f2b-270a-4141-a004-1c344a705cdf"
+        }
+    ], 
+    "name": "\u6210\u5c31\u63d0\u793a", 
+    "opacity": 1.0, 
+    "script_name": "", 
+    "type": 2, 
+    "ui_anims": [], 
+    "uid": "2c905122-35cb-4717-b1ed-fd31598d14dd", 
+    "visible": true, 
+    "zorder": 499
+}

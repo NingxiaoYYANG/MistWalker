@@ -1,0 +1,41 @@
+{
+    "action": [], 
+    "call_enabled": true, 
+    "condition": [], 
+    "enabled": true, 
+    "event": [], 
+    "func_category": "t_function", 
+    "func_comment": "", 
+    "func_des": "函数描述{poi_id}", 
+    "func_id": "5656f24004b611f0afeea9254c43b6db", 
+    "func_name": "获取poi关卡信息", 
+    "func_param_list": [
+        {
+            "__tuple__": true, 
+            "items": [
+                "poi_id", 
+                true
+            ]
+        }
+    ], 
+    "group_id": "So43OwS2EfCbLqklTEO223", 
+    "is_func": true, 
+    "is_official_func": false, 
+    "p_trigger_id": null, 
+    "trigger_id": 1487093949, 
+    "trigger_name": "获取poi关卡信息", 
+    "valid": true, 
+    "var_data": [
+        {
+            "INTEGER": {
+                "poi_id": 0
+            }
+        }, 
+        {
+            "poi_id": 0
+        }, 
+        [
+            "poi_id"
+        ]
+    ]
+}

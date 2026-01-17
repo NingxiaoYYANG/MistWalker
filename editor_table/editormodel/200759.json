@@ -1,0 +1,39 @@
+{
+    "describe": 635107030, 
+    "editor_res": false, 
+    "key": 200759, 
+    "map_name": "h70", 
+    "model_id": 503016, 
+    "name": 105052729, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Monster", 
+            "code_Modern", 
+            "code_Doomsday", 
+            "code_Slender", 
+            "code_Zombie", 
+            "code_Brown", 
+            "P7(\u672b\u4e16\u751f\u5b58\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/200759", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_Role,code_Monster", 
+    "rigidbody_offset": [
+        0.0, 
+        1.4209, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_200759"
+}

@@ -1,0 +1,129 @@
+{
+    "action": [
+        {
+            "action_type": "CALL_TRIGGER_FUNC", 
+            "args_list": [
+                {
+                    "arg_type": 100177, 
+                    "args_list": [
+                        {
+                            "arg_type": 100025, 
+                            "args_list": [], 
+                            "sub_type": "TRIGGER_PLAYER"
+                        }
+                    ], 
+                    "op_arg": [
+                        null
+                    ], 
+                    "op_arg_enable": [
+                        false
+                    ], 
+                    "sub_type": "ae634946945d11efa4435d0220359b40"
+                }
+            ], 
+            "bp": false, 
+            "call_rt_arg_idxes": [], 
+            "element_id": 1551822936000014, 
+            "enable": true
+        }
+    ], 
+    "call_enabled": true, 
+    "condition": [], 
+    "enabled": true, 
+    "event": [
+        {
+            "args_list": [
+                {
+                    "arg_type": 100070, 
+                    "args_list": [
+                        "9b2e1148-1577-49ee-ac15-6ddbe1853495"
+                    ], 
+                    "sub_type": 1
+                }
+            ], 
+            "element_id": 1551822936000002, 
+            "enable": true, 
+            "event_type": "TRIGGER_UI_EQUIP_SLOT_DRAG_EVENT"
+        }, 
+        {
+            "args_list": [
+                {
+                    "arg_type": 100070, 
+                    "args_list": [
+                        "3cb6e55d-2f31-41f3-a01f-45b6ffe7f31e"
+                    ], 
+                    "sub_type": 1
+                }
+            ], 
+            "element_id": 1551822936000022, 
+            "enable": true, 
+            "event_type": "TRIGGER_UI_EQUIP_SLOT_DRAG_EVENT"
+        }, 
+        {
+            "args_list": [
+                {
+                    "arg_type": 100070, 
+                    "args_list": [
+                        "17cfc3eb-19a5-483b-a3b9-c80c22aa0d2b"
+                    ], 
+                    "sub_type": 1
+                }
+            ], 
+            "element_id": 1551822936000027, 
+            "enable": true, 
+            "event_type": "TRIGGER_UI_EQUIP_SLOT_DRAG_EVENT"
+        }, 
+        {
+            "args_list": [
+                {
+                    "arg_type": 100070, 
+                    "args_list": [
+                        "84b7696e-fa8e-4c0e-bfec-6d3e5dcac5ab"
+                    ], 
+                    "sub_type": 1
+                }
+            ], 
+            "element_id": 1551822936000032, 
+            "enable": true, 
+            "event_type": "TRIGGER_UI_EQUIP_SLOT_DRAG_EVENT"
+        }, 
+        {
+            "args_list": [
+                {
+                    "arg_type": 100070, 
+                    "args_list": [
+                        "beded975-edee-4b4b-9fbb-83b943cfe7a0"
+                    ], 
+                    "sub_type": 1
+                }
+            ], 
+            "element_id": 1551822936000037, 
+            "enable": true, 
+            "event_type": "TRIGGER_UI_EQUIP_SLOT_DRAG_EVENT"
+        }, 
+        {
+            "args_list": [
+                {
+                    "arg_type": 100070, 
+                    "args_list": [
+                        "db33bf63-3fc9-43a9-bdfd-238491e6e731"
+                    ], 
+                    "sub_type": 1
+                }
+            ], 
+            "element_id": 1551822936000042, 
+            "enable": true, 
+            "event_type": "TRIGGER_UI_EQUIP_SLOT_DRAG_EVENT"
+        }
+    ], 
+    "group_id": 0, 
+    "p_trigger_id": null, 
+    "trigger_id": 1551822936, 
+    "trigger_name": "物品栏拖拽事件", 
+    "valid": true, 
+    "var_data": [
+        {}, 
+        {}, 
+        []
+    ]
+}

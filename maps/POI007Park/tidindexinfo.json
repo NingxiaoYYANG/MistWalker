@@ -1,0 +1,20 @@
+{
+    "-2087966533": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134279665, 
+        "prop_key": "name"
+    }, 
+    "-661256030": {
+        "editor_type": "editor_unit", 
+        "index_type": "object_editor", 
+        "item_key": 134234549, 
+        "prop_key": "name"
+    }, 
+    "-177994504": {
+        "editor_type": "editor_destructible", 
+        "index_type": "object_editor", 
+        "item_key": 134254442, 
+        "prop_key": "name"
+    }
+}

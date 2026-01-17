@@ -1,0 +1,77 @@
+{
+    "archive_drop_config": {}, 
+    "archive_slots": {
+        "1": {
+            "billboard_max_item_num": 0, 
+            "billboard_sort_type": 0, 
+            "desc": "POI level1\u89e3\u9501", 
+            "encrypt": true, 
+            "game_mode_limit": 0, 
+            "key": 1, 
+            "max_value_limit_type": 0, 
+            "name": "POI-1", 
+            "time_interval_limit": [], 
+            "type": 4, 
+            "value": "{}", 
+            "week_date_limit": []
+        }, 
+        "2": {
+            "billboard_max_item_num": 0, 
+            "billboard_sort_type": 0, 
+            "desc": "\u6210\u5c31\u8868", 
+            "encrypt": true, 
+            "game_mode_limit": 0, 
+            "key": 2, 
+            "max_value_limit_type": 0, 
+            "name": "achieve", 
+            "time_interval_limit": [], 
+            "type": 4, 
+            "value": "{}", 
+            "week_date_limit": []
+        }, 
+        "3": {
+            "billboard_max_item_num": 0, 
+            "billboard_sort_type": 0, 
+            "desc": "2", 
+            "encrypt": true, 
+            "game_mode_limit": 0, 
+            "key": 3, 
+            "max_value_limit_type": 0, 
+            "name": "test", 
+            "time_interval_limit": [], 
+            "type": 2, 
+            "value": 0, 
+            "week_date_limit": []
+        }, 
+        "4": {
+            "billboard_max_item_num": 0, 
+            "billboard_sort_type": 0, 
+            "desc": "build\u5b58\u6863", 
+            "encrypt": true, 
+            "game_mode_limit": 0, 
+            "key": 4, 
+            "max_value_limit_type": 0, 
+            "name": "buildachieve", 
+            "time_interval_limit": [], 
+            "type": 4, 
+            "value": "{}", 
+            "week_date_limit": []
+        }, 
+        "5": {
+            "billboard_max_item_num": 0, 
+            "billboard_sort_type": 0, 
+            "desc": "\u8fdb\u5ea6\u8bb0\u5f55\u8868", 
+            "encrypt": true, 
+            "game_mode_limit": 0, 
+            "key": 5, 
+            "max_value_limit_type": 0, 
+            "name": "poi_pass_count", 
+            "time_interval_limit": [], 
+            "type": 4, 
+            "value": "{}", 
+            "week_date_limit": []
+        }
+    }, 
+    "multi_keys_limit_config": {}, 
+    "open_archive_key": 0
+}

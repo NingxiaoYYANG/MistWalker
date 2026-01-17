@@ -1,0 +1,38 @@
+{
+    "describe": 941576241, 
+    "editor_res": false, 
+    "key": 102020, 
+    "map_name": "H52\u975e\u4eba\u5b66\u56ed", 
+    "model_id": 102020, 
+    "name": 1245506840, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Modern", 
+            "code_Urban", 
+            "code_White", 
+            "code_Paper", 
+            "code_Trunk", 
+            "P10(Q\u7248\u90fd\u5e02\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/102020", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Prop,code_box", 
+    "rigidbody_offset": [
+        0.0, 
+        0.64, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.2, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_102020"
+}

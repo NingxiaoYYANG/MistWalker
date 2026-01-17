@@ -1,0 +1,220 @@
+{
+    "1024": {}, 
+    "2048": {}, 
+    "4096": {}, 
+    "8192": {}, 
+    "32768": {
+        "9999": {
+            "camera_dist": 30.0, 
+            "far": 1000.0, 
+            "focus_max_dist": 400.0, 
+            "focus_min_dist": 10.0, 
+            "focus_x": 0.0, 
+            "focus_y": 0.0, 
+            "focus_z": 0.0, 
+            "fov": 35.0, 
+            "fov_disabled": true, 
+            "id": 9999, 
+            "is_origin_cam": true, 
+            "is_ortho": false, 
+            "name": "\u521d\u59cb\u955c\u5934", 
+            "ortho_scale": 1, 
+            "pitch": 0.9773843811168246, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "roll": 0.0, 
+            "set_camera_conf_realtime": null, 
+            "type": 32768, 
+            "yaw": 0.0
+        }
+    }, 
+    "65536": {}, 
+    "131072": {
+        "10001": {
+            "auto_on_terrain": false, 
+            "id": 10001, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568627450981, 
+                    0.5411764705882353, 
+                    0.403921568627451
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 100.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 1.5, 
+            "name": "\u70b9\u5149\u6e90", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -10, 
+                        2266628096
+                    ], 
+                    [
+                        0, 
+                        2576980380
+                    ], 
+                    [
+                        0, 
+                        540163776
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }
+    }, 
+    "262144": {
+        "10002": {
+            "auto_on_terrain": false, 
+            "id": 10002, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    1.0, 
+                    1.0, 
+                    1.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 2105.34, 
+            "light_out_angle": 79.0, 
+            "light_range": 8.0211, 
+            "name": "\u805a\u5149\u706f", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    3105452588
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -2, 
+                        3417268224
+                    ], 
+                    [
+                        2, 
+                        4080218933
+                    ], 
+                    [
+                        0, 
+                        2750427136
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    1, 
+                    1453809015
+                ]
+            }, 
+            "type": 262144, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    -2, 
+                    3310612641
+                ]
+            }
+        }, 
+        "10004": {
+            "auto_on_terrain": false, 
+            "id": 10004, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    1.0, 
+                    1.0, 
+                    1.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 2105.34, 
+            "light_out_angle": 79.0, 
+            "light_range": 8.0211, 
+            "name": "\u805a\u5149\u706f", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    3105452588
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -2, 
+                        1267896320
+                    ], 
+                    [
+                        2, 
+                        3607772530
+                    ], 
+                    [
+                        0, 
+                        2755948544
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    1, 
+                    1453809015
+                ]
+            }, 
+            "type": 262144, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    -3, 
+                    2748078626
+                ]
+            }
+        }
+    }, 
+    "1048576": {}, 
+    "2097152": {}, 
+    "4194304": {}, 
+    "134217728": {}
+}

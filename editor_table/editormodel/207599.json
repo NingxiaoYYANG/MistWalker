@@ -1,0 +1,38 @@
+{
+    "describe": -95107758, 
+    "editor_res": false, 
+    "key": 207599, 
+    "map_name": "dm9", 
+    "model_id": 557603, 
+    "name": -1336670758, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "\u5199\u5b9e", 
+            "\u73b0\u4ee3", 
+            "\u6b66\u5668", 
+            "\u67aa\u68b0", 
+            "\u9ed1\u8272", 
+            "P17(\u90fd\u5e02\u672b\u4e16\u7cfb\u5217)"
+        ]
+    }, 
+    "pickbound": {
+        "__tuple__": true, 
+        "items": [
+            0.8, 
+            0.2
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/207599", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_Role,code_Weapon", 
+    "select_effect_scale": 0.8, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_207599"
+}

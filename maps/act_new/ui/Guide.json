@@ -1,0 +1,1321 @@
+{
+    "adapt_mode": 1, 
+    "anim_data": {
+        "0ba33a2b-6ed6-457b-8751-425b5ef01b4b": {
+            "anim_name": "\u65b0\u5efa\u65f6\u95f4\u8f74", 
+            "dt": [
+                {
+                    "dt": [
+                        {
+                            "dt": {
+                                "0": {
+                                    "val": [
+                                        49.375, 
+                                        35.46296296296296, 
+                                        948.0, 
+                                        383.0
+                                    ]
+                                }, 
+                                "10": {
+                                    "val": [
+                                        49.375, 
+                                        35.46296296296296, 
+                                        948.0, 
+                                        383.0
+                                    ]
+                                }
+                            }, 
+                            "tp": 1
+                        }, 
+                        {
+                            "dt": {
+                                "0": {
+                                    "val": [
+                                        1500.0, 
+                                        32.0
+                                    ]
+                                }
+                            }, 
+                            "tp": 9
+                        }, 
+                        {
+                            "dt": {
+                                "0": {
+                                    "val": 0
+                                }
+                            }, 
+                            "tp": 3
+                        }, 
+                        {
+                            "dt": {
+                                "0": {
+                                    "val": 1.0
+                                }
+                            }, 
+                            "tp": 4
+                        }, 
+                        {
+                            "dt": {
+                                "0": {
+                                    "val": [
+                                        1, 
+                                        1
+                                    ]
+                                }
+                            }, 
+                            "tp": 2
+                        }, 
+                        {
+                            "dt": {
+                                "0": {
+                                    "val": true
+                                }
+                            }, 
+                            "tp": 5
+                        }
+                    ], 
+                    "enabled": true, 
+                    "name": "01bf9e07-be6e-4e23-a5ed-a6cca9531051"
+                }
+            ], 
+            "event_data": {}, 
+            "f_rt": 30, 
+            "group": "panel_1", 
+            "lp": false, 
+            "max_frame": 100, 
+            "play_mode": 0
+        }
+    }, 
+    "auto_create": true, 
+    "children": [
+        {
+            "children": [
+                {
+                    "adapter_option": [
+                        true, 
+                        true, 
+                        true, 
+                        true, 
+                        -225.5, 
+                        -43.5, 
+                        759.54, 
+                        -910.46
+                    ], 
+                    "border": true, 
+                    "children": [], 
+                    "event_list": [], 
+                    "font": {
+                        "__tuple__": true, 
+                        "items": [
+                            "HKXinZongYiW7", 
+                            22
+                        ]
+                    }, 
+                    "font_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            254, 
+                            254, 
+                            254, 
+                            255
+                        ]
+                    }, 
+                    "label_effect": {
+                        "__tuple__": true, 
+                        "items": [
+                            false, 
+                            false, 
+                            false, 
+                            false, 
+                            true, 
+                            false
+                        ]
+                    }, 
+                    "line_space": {
+                        "__tuple__": true, 
+                        "items": [
+                            20.0, 
+                            0.0
+                        ]
+                    }, 
+                    "name": "\u4ea4\u4e92\u5185\u5bb9", 
+                    "open_adapter": true, 
+                    "over_pattern": true, 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            885.0, 
+                            141.0, 
+                            885.0, 
+                            141.0, 
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            250.92, 
+                            369.0
+                        ]
+                    }, 
+                    "text": {
+                        "__tuple__": true, 
+                        "items": [
+                            "\u79fb\u52a8 \n\u4f7f\u7528\u7269\u54c1/\u653b\u51fb \n\u75be\u901f\u5954\u8dd1 \n\u4ea4\u4e92 \n\u4e22\u5f03 \n\u88c5\u586b\u5f39\u836f \n\u79d1\u6280\u7ec4\u4ef6\u80cc\u5305 \n\n", 
+                            false
+                        ]
+                    }, 
+                    "text_border_width": 1, 
+                    "type": 3, 
+                    "typewriter_effect": 1, 
+                    "typewriter_space": 0.03, 
+                    "uid": "b82bda48-851a-4547-b11e-1ecc839bfce2"
+                }, 
+                {
+                    "adapter_option": [
+                        true, 
+                        true, 
+                        true, 
+                        true, 
+                        -202.52, 
+                        2.52, 
+                        809.68, 
+                        -1020.31
+                    ], 
+                    "bg_color": {
+                        "__tuple__": true, 
+                        "items": [
+                            255, 
+                            255, 
+                            255, 
+                            0
+                        ]
+                    }, 
+                    "cap_insets": {
+                        "__tuple__": true, 
+                        "items": [
+                            54.0, 
+                            58.0, 
+                            54.0, 
+                            58.0
+                        ]
+                    }, 
+                    "children": [
+                        {
+                            "children": [
+                                {
+                                    "cap_insets": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            6.0, 
+                                            6.0, 
+                                            6.0, 
+                                            6.0
+                                        ]
+                                    }, 
+                                    "children": [
+                                        {
+                                            "adapter_option": [
+                                                true, 
+                                                true, 
+                                                true, 
+                                                true, 
+                                                0.0, 
+                                                0.0, 
+                                                0.0, 
+                                                0.0
+                                            ], 
+                                            "alignment": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    2, 
+                                                    8
+                                                ]
+                                            }, 
+                                            "border": true, 
+                                            "children": [], 
+                                            "event_list": [], 
+                                            "font": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "HKWeiBeiW7", 
+                                                    15
+                                                ]
+                                            }, 
+                                            "label_effect": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    false, 
+                                                    false, 
+                                                    false, 
+                                                    false, 
+                                                    true, 
+                                                    false
+                                                ]
+                                            }, 
+                                            "name": "label_4", 
+                                            "open_adapter": true, 
+                                            "pos_data": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    9.0, 
+                                                    9.0, 
+                                                    50.0, 
+                                                    50.0, 
+                                                    0, 
+                                                    0
+                                                ]
+                                            }, 
+                                            "prefab_sub_key": null, 
+                                            "scene_ui_name": null, 
+                                            "size": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    18.0, 
+                                                    18.0
+                                                ]
+                                            }, 
+                                            "text": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "A", 
+                                                    false
+                                                ]
+                                            }, 
+                                            "text_border_width": 1, 
+                                            "type": 3, 
+                                            "uid": "eec71a6e-b1e7-4d00-8c2a-7138dfa4a53c"
+                                        }
+                                    ], 
+                                    "event_list": [], 
+                                    "image": 133811, 
+                                    "name": "A", 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            -15.0, 
+                                            5.0, 
+                                            -50.0, 
+                                            16.6667, 
+                                            1, 
+                                            1
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            18.0, 
+                                            18.0
+                                        ]
+                                    }, 
+                                    "type": 4, 
+                                    "uid": "4f41f546-9dd3-4e7c-a7be-b72b280ef304"
+                                }, 
+                                {
+                                    "cap_insets": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            6.0, 
+                                            6.0, 
+                                            6.0, 
+                                            6.0
+                                        ]
+                                    }, 
+                                    "children": [
+                                        {
+                                            "adapter_option": [
+                                                true, 
+                                                true, 
+                                                true, 
+                                                true, 
+                                                0.0, 
+                                                0.0, 
+                                                0.0, 
+                                                0.0
+                                            ], 
+                                            "alignment": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    2, 
+                                                    8
+                                                ]
+                                            }, 
+                                            "border": true, 
+                                            "children": [], 
+                                            "event_list": [], 
+                                            "font": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "HKWeiBeiW7", 
+                                                    15
+                                                ]
+                                            }, 
+                                            "label_effect": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    false, 
+                                                    false, 
+                                                    false, 
+                                                    false, 
+                                                    true, 
+                                                    false
+                                                ]
+                                            }, 
+                                            "name": "label_4", 
+                                            "open_adapter": true, 
+                                            "pos_data": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    9.0, 
+                                                    9.0, 
+                                                    50.0, 
+                                                    50.0, 
+                                                    0, 
+                                                    0
+                                                ]
+                                            }, 
+                                            "prefab_sub_key": null, 
+                                            "scene_ui_name": null, 
+                                            "size": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    18.0, 
+                                                    18.0
+                                                ]
+                                            }, 
+                                            "text": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "S", 
+                                                    false
+                                                ]
+                                            }, 
+                                            "text_border_width": 1, 
+                                            "type": 3, 
+                                            "uid": "e5217571-3932-444c-8048-bef2156c0674"
+                                        }
+                                    ], 
+                                    "event_list": [], 
+                                    "image": 133811, 
+                                    "name": "A_1", 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            3.0, 
+                                            5.0, 
+                                            10.0, 
+                                            16.6667, 
+                                            1, 
+                                            1
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            18.0, 
+                                            18.0
+                                        ]
+                                    }, 
+                                    "type": 4, 
+                                    "uid": "cda5dcab-c133-44fb-bd57-a063bb5a66de"
+                                }, 
+                                {
+                                    "cap_insets": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            6.0, 
+                                            6.0, 
+                                            6.0, 
+                                            6.0
+                                        ]
+                                    }, 
+                                    "children": [
+                                        {
+                                            "adapter_option": [
+                                                true, 
+                                                true, 
+                                                true, 
+                                                true, 
+                                                0.0, 
+                                                0.0, 
+                                                0.0, 
+                                                0.0
+                                            ], 
+                                            "alignment": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    2, 
+                                                    8
+                                                ]
+                                            }, 
+                                            "border": true, 
+                                            "children": [], 
+                                            "event_list": [], 
+                                            "font": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "HKWeiBeiW7", 
+                                                    15
+                                                ]
+                                            }, 
+                                            "label_effect": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    false, 
+                                                    false, 
+                                                    false, 
+                                                    false, 
+                                                    true, 
+                                                    false
+                                                ]
+                                            }, 
+                                            "name": "label_4", 
+                                            "open_adapter": true, 
+                                            "pos_data": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    9.0, 
+                                                    9.0, 
+                                                    50.0, 
+                                                    50.0, 
+                                                    0, 
+                                                    0
+                                                ]
+                                            }, 
+                                            "prefab_sub_key": null, 
+                                            "scene_ui_name": null, 
+                                            "size": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    18.0, 
+                                                    18.0
+                                                ]
+                                            }, 
+                                            "text": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "D", 
+                                                    false
+                                                ]
+                                            }, 
+                                            "text_border_width": 1, 
+                                            "type": 3, 
+                                            "uid": "d1b9b1ee-737c-4b2f-b543-f5d2c3d87af7"
+                                        }
+                                    ], 
+                                    "event_list": [], 
+                                    "image": 133811, 
+                                    "name": "A_2", 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            21.0, 
+                                            5.0, 
+                                            70.0, 
+                                            16.6667, 
+                                            1, 
+                                            1
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            18.0, 
+                                            18.0
+                                        ]
+                                    }, 
+                                    "type": 4, 
+                                    "uid": "d9031032-a252-41d3-9619-333103c5456c"
+                                }, 
+                                {
+                                    "cap_insets": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            6.0, 
+                                            6.0, 
+                                            6.0, 
+                                            6.0
+                                        ]
+                                    }, 
+                                    "children": [
+                                        {
+                                            "adapter_option": [
+                                                true, 
+                                                true, 
+                                                true, 
+                                                true, 
+                                                0.0, 
+                                                0.0, 
+                                                0.0, 
+                                                0.0
+                                            ], 
+                                            "alignment": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    2, 
+                                                    8
+                                                ]
+                                            }, 
+                                            "border": true, 
+                                            "children": [], 
+                                            "event_list": [], 
+                                            "font": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "HKWeiBeiW7", 
+                                                    15
+                                                ]
+                                            }, 
+                                            "label_effect": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    false, 
+                                                    false, 
+                                                    false, 
+                                                    false, 
+                                                    true, 
+                                                    false
+                                                ]
+                                            }, 
+                                            "name": "label_4", 
+                                            "open_adapter": true, 
+                                            "pos_data": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    9.0, 
+                                                    9.0, 
+                                                    50.0, 
+                                                    50.0, 
+                                                    0, 
+                                                    0
+                                                ]
+                                            }, 
+                                            "prefab_sub_key": null, 
+                                            "scene_ui_name": null, 
+                                            "size": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    18.0, 
+                                                    18.0
+                                                ]
+                                            }, 
+                                            "text": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "W", 
+                                                    false
+                                                ]
+                                            }, 
+                                            "text_border_width": 1, 
+                                            "type": 3, 
+                                            "uid": "0dabfa1d-9749-4f21-b393-c77c39db6c98"
+                                        }
+                                    ], 
+                                    "event_list": [], 
+                                    "image": 133811, 
+                                    "name": "A_3", 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            3.0, 
+                                            21.0, 
+                                            10.0, 
+                                            70.0, 
+                                            1, 
+                                            1
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            18.0, 
+                                            18.0
+                                        ]
+                                    }, 
+                                    "type": 4, 
+                                    "uid": "f9e2c717-99cb-4cf6-8906-9e71807e89c4"
+                                }
+                            ], 
+                            "event_list": [], 
+                            "name": "layout_2", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    166.1721, 
+                                    158.5713, 
+                                    53.4952, 
+                                    52.8571, 
+                                    0, 
+                                    0
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    30.0, 
+                                    30.0
+                                ]
+                            }, 
+                            "type": 7, 
+                            "uid": "9a4da163-197f-41d9-af4c-2c4662048a53"
+                        }, 
+                        {
+                            "cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    10.0, 
+                                    10.0, 
+                                    10.0, 
+                                    10.0
+                                ]
+                            }, 
+                            "children": [], 
+                            "event_list": [], 
+                            "image": 904686, 
+                            "name": "\u4f7f\u7528/\u653b\u51fb", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    155.315, 
+                                    285.0, 
+                                    50.0, 
+                                    95.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    30.0, 
+                                    30.0
+                                ]
+                            }, 
+                            "type": 4, 
+                            "uid": "4c24c3fc-0410-4d09-abda-06fb805b4618"
+                        }, 
+                        {
+                            "cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    6.0, 
+                                    6.0, 
+                                    6.0, 
+                                    6.0
+                                ]
+                            }, 
+                            "children": [
+                                {
+                                    "adapter_option": [
+                                        true, 
+                                        true, 
+                                        true, 
+                                        true, 
+                                        0.0, 
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    "alignment": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            2, 
+                                            8
+                                        ]
+                                    }, 
+                                    "border": true, 
+                                    "children": [], 
+                                    "event_list": [], 
+                                    "font": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            "HKWeiBeiW7", 
+                                            24
+                                        ]
+                                    }, 
+                                    "label_effect": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            false, 
+                                            false, 
+                                            false, 
+                                            false, 
+                                            true, 
+                                            false
+                                        ]
+                                    }, 
+                                    "name": "label_4", 
+                                    "open_adapter": true, 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            40.0, 
+                                            15.0, 
+                                            50.0, 
+                                            50.0, 
+                                            0, 
+                                            0
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            80.0, 
+                                            30.0
+                                        ]
+                                    }, 
+                                    "text": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            "shift", 
+                                            false
+                                        ]
+                                    }, 
+                                    "text_border_width": 1, 
+                                    "type": 3, 
+                                    "uid": "d9685754-0542-420f-8576-7d8888d6dea1"
+                                }
+                            ], 
+                            "event_list": [], 
+                            "image": 133811, 
+                            "name": "\u52a0\u901f", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    155.315, 
+                                    150.0, 
+                                    50.0, 
+                                    50.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    80.0, 
+                                    30.0
+                                ]
+                            }, 
+                            "type": 4, 
+                            "uid": "ecc740f1-76b2-4c30-84d5-ece1787d59ce"
+                        }, 
+                        {
+                            "cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    6.0, 
+                                    6.0, 
+                                    6.0, 
+                                    6.0
+                                ]
+                            }, 
+                            "children": [
+                                {
+                                    "adapter_option": [
+                                        true, 
+                                        true, 
+                                        true, 
+                                        true, 
+                                        0.0, 
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    "alignment": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            2, 
+                                            8
+                                        ]
+                                    }, 
+                                    "border": true, 
+                                    "children": [], 
+                                    "event_list": [], 
+                                    "font": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            "HKWeiBeiW7", 
+                                            24
+                                        ]
+                                    }, 
+                                    "label_effect": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            false, 
+                                            false, 
+                                            false, 
+                                            false, 
+                                            true, 
+                                            false
+                                        ]
+                                    }, 
+                                    "name": "label_4", 
+                                    "open_adapter": true, 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            15.0, 
+                                            15.0, 
+                                            50.0, 
+                                            50.0, 
+                                            0, 
+                                            0
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            30.0, 
+                                            30.0
+                                        ]
+                                    }, 
+                                    "text": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            "F", 
+                                            false
+                                        ]
+                                    }, 
+                                    "text_border_width": 1, 
+                                    "type": 3, 
+                                    "uid": "3b5be1d9-f343-43cf-8802-68ea5f51deec"
+                                }
+                            ], 
+                            "event_list": [], 
+                            "image": 133811, 
+                            "name": "\u4ea4\u4e92", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    155.315, 
+                                    150.0, 
+                                    50.0, 
+                                    50.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    30.0, 
+                                    30.0
+                                ]
+                            }, 
+                            "type": 4, 
+                            "uid": "c1ecb563-1bc7-46b3-8e1d-7baaa239a122"
+                        }, 
+                        {
+                            "cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    6.0, 
+                                    6.0, 
+                                    6.0, 
+                                    6.0
+                                ]
+                            }, 
+                            "children": [
+                                {
+                                    "adapter_option": [
+                                        true, 
+                                        true, 
+                                        true, 
+                                        true, 
+                                        0.0, 
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    "alignment": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            2, 
+                                            8
+                                        ]
+                                    }, 
+                                    "border": true, 
+                                    "children": [], 
+                                    "event_list": [], 
+                                    "font": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            "HKWeiBeiW7", 
+                                            24
+                                        ]
+                                    }, 
+                                    "label_effect": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            false, 
+                                            false, 
+                                            false, 
+                                            false, 
+                                            true, 
+                                            false
+                                        ]
+                                    }, 
+                                    "name": "label_4", 
+                                    "open_adapter": true, 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            15.0, 
+                                            15.0, 
+                                            50.0, 
+                                            50.0, 
+                                            0, 
+                                            0
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            30.0, 
+                                            30.0
+                                        ]
+                                    }, 
+                                    "text": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            "G", 
+                                            false
+                                        ]
+                                    }, 
+                                    "text_border_width": 1, 
+                                    "type": 3, 
+                                    "uid": "032dd471-fef9-4eec-8817-e83b4de27518"
+                                }
+                            ], 
+                            "event_list": [], 
+                            "image": 133811, 
+                            "name": "\u4e22\u5f03", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    155.315, 
+                                    150.0, 
+                                    50.0, 
+                                    50.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    30.0, 
+                                    30.0
+                                ]
+                            }, 
+                            "type": 4, 
+                            "uid": "4debc607-7222-4969-8d8e-231796931e8f"
+                        }, 
+                        {
+                            "cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    6.0, 
+                                    6.0, 
+                                    6.0, 
+                                    6.0
+                                ]
+                            }, 
+                            "children": [
+                                {
+                                    "adapter_option": [
+                                        true, 
+                                        true, 
+                                        true, 
+                                        true, 
+                                        0.0, 
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    "alignment": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            2, 
+                                            8
+                                        ]
+                                    }, 
+                                    "border": true, 
+                                    "children": [], 
+                                    "event_list": [], 
+                                    "font": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            "HKWeiBeiW7", 
+                                            24
+                                        ]
+                                    }, 
+                                    "label_effect": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            false, 
+                                            false, 
+                                            false, 
+                                            false, 
+                                            true, 
+                                            false
+                                        ]
+                                    }, 
+                                    "name": "label_4", 
+                                    "open_adapter": true, 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            15.0, 
+                                            15.0, 
+                                            50.0, 
+                                            50.0, 
+                                            0, 
+                                            0
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            30.0, 
+                                            30.0
+                                        ]
+                                    }, 
+                                    "text": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            "R", 
+                                            false
+                                        ]
+                                    }, 
+                                    "text_border_width": 1, 
+                                    "type": 3, 
+                                    "uid": "f8ac3ca2-3a6c-417a-b669-4b3e23c11db2"
+                                }
+                            ], 
+                            "event_list": [], 
+                            "image": 133811, 
+                            "name": "\u88c5\u586b\u5f39\u836f", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    155.315, 
+                                    150.0, 
+                                    50.0, 
+                                    50.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    30.0, 
+                                    30.0
+                                ]
+                            }, 
+                            "type": 4, 
+                            "uid": "f89f45e1-0e92-417e-9f9f-445e41f64507"
+                        }, 
+                        {
+                            "cap_insets": {
+                                "__tuple__": true, 
+                                "items": [
+                                    6.0, 
+                                    6.0, 
+                                    6.0, 
+                                    6.0
+                                ]
+                            }, 
+                            "children": [
+                                {
+                                    "adapter_option": [
+                                        true, 
+                                        true, 
+                                        true, 
+                                        true, 
+                                        0.0, 
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    "alignment": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            2, 
+                                            8
+                                        ]
+                                    }, 
+                                    "border": true, 
+                                    "children": [], 
+                                    "event_list": [], 
+                                    "font": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            "HKWeiBeiW7", 
+                                            24
+                                        ]
+                                    }, 
+                                    "label_effect": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            false, 
+                                            false, 
+                                            false, 
+                                            false, 
+                                            true, 
+                                            false
+                                        ]
+                                    }, 
+                                    "name": "label_4", 
+                                    "open_adapter": true, 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            15.0, 
+                                            15.0, 
+                                            50.0, 
+                                            50.0, 
+                                            0, 
+                                            0
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            30.0, 
+                                            30.0
+                                        ]
+                                    }, 
+                                    "text": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            "B", 
+                                            false
+                                        ]
+                                    }, 
+                                    "text_border_width": 1, 
+                                    "type": 3, 
+                                    "uid": "d124c6c5-33ea-45cf-b030-dc6df815ee8e"
+                                }
+                            ], 
+                            "event_list": [], 
+                            "image": 133811, 
+                            "name": "\u6253\u5f00\u80cc\u5305", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    155.315, 
+                                    150.0, 
+                                    50.0, 
+                                    50.0, 
+                                    1, 
+                                    1
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    30.0, 
+                                    30.0
+                                ]
+                            }, 
+                            "type": 4, 
+                            "uid": "e9f29f72-0d6b-4df5-8fe6-536f53f67daf"
+                        }
+                    ], 
+                    "event_list": [], 
+                    "layout_type": 1, 
+                    "margin": 12.0, 
+                    "name": "\u4ea4\u4e92\u64cd\u4f5c", 
+                    "open_adapter": true, 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            964.995, 
+                            152.52, 
+                            964.995, 
+                            152.52, 
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            310.63, 
+                            300.0
+                        ]
+                    }, 
+                    "type": 10, 
+                    "uid": "e399a16f-54a8-4f63-b210-5f2a9d0b848a"
+                }
+            ], 
+            "event_list": [], 
+            "name": "\u603b\u63a7\u4ef6", 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    960.0, 
+                    486.0, 
+                    50.0, 
+                    45.0, 
+                    0, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "type": 7, 
+            "uid": "75ec9a82-f7eb-4149-a473-39a170cbc61b"
+        }
+    ], 
+    "name": "Guide", 
+    "opacity": 1.0, 
+    "script_name": "", 
+    "type": 2, 
+    "ui_anims": [
+        "0ba33a2b-6ed6-457b-8751-425b5ef01b4b"
+    ], 
+    "uid": "panel_1", 
+    "visible": false, 
+    "zorder": 400
+}

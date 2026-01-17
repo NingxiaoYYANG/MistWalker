@@ -1,0 +1,413 @@
+{
+    "b": [
+        {
+            "__tuple__": true, 
+            "items": [
+                "mp_rec", 
+                {
+                    "default": 1.0, 
+                    "desc": "code_explorer_unit_mp_rec", 
+                    "maximun": 1000000000.0, 
+                    "minimun": -1000000000.0
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "pene_phy_ratio", 
+                {
+                    "default": 0.0, 
+                    "desc": "code_explorer_unit_pene_phy_ratio", 
+                    "maximun": 100.0, 
+                    "minimun": 0.0
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "dodge_rate", 
+                {
+                    "default": 0.0, 
+                    "desc": "code_explorer_unit_dodge_rate", 
+                    "maximun": 1000000000.0, 
+                    "minimun": -1000000000.0
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "pene_phy", 
+                {
+                    "default": 0.0, 
+                    "desc": "code_explorer_unit_pene_phy", 
+                    "maximun": 1000000000.0, 
+                    "minimun": 0.0
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "attack_phy", 
+                {
+                    "default": 10.0, 
+                    "desc": "\u7269\u7406\u653b\u51fb\u529b", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0
+                }
+            ]
+        }
+    ], 
+    "c": [
+        {
+            "__tuple__": true, 
+            "items": [
+                "eKinApdNEe+zunOrK0Rl2d", 
+                {
+                    "default": 0.0, 
+                    "desc": "DMP\u5e78\u8fd0", 
+                    "desc_bit": 1, 
+                    "key": "eKinApdNEe+zunOrK0Rl2d", 
+                    "maximun": 100.0, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "s9g4I5ckEe+GhHOrK0Rl2S", 
+                {
+                    "default": 0.0, 
+                    "desc": "DMP\u51cf\u5c11\u8010\u529b\u6d88\u8017\u767e\u5206\u6bd4", 
+                    "desc_bit": 1, 
+                    "key": "s9g4I5ckEe+GhHOrK0Rl2S", 
+                    "maximun": 100.0, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "CZqawpgKEe+Yql-A4PTfCj", 
+                {
+                    "default": 10.0, 
+                    "desc": "DMP\u5b50\u5f39\u5269\u4f59\u6570", 
+                    "desc_bit": 1, 
+                    "key": "CZqawpgKEe+Yql-A4PTfCj", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "XmmCG5isEe+xOC2hCpG9a3", 
+                {
+                    "default": 10.0, 
+                    "desc": "DMP\u6700\u5927\u5b50\u5f39\u6570", 
+                    "desc_bit": 1, 
+                    "key": "XmmCG5isEe+xOC2hCpG9a3", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "-E0kEZisEe+rMS2hCpG9a+", 
+                {
+                    "default": 0.0, 
+                    "desc": "DMP\u5f85\u586b\u5145\u5b50\u5f39\u6570", 
+                    "desc_bit": 1, 
+                    "key": "-E0kEZisEe+rMS2hCpG9a+", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "va4Cg5m5Ee+JGXXmiGTsP-", 
+                {
+                    "default": 0.0, 
+                    "desc": "DMP\u8fd1\u6218\u653b\u51fb\u529b", 
+                    "desc_bit": 1, 
+                    "key": "va4Cg5m5Ee+JGXXmiGTsP-", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "xhAZcJm5Ee+J83XmiGTsPw", 
+                {
+                    "default": 0.0, 
+                    "desc": "DMP\u8fdc\u7a0b\u653b\u51fb\u529b", 
+                    "desc_bit": 1, 
+                    "key": "xhAZcJm5Ee+J83XmiGTsPw", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "VUAyrpm6Ee+bL3XmiGTsPz", 
+                {
+                    "default": 0.0, 
+                    "desc": "DMP\u8fd1\u6218\u771f\u5b9e\u4f24\u5bb3\u767e\u5206\u6bd4", 
+                    "desc_bit": 1, 
+                    "key": "VUAyrpm6Ee+bL3XmiGTsPz", 
+                    "maximun": 100.0, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "ZUyFT5m6Ee+niHXmiGTsP1", 
+                {
+                    "default": 0.0, 
+                    "desc": "DMP\u8fdc\u7a0b\u771f\u5b9e\u4f24\u5bb3\u767e\u5206\u6bd4", 
+                    "desc_bit": 1, 
+                    "key": "ZUyFT5m6Ee+niHXmiGTsP1", 
+                    "maximun": 100.0, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "kC5LHpm6Ee+H3HXmiGTsP9", 
+                {
+                    "default": 0.0, 
+                    "desc": "DMP\u901a\u7528\u771f\u5b9e\u4f24\u5bb3\u767e\u5206\u6bd4", 
+                    "desc_bit": 1, 
+                    "key": "kC5LHpm6Ee+H3HXmiGTsP9", 
+                    "maximun": 100.0, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "hRXt35qBEe+5uVlwdOEeKr", 
+                {
+                    "default": 100.0, 
+                    "desc": "DMP\u5b50\u5f39\u7f29\u653e(%)", 
+                    "desc_bit": 1, 
+                    "key": "hRXt35qBEe+5uVlwdOEeKr", 
+                    "maximun": 100.0, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "lwnuepqLEe+C9llwdOEeKv", 
+                {
+                    "default": 100.0, 
+                    "desc": "DMP\u5b50\u5f39\u5bbd\u5ea6(%)", 
+                    "desc_bit": 1, 
+                    "key": "lwnuepqLEe+C9llwdOEeKv", 
+                    "maximun": 100.0, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "qk9DwKXUEe+RlvWFZ5kcw6", 
+                {
+                    "default": 1.0, 
+                    "desc": "DMP\u4e0a\u5f39\u901f\u5ea6", 
+                    "desc_bit": 1, 
+                    "key": "qk9DwKXUEe+RlvWFZ5kcw6", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "SXNLG6wgEe+O90-QYKcTHf", 
+                {
+                    "default": 1.0, 
+                    "desc": "DMP\u996e\u98df\u6548\u7528\u7cfb\u6570", 
+                    "desc_bit": 1, 
+                    "key": "SXNLG6wgEe+O90-QYKcTHf", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "K78dzawlEe+Ji0-QYKcTHa", 
+                {
+                    "default": 1.0, 
+                    "desc": "DMP\u4f53\u578b", 
+                    "desc_bit": 1, 
+                    "key": "K78dzawlEe+Ji0-QYKcTHa", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "v-opSq4WEe+rp7sE42gho7", 
+                {
+                    "default": 0.0, 
+                    "desc": "DMP\u611f\u67d3\u503c\u767e\u5206\u6bd4", 
+                    "desc_bit": 1, 
+                    "key": "v-opSq4WEe+rp7sE42gho7", 
+                    "maximun": 100.0, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "qX3CHa-qEe+UPcmWzG148Z", 
+                {
+                    "default": 1.0, 
+                    "desc": "DMP\u989d\u5916\u5f39\u5939\u7cfb\u6570", 
+                    "desc_bit": 1, 
+                    "key": "qX3CHa-qEe+UPcmWzG148Z", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "NtlOWLNhEe+OQ5MMi7EuR0", 
+                {
+                    "default": 0.0, 
+                    "desc": "DMP\u5b50\u5f39\u504f\u79fb", 
+                    "desc_bit": 1, 
+                    "key": "NtlOWLNhEe+OQ5MMi7EuR0", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "442zhbNlEe+l45MMi7EuR3", 
+                {
+                    "default": 1.0, 
+                    "desc": "DMP\u53d1\u5c04\u5b50\u5f39\u6570", 
+                    "desc_bit": 1, 
+                    "key": "442zhbNlEe+l45MMi7EuR3", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "UK+IU8UPEe+cmp0GoZKMBZ", 
+                {
+                    "default": 200.0, 
+                    "desc": "DMP\u8fd1\u6218\u653b\u51fb\u8303\u56f4", 
+                    "desc_bit": 1, 
+                    "key": "UK+IU8UPEe+cmp0GoZKMBZ", 
+                    "maximun": 70000000000000, 
+                    "minimun": 0.0, 
+                    "type": "Fixed"
+                }
+            ]
+        }
+    ], 
+    "p": [
+        {
+            "__tuple__": true, 
+            "items": [
+                "strength", 
+                {
+                    "d": "\u529b\u91cf", 
+                    "k": "strength", 
+                    "m": []
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "agility", 
+                {
+                    "d": "\u654f\u6377", 
+                    "k": "agility", 
+                    "m": []
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "intelligence", 
+                {
+                    "d": "\u667a\u529b", 
+                    "k": "intelligence", 
+                    "m": []
+                }
+            ]
+        }, 
+        {
+            "__tuple__": true, 
+            "items": [
+                "main", 
+                {
+                    "d": "\u4e3b\u5c5e\u6027", 
+                    "k": "main", 
+                    "m": []
+                }
+            ]
+        }
+    ], 
+    "ps": 1
+}

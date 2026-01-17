@@ -1,0 +1,39 @@
+{
+    "describe": -1383509960, 
+    "editor_res": false, 
+    "key": 201046, 
+    "map_name": "h70t2", 
+    "model_id": 200157, 
+    "name": 1904765968, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Modern", 
+            "code_Doomsday", 
+            "code_FPS", 
+            "code_Furniture", 
+            "code_Wooden", 
+            "code_Yellow", 
+            "code_Stool", 
+            "P7(\u672b\u4e16\u751f\u5b58\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/201046", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Indoors,code_furniture,code_chair", 
+    "rigidbody_offset": [
+        0.0, 
+        0.40299999999999997, 
+        0.0
+    ], 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_201046"
+}

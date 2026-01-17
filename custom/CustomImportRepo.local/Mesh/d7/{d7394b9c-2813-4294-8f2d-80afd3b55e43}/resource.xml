@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<Version>8</Version>
+	<SRenderMeshData>
+		<Root>
+			<Sub/>
+			<Entity type="SRenderMeshData">
+				<VertexFormat count="4">
+					<Element index="0">P3F_N4B_T2F</Element>
+					<Element index="1">None</Element>
+					<Element index="2">W4B_I4B</Element>
+					<Element index="3">None</Element>
+				</VertexFormat>
+				<VertexCount>232104</VertexCount>
+				<IndexCount>1145754</IndexCount>
+				<StreamingMask>0</StreamingMask>
+				<PrimTopology>Tri_List</PrimTopology>
+				<KeepData>false</KeepData>
+				<BoundingVolume rawdata="AOBft8H//z54uT23trN0Psn//z4vg9U+yf9/Pw==">(-0.00001334398984909,0.49999812389588127,-0.00001130846074318,0.23896680027246475,0.49999836939755571,0.41701648735848251,0.99999673879511142)</BoundingVolume>
+				<BoundingBox rawdata="Nrd0vn7Ng7SrhNW+N7B0PsX/fz+0gdU+">(-0.23898014426231384,-0.00000024550167445,-0.41702779581922572,0.23895345628261566,0.99999649329343698,0.41700517889773936)</BoundingBox>
+				<Streams count="4">
+					<Element index="0">
+						<StreamSize>5570496</StreamSize>
+					</Element>
+					<Element index="1">
+						<StreamSize>0</StreamSize>
+					</Element>
+					<Element index="2">
+						<StreamSize>1856832</StreamSize>
+					</Element>
+					<Element index="3">
+						<StreamSize>0</StreamSize>
+					</Element>
+				</Streams>
+				<Indices>
+					<StreamSize>4583016</StreamSize>
+				</Indices>
+				<Groups count="1" ordered="true">
+					<Element index="0">
+						<StartIndex>0</StartIndex>
+						<IndicesCount>1145754</IndicesCount>
+						<StartVertex>0</StartVertex>
+						<VerticesCount>232104</VerticesCount>
+						<BoundingVolume rawdata="AOBft8H//z54uT23trN0Psn//z4vg9U+yf9/Pw==">(-0.00001334398984909,0.49999812389588127,-0.00001130846074318,0.23896680027246475,0.49999836939755571,0.41701648735848251,0.99999673879511142)</BoundingVolume>
+						<BoundingBox rawdata="Nrd0vn7Ng7SrhNW+N7B0PsX/fz+0gdU+">(-0.23898014426231384,-0.00000024550167445,-0.41702779581922572,0.23895345628261566,0.99999649329343698,0.41700517889773936)</BoundingBox>
+					</Element>
+				</Groups>
+			</Entity>
+		</Root>
+	</SRenderMeshData>
+</Resource>

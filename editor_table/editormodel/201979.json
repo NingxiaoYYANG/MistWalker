@@ -1,0 +1,38 @@
+{
+    "describe": 1680175880, 
+    "editor_res": false, 
+    "key": 201979, 
+    "map_name": "Festival", 
+    "model_id": 507527, 
+    "name": -1882018741, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Cartoon", 
+            "code_Magical", 
+            "code_Orange", 
+            "code_Wooden", 
+            "code_Broom", 
+            "P4(\u8282\u65e5\u5e86\u5178\u7cfb\u5217)"
+        ]
+    }, 
+    "pickbound": {
+        "__tuple__": true, 
+        "items": [
+            3.0, 
+            0.64
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/201979", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Prop", 
+    "select_effect_scale": 3.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "", 
+    "uid": "editor_model_201979"
+}

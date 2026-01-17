@@ -1,0 +1,938 @@
+[
+ {
+  "__tuple__": true, 
+  "items": [
+   9999, 
+   "\u521d\u59cb\u955c\u5934", 
+   32768
+  ]
+ }, 
+ {
+  "name": "\u5ba4\u5185\u6210\u8bbe", 
+  "key": "AXE5FcmoEe+PX6d0j-4HAG", 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     21, 
+     "\u4e2d\u4e16\u7eaa\u5e03\u6599\u9ec4\u8272\u5e10\u7bf7", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     28, 
+     "\u73b0\u4ee3\u9ec4\u8272\u5e03\u6599\u5e8a", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     31, 
+     "\u73b0\u4ee3\u9ec4\u8272\u91d1\u5c5e\u5e8a", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     34, 
+     "\u73b0\u4ee3\u9ec4\u8272\u5e03\u6599\u5e8a", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     35, 
+     "\u73b0\u4ee3\u84dd\u8272\u6728\u8d28\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     36, 
+     "\u73b0\u4ee3\u84dd\u8272\u6728\u8d28\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     38, 
+     "\u73b0\u4ee3\u7070\u8272\u91d1\u5c5e\u95e8", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     54, 
+     "\u73b0\u4ee3\u91d1\u5c5e\u767d\u8272\u7535\u8111", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     57, 
+     "\u73b0\u4ee3\u76ae\u8d28\u9ed1\u529e\u516c\u6905", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     39, 
+     "\u73b0\u4ee3\u7070\u8272\u91d1\u5c5e\u95e8", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     62, 
+     "\u73b0\u4ee3\u9ed1\u8272\u91d1\u5c5e\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     63, 
+     "\u73b0\u4ee3\u7070\u8272\u5851\u6599\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     64, 
+     "\u73b0\u4ee3\u9ec4\u8272\u6728\u8d28\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     65, 
+     "\u73b0\u4ee3\u9ec4\u8272\u6728\u8d28\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     66, 
+     "\u73b0\u4ee3\u9ec4\u8272\u7eb8\u8d28\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     67, 
+     "\u73b0\u4ee3\u9ec4\u8272\u7eb8\u8d28\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     68, 
+     "\u73b0\u4ee3\u7eff\u8272\u5851\u6599\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     70, 
+     "\u73b0\u4ee3\u7eff\u8272\u91d1\u5c5e\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     71, 
+     "\u73b0\u4ee3\u84dd\u8272\u91d1\u5c5e\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     73, 
+     "\u73b0\u4ee3\u84dd\u8272\u91d1\u5c5e\u95e8", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     75, 
+     "\u73b0\u4ee3\u767d\u8272\u5e03\u6599\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     76, 
+     "\u73b0\u4ee3\u7eff\u8272\u91d1\u5c5e\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     80, 
+     "\u68d5\u8272\u6b65\u67aa", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     81, 
+     "\u9ed1\u8272\u6563\u5f39\u67aa", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     82, 
+     "\u94f6\u8272\u624b\u67aa", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     83, 
+     "\u9ed1\u8272\u51b2\u950b\u67aa", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     110, 
+     "\u73b0\u4ee3\u9ec4\u8272\u7eb8\u8d28\u58c1\u753b", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     85, 
+     "\u73b0\u4ee3\u68d5\u8272\u6728\u8d28\u706b\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     90, 
+     "\u88c5\u9970\u9ec4\u8272\u7eb8\u8d28\u4e66", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     92, 
+     "\u73b0\u4ee3\u7eb8\u8d28\u9ec4\u8272\u7eb8\u7bb1", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     96, 
+     "\u98df\u7269\u9ec4\u8272\u9762\u5305", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     97, 
+     "\u73b0\u4ee3\u7ea2\u8272\u6728\u8d28\u7bad\u9776", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     111, 
+     "\u73b0\u4ee3\u84dd\u8272\u91d1\u5c5e\u67dc\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     114, 
+     "\u73b0\u4ee3\u76ae\u8d28\u7ea2\u8272\u6c99\u53d1", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     116, 
+     "\u73b0\u4ee3\u9ec4\u8272\u6728\u8d28\u67dc\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     91, 
+     "\u88c5\u9970\u9ec4\u8272\u7eb8\u8d28\u4e66", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     13, 
+     "\u73b0\u4ee3\u84dd\u8272\u5851\u6599\u5730\u7403\u4eea", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     14, 
+     "\u73b0\u4ee3\u68d5\u8272\u5e03\u6599\u5730\u6bef", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     19, 
+     "\u5efa\u7b51\u5730\u9762\u5e9f\u589f12", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     18, 
+     "\u5efa\u7b51\u5730\u9762\u5e9f\u589f11", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     23, 
+     "\u68d5\u8272\u91d1\u5c5e\u5200", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     24, 
+     "\u73b0\u4ee3\u7eff\u8272\u91d1\u5c5e\u8def\u6807", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     26, 
+     "\u767d\u8272\u77f3\u8d28\u8721\u70db", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     29, 
+     "\u73b0\u4ee3\u91d1\u5c5e\u767d\u8272\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     30, 
+     "\u73b0\u4ee3\u6728\u8d28\u7eff\u8272\u7bb1\u5b50", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     99, 
+     "\u73b0\u4ee3\u91d1\u5c5e\u9ed1\u6536\u97f3\u673a", 
+     16777216
+    ]
+   }
+  ], 
+  "btn_visible": false, 
+  "btn_lock": false
+ }, 
+ {
+  "name": "\u4e3b\u4f53\u5efa\u7b51", 
+  "key": "x+qQx8mnEe+iaad0j-4HAA", 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     1, 
+     "\u5efa\u7b51\u767d\u8272\u77f3\u8d28\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     2, 
+     "\u5efa\u7b51\u767d\u8272\u77f3\u8d28\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     3, 
+     "\u5efa\u7b51\u767d\u8272\u77f3\u8d28\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     4, 
+     "\u5efa\u7b51\u7070\u8272\u77f3\u8d28\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     5, 
+     "\u5efa\u7b51\u767d\u8272\u77f3\u8d28\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     6, 
+     "\u5efa\u7b51\u767d\u8272\u77f3\u8d28\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     7, 
+     "\u5efa\u7b51\u767d\u8272\u77f3\u8d28\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     8, 
+     "\u5efa\u7b51\u767d\u8272\u77f3\u8d28\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     9, 
+     "\u5efa\u7b51\u767d\u8272\u77f3\u8d28\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     10, 
+     "\u5efa\u7b51\u767d\u8272\u77f3\u8d28\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     11, 
+     "\u73b0\u4ee3\u5f69\u8272\u91d1\u5c5e\u56f4\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     12, 
+     "\u73b0\u4ee3\u5f69\u8272\u91d1\u5c5e\u56f4\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     16, 
+     "\u73b0\u4ee3\u7070\u8272\u94c1\u4e1d\u7f51\u56f4\u5899", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     17, 
+     "\u73b0\u4ee3\u7070\u8272\u94c1\u4e1d\u7f51\u56f4\u5899", 
+     16777216
+    ]
+   }
+  ], 
+  "btn_visible": false, 
+  "btn_lock": false
+ }, 
+ {
+  "name": "\u80cc\u666f", 
+  "key": "cVNUvsmoEe+ljad0j-4HAE", 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     41, 
+     "\u73b0\u4ee3\u5e03\u6599\u9ed1\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     43, 
+     "\u73b0\u4ee3\u91d1\u5c5e\u84dd\u5783\u573e\u7bb1", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     44, 
+     "\u88c5\u9970\u7eb8\u8d28\u7070\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     45, 
+     "\u88c5\u9970\u9ed1\u5851\u6599\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     46, 
+     "\u88c5\u9970\u767d\u73bb\u7483\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     47, 
+     "\u88c5\u9970\u7070\u5e03\u6599\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     48, 
+     "\u88c5\u9970\u7070\u77f3\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     49, 
+     "\u88c5\u9970\u7070\u7eb8\u8d28\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     50, 
+     "\u88c5\u9970\u7070\u77f3\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     51, 
+     "\u88c5\u9970\u7070\u7eb8\u8d28\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     52, 
+     "\u88c5\u9970\u7070\u77f3\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     60, 
+     "\u88c5\u9970\u7070\u77f3\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     40, 
+     "\u73b0\u4ee3\u5e03\u6599\u9ed1\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     10002, 
+     "\u5c40\u90e8\u96fe", 
+     1048576
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     10001, 
+     "\u805a\u5149\u706f", 
+     262144
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     93, 
+     "\u88c5\u9970\u7070\u7eb8\u8d28\u5783\u573e\u5806", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     61, 
+     "\u73b0\u4ee3\u8f7d\u5177\u767d\u8272\u6c7d\u8f66", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     37, 
+     "\u73b0\u4ee3\u77f3\u8d28\u767d\u8272\u697c\u623f", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     53, 
+     "\u5efa\u7b51\u77f3\u8d28\u9752\u8272\u5854\u697c", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     55, 
+     "\u4e2d\u4e16\u7eaa\u767d\u77f3\u5854\u697c", 
+     16777216
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     56, 
+     "\u6d77\u5e02\u8703\u697c", 
+     33554432
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     58, 
+     "\u6d77\u5e02\u8703\u697c", 
+     33554432
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     72, 
+     "\u9ec4\u8272\u706b\u7130Buff", 
+     33554432
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     74, 
+     "\u9ec4\u8272\u706b\u7130", 
+     33554432
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     77, 
+     "\u7070\u8272\u70df\u96fe", 
+     33554432
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     78, 
+     "\u7070\u8272\u70df\u96fe", 
+     33554432
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     79, 
+     "\u6a59\u8272\u70df\u96fe\u706b\u7130", 
+     33554432
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     84, 
+     "\u9ed1\u8272\u70df\u96fe", 
+     33554432
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     87, 
+     "\u9ed1\u8272\u70df\u96fe", 
+     33554432
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     89, 
+     "\u9ed1\u8272\u70df\u96fe", 
+     33554432
+    ]
+   }
+  ], 
+  "btn_visible": false, 
+  "btn_lock": false
+ }, 
+ {
+  "name": "\u529f\u80fd\u6307\u793a", 
+  "key": "AiPO28mpEe+miqd0j-4HAB", 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     10000, 
+     "\u5e8a\u5149\u6e90", 
+     131072
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     10005, 
+     "\u67aa\u68b0\u533a\u5149\u6e90", 
+     131072
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     10011, 
+     "\u70b9\u5149\u6e90", 
+     131072
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     10014, 
+     "\u6536\u97f3\u673a", 
+     131072
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     10008, 
+     "\u51fa\u53e3\u7eff\u706f", 
+     131072
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     10012, 
+     "\u70b9\u5149\u6e90", 
+     131072
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     1, 
+     "\u7537\u6027\u82f1\u96c4\u6a21\u677f", 
+     1
+    ]
+   }, 
+   {
+    "name": "\u7089\u706b", 
+    "key": "XuwYmcmIEe+fn8VwozDz+t", 
+    "group": [
+     {
+      "__tuple__": true, 
+      "items": [
+       86, 
+       "\u9ec4\u8272\u706b\u7130Buff", 
+       33554432
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       88, 
+       "\u9ec4\u8272\u706b\u7130", 
+       33554432
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       10006, 
+       "\u70b9\u5149\u6e90", 
+       131072
+      ]
+     }
+    ], 
+    "btn_visible": false, 
+    "btn_lock": false
+   }, 
+   {
+    "name": "\u4e27\u5c38\u56fe\u9274\u4e66\u672c", 
+    "key": "0IwdJ8maEe+QuKd0j-4HAN", 
+    "group": [
+     {
+      "__tuple__": true, 
+      "items": [
+       10010, 
+       "\u70b9\u5149\u6e90", 
+       131072
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       32, 
+       "\u9ec4\u8272\u706b\u7130", 
+       33554432
+      ]
+     }
+    ], 
+    "btn_visible": false, 
+    "btn_lock": false
+   }, 
+   {
+    "name": "\u7535\u8111", 
+    "key": "bOoNX8mMEe+-NcVwozDz+h", 
+    "group": [
+     {
+      "__tuple__": true, 
+      "items": [
+       69, 
+       "\u73b0\u4ee3\u767d\u8272\u7eb8\u8d28\u7bb1\u5b50", 
+       16777216
+      ]
+     }, 
+     {
+      "__tuple__": true, 
+      "items": [
+       10003, 
+       "\u70b9\u5149\u6e90", 
+       131072
+      ]
+     }
+    ], 
+    "btn_visible": false, 
+    "btn_lock": false
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     105, 
+     "\u84dd\u8272\u5706\u73af\u6307\u793a\u5668", 
+     33554432
+    ]
+   }
+  ], 
+  "btn_visible": false, 
+  "btn_lock": false
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   10015, 
+   "\u6392\u884c\u699c", 
+   131072
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   10013, 
+   "\u5145\u503c\u5165\u53e3", 
+   131072
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   98, 
+   "\u5c4f\u5e55\u4e0b\u96e8", 
+   33554432
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   101, 
+   "\u5c4f\u5e55\u4e0b\u96ea", 
+   33554432
+  ]
+ }
+]

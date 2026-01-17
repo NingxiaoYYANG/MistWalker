@@ -1,0 +1,35 @@
+{
+    "describe": -1870230100, 
+    "editor_res": false, 
+    "key": 200761, 
+    "map_name": "h70", 
+    "model_id": 260000, 
+    "name": 1228200871, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Modern", 
+            "P7(\u672b\u4e16\u751f\u5b58\u7cfb\u5217)"
+        ]
+    }, 
+    "pickbound": {
+        "__tuple__": true, 
+        "items": [
+            0.5, 
+            0.13
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/200761", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_Role,code_Weapon", 
+    "select_effect_scale": 0.5, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_200761"
+}

@@ -1,0 +1,35 @@
+{
+    "describe": 434544152, 
+    "editor_res": false, 
+    "key": 207782, 
+    "model_id": 554050, 
+    "name": -1636973671, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "\u5361\u901a", 
+            "\u6b66\u5668", 
+            "\u9a6c\u6876\u640b\u5b50", 
+            "\u7ea2\u8272", 
+            "P15(Q\u7248\u840c\u5ba0\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/207782", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_Role,code_Weapon", 
+    "rigidbody_offset": [
+        0.0, 
+        0.1816, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_207782"
+}

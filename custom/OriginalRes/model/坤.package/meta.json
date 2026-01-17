@@ -1,0 +1,24 @@
+{
+    "id": 134259196,
+    "materials": [
+        [
+            {
+                "name": "Common/Materials/BaseMaterials/M_PBR_Base",
+                "source_path": {}
+            }
+        ]
+    ],
+    "md5_file_list": [
+        "tripo_convert_5f3df943-012a-4bc2-b511-5af4164a0202.fbx"
+    ],
+    "modification_time": 3502838487.2024837,
+    "ori_res_type": "ori",
+    "physic": true,
+    "preview_icon": "thumbnail.png",
+    "res_type": "model",
+    "skeleton": "134259196\\base.skeleton",
+    "source_path": "tripo_convert_5f3df943-012a-4bc2-b511-5af4164a0202.fbx",
+    "static_import": true,
+    "version": 1,
+    "yaw": 0
+}

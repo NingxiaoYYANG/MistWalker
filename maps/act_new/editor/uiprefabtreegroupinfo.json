@@ -1,0 +1,48 @@
+[
+ {
+  "name": "code_ui_custom_panel_tree", 
+  "key": 2147483647, 
+  "group": [
+   {
+    "__tuple__": true, 
+    "items": [
+     "be46114d-ff92-4bd0-93cf-88efcbb42436", 
+     "\u8857\u673a\u8840\u6761"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "8a3e396e-ef6e-4b80-bb32-7cff2951a5c8", 
+     "\u80cc\u5305\u683c"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "b4c7f575-e262-409a-97d5-7730d1f50714", 
+     "\u4ed3\u5e93"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "3e0a8b0e-c421-4e15-b649-720f9d5af856", 
+     "\u6247\u5f62\u6d88\u8017\u54c1\u680f\u4f4d"
+    ]
+   }, 
+   {
+    "__tuple__": true, 
+    "items": [
+     "7b05a2cf-532e-48ac-ab3d-b90a63568246", 
+     "\u6210\u5c31\u63d0\u793a"
+    ]
+   }
+  ]
+ }, 
+ {
+  "name": "code_ui_preset_panel_tree", 
+  "key": 2147483646, 
+  "group": []
+ }
+]

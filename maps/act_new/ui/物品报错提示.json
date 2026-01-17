@@ -1,0 +1,86 @@
+{
+    "adapt_mode": 1, 
+    "anim_data": {}, 
+    "auto_create": true, 
+    "children": [
+        {
+            "children": [], 
+            "event_list": [
+                {
+                    "action_list": [
+                        {
+                            "anim_duration": 1.0, 
+                            "anim_id": null, 
+                            "anim_type": 4, 
+                            "comp": "b67e5163-dbfc-43f8-9a73-2a854c421f17", 
+                            "ease_type": 0, 
+                            "name": "Anim_1", 
+                            "open_timeline": true, 
+                            "type": 1
+                        }
+                    ], 
+                    "enabled": true, 
+                    "name": "\u521b\u5efa", 
+                    "not_wait_network": false, 
+                    "sound_id": null, 
+                    "type": -1
+                }
+            ], 
+            "font": {
+                "__tuple__": true, 
+                "items": [
+                    "HKXinZongYiW7", 
+                    20
+                ]
+            }, 
+            "font_color": {
+                "__tuple__": true, 
+                "items": [
+                    191, 
+                    4, 
+                    54, 
+                    255
+                ]
+            }, 
+            "name": "\u63d0\u793a", 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    960.0, 
+                    387.6422, 
+                    50.0, 
+                    35.8928, 
+                    1, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    426.0, 
+                    34.0
+                ]
+            }, 
+            "swallow_touches": true, 
+            "text": {
+                "__tuple__": true, 
+                "items": [
+                    "", 
+                    false
+                ]
+            }, 
+            "type": 3, 
+            "uid": "b67e5163-dbfc-43f8-9a73-2a854c421f17"
+        }
+    ], 
+    "name": "\u7269\u54c1\u62a5\u9519\u63d0\u793a", 
+    "opacity": 1.0, 
+    "script_name": "", 
+    "type": 2, 
+    "ui_anims": [], 
+    "uid": "5faa25b6-3853-48cd-af5b-b4828dadeabc", 
+    "visible": false, 
+    "zorder": 400
+}

@@ -1,0 +1,42 @@
+{
+    "describe": 207813398, 
+    "editor_res": false, 
+    "key": 206817, 
+    "map_name": "dm2_\u573a\u666f", 
+    "model_id": 555836, 
+    "name": -425891408, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "\u5361\u901a", 
+            "\u73b0\u4ee3", 
+            "\u90fd\u5e02", 
+            "\u573a\u666f", 
+            "\u9053\u5177", 
+            "\u529f\u80fd\u9053\u5177", 
+            "\u7ea2\u8272", 
+            "\u5851\u6599", 
+            "\u62f3\u5957", 
+            "P15(Q\u7248\u840c\u5ba0\u7cfb\u5217)"
+        ]
+    }, 
+    "pickbound": {
+        "__tuple__": true, 
+        "items": [
+            1.0, 
+            0.37
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/206817", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Prop", 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_206817"
+}

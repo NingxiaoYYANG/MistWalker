@@ -1,0 +1,55 @@
+{
+    "adapt_mode": 2, 
+    "anim_data": {}, 
+    "auto_create": true, 
+    "children": [
+        {
+            "adapter_option": [
+                true, 
+                false, 
+                true, 
+                false, 
+                0.1663, 
+                1008.1671, 
+                261.9998, 
+                1397.0002
+            ], 
+            "children": [], 
+            "event_list": [], 
+            "image": 903956, 
+            "name": "kk_logo", 
+            "open_adapter": true, 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    392.4998, 
+                    1044.0004, 
+                    20.4427, 
+                    96.6667, 
+                    1, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    261.0, 
+                    71.6667
+                ]
+            }, 
+            "type": 4, 
+            "uid": "812cfb14-5e0e-4607-8331-9110331a648e", 
+            "visible": false
+        }
+    ], 
+    "name": "LogoPanel", 
+    "opacity": 1.0, 
+    "script_name": "", 
+    "type": 2, 
+    "ui_anims": [], 
+    "uid": "f09f15f5-e2d0-441e-be6f-325a88472a01", 
+    "visible": true, 
+    "zorder": 400
+}

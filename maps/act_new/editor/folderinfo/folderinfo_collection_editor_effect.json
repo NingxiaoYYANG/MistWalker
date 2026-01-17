@@ -1,0 +1,36 @@
+{
+ "f": [
+  {
+   "__tuple__": true, 
+   "items": [
+    "", 
+    0, 
+    2147483645, 
+    "code_explorer_collection_root_folder_name"
+   ]
+  }
+ ], 
+ "d": {
+  "100809": {
+   "__tuple__": true, 
+   "items": [
+    2147483645, 
+    0
+   ]
+  }, 
+  "100811": {
+   "__tuple__": true, 
+   "items": [
+    2147483645, 
+    1
+   ]
+  }, 
+  "101231": {
+   "__tuple__": true, 
+   "items": [
+    2147483645, 
+    2
+   ]
+  }
+ }
+}

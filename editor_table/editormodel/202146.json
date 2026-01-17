@@ -1,0 +1,41 @@
+{
+    "describe": -2017774186, 
+    "editor_res": false, 
+    "key": 202146, 
+    "map_name": "Festival", 
+    "model_id": 508002, 
+    "name": -829041725, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Modern", 
+            "code_Doomsday", 
+            "code_Monster", 
+            "code_Mob", 
+            "code_Zombie", 
+            "code_Pig", 
+            "code_Halloween", 
+            "code_Black", 
+            "P4(\u8282\u65e5\u5e86\u5178\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/202146", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_Role,code_Monster", 
+    "rigidbody_offset": [
+        0.0, 
+        0.9450000000000001, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "", 
+    "uid": "editor_model_202146"
+}

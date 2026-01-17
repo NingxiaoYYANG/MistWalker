@@ -1,0 +1,537 @@
+{
+    "adapt_mode": 1, 
+    "anim_data": {}, 
+    "auto_create": true, 
+    "children": [
+        {
+            "adapter_option": [
+                true, 
+                true, 
+                true, 
+                true, 
+                402.975, 
+                416.025, 
+                530.4194, 
+                1089.5806
+            ], 
+            "anchor": {
+                "__tuple__": true, 
+                "items": [
+                    0.5059, 
+                    0.475
+                ]
+            }, 
+            "children": [
+                {
+                    "anchor": [
+                        0.0, 
+                        0.0
+                    ], 
+                    "bg_image": 134218572, 
+                    "cap_insets": [
+                        0, 
+                        100, 
+                        286, 
+                        358
+                    ], 
+                    "children": [
+                        {
+                            "adapter_option": [
+                                false, 
+                                false, 
+                                true, 
+                                true, 
+                                137.5625, 
+                                -48.4375, 
+                                0.0, 
+                                0.0
+                            ], 
+                            "children": [
+                                {
+                                    "adapter_option": [
+                                        true, 
+                                        false, 
+                                        true, 
+                                        false, 
+                                        10.0, 
+                                        105.875, 
+                                        10.0001, 
+                                        233.9999
+                                    ], 
+                                    "children": [
+                                        {
+                                            "adapter_option": [
+                                                true, 
+                                                true, 
+                                                true, 
+                                                true, 
+                                                0.0, 
+                                                0.0, 
+                                                0.0, 
+                                                0.0
+                                            ], 
+                                            "children": [], 
+                                            "event_list": [], 
+                                            "image": 134226696, 
+                                            "name": "frame", 
+                                            "open_adapter": true, 
+                                            "pos_data": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    28.0, 
+                                                    28.0, 
+                                                    50.0, 
+                                                    50.0, 
+                                                    1, 
+                                                    1
+                                                ]
+                                            }, 
+                                            "prefab_sub_key": null, 
+                                            "scene_ui_name": null, 
+                                            "size": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    56.0, 
+                                                    56.0
+                                                ]
+                                            }, 
+                                            "type": 4, 
+                                            "uid": "86d3b4dc-ca6b-41a8-a971-22c716f1d1d6"
+                                        }, 
+                                        {
+                                            "adapter_option": [
+                                                true, 
+                                                true, 
+                                                true, 
+                                                true, 
+                                                3.0, 
+                                                3.0, 
+                                                3.0, 
+                                                3.0
+                                            ], 
+                                            "cap_insets": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    42.0, 
+                                                    42.0, 
+                                                    42.0, 
+                                                    42.0
+                                                ]
+                                            }, 
+                                            "children": [], 
+                                            "event_list": [], 
+                                            "image": 999, 
+                                            "name": "icon", 
+                                            "open_adapter": true, 
+                                            "pos_data": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    28.0, 
+                                                    28.0, 
+                                                    50.0, 
+                                                    50.0, 
+                                                    1, 
+                                                    1
+                                                ]
+                                            }, 
+                                            "prefab_sub_key": null, 
+                                            "scene_ui_name": null, 
+                                            "size": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    50.0, 
+                                                    50.0
+                                                ]
+                                            }, 
+                                            "type": 4, 
+                                            "uid": "f7423ae8-a227-40ff-830a-85472dedb538"
+                                        }
+                                    ], 
+                                    "event_list": [], 
+                                    "mask_image": 999, 
+                                    "name": "avatar", 
+                                    "open_adapter": true, 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            38.0001, 
+                                            133.875, 
+                                            12.6667, 
+                                            77.8909, 
+                                            1, 
+                                            1
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            56.0, 
+                                            56.0
+                                        ]
+                                    }, 
+                                    "type": 7, 
+                                    "uid": "e6335588-aaaf-49bb-a8ce-8a3000f6a8fb"
+                                }, 
+                                {
+                                    "adapter_option": [
+                                        true, 
+                                        false, 
+                                        true, 
+                                        true, 
+                                        10.0, 
+                                        105.875, 
+                                        72.0, 
+                                        0.0
+                                    ], 
+                                    "children": [
+                                        {
+                                            "adapter_option": [
+                                                true, 
+                                                false, 
+                                                true, 
+                                                true, 
+                                                0.0, 
+                                                24.0, 
+                                                0.0, 
+                                                0.0
+                                            ], 
+                                            "children": [], 
+                                            "event_list": [], 
+                                            "font": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "HKXinZongYiW7", 
+                                                    20
+                                                ]
+                                            }, 
+                                            "font_color": [
+                                                255, 
+                                                218, 
+                                                161, 
+                                                255.0
+                                            ], 
+                                            "font_min_size": 16, 
+                                            "name": "title_TEXT", 
+                                            "open_adapter": true, 
+                                            "over_pattern": 2, 
+                                            "pos_data": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    114.0, 
+                                                    40.0, 
+                                                    50.0, 
+                                                    71.4286, 
+                                                    1, 
+                                                    1
+                                                ]
+                                            }, 
+                                            "prefab_sub_key": null, 
+                                            "scene_ui_name": null, 
+                                            "size": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    228.0, 
+                                                    32.0
+                                                ]
+                                            }, 
+                                            "text": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "", 
+                                                    false
+                                                ]
+                                            }, 
+                                            "type": 3, 
+                                            "uid": "6be6c920-cdbd-4374-92bb-8f2f9959f68d"
+                                        }, 
+                                        {
+                                            "adapter_option": [
+                                                true, 
+                                                false, 
+                                                true, 
+                                                true, 
+                                                28.8, 
+                                                -4.8, 
+                                                0.0, 
+                                                0.0
+                                            ], 
+                                            "children": [], 
+                                            "event_list": [], 
+                                            "font": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "HKXinZongYiW7", 
+                                                    18
+                                                ]
+                                            }, 
+                                            "font_color": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    31, 
+                                                    101, 
+                                                    158, 
+                                                    255
+                                                ]
+                                            }, 
+                                            "font_min_size": 16, 
+                                            "name": "\u7f81\u7eca", 
+                                            "open_adapter": true, 
+                                            "over_pattern": 2, 
+                                            "pos_data": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    114.0, 
+                                                    11.2, 
+                                                    50.0, 
+                                                    20.0, 
+                                                    1, 
+                                                    1
+                                                ]
+                                            }, 
+                                            "prefab_sub_key": null, 
+                                            "scene_ui_name": null, 
+                                            "size": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    228.0, 
+                                                    32.0
+                                                ]
+                                            }, 
+                                            "text": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "", 
+                                                    false
+                                                ]
+                                            }, 
+                                            "type": 3, 
+                                            "uid": "08f4dd1b-fb6a-46f5-95f7-21e80df5f651"
+                                        }, 
+                                        {
+                                            "adapter_option": [
+                                                true, 
+                                                true, 
+                                                true, 
+                                                true, 
+                                                75.4772, 
+                                                -94.0228, 
+                                                -31.25, 
+                                                53.25
+                                            ], 
+                                            "children": [
+                                                {
+                                                    "adapter_option": [
+                                                        false, 
+                                                        false, 
+                                                        true, 
+                                                        false, 
+                                                        19.8183, 
+                                                        34.7272, 
+                                                        -21.9999, 
+                                                        207.9999
+                                                    ], 
+                                                    "cap_insets": {
+                                                        "__tuple__": true, 
+                                                        "items": [
+                                                            42.0, 
+                                                            42.0, 
+                                                            42.0, 
+                                                            42.0
+                                                        ]
+                                                    }, 
+                                                    "children": [], 
+                                                    "event_list": [], 
+                                                    "image": 999, 
+                                                    "name": "icon", 
+                                                    "open_adapter": true, 
+                                                    "pos_data": {
+                                                        "__tuple__": true, 
+                                                        "items": [
+                                                            -11.9999, 
+                                                            44.7272, 
+                                                            -5.8252, 
+                                                            59.9999, 
+                                                            1, 
+                                                            1
+                                                        ]
+                                                    }, 
+                                                    "prefab_sub_key": null, 
+                                                    "scene_ui_name": null, 
+                                                    "size": {
+                                                        "__tuple__": true, 
+                                                        "items": [
+                                                            20.0, 
+                                                            20.0
+                                                        ]
+                                                    }, 
+                                                    "type": 4, 
+                                                    "uid": "d19c252b-12b1-4595-afe1-127be989951e"
+                                                }
+                                            ], 
+                                            "event_list": [], 
+                                            "font": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "HKXinZongYiW7", 
+                                                    18
+                                                ]
+                                            }, 
+                                            "font_min_size": 14, 
+                                            "name": "subtitle_TEXT", 
+                                            "open_adapter": true, 
+                                            "over_pattern": 2, 
+                                            "pos_data": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    71.75, 
+                                                    -56.75, 
+                                                    31.4693, 
+                                                    -101.3393, 
+                                                    1, 
+                                                    1
+                                                ]
+                                            }, 
+                                            "prefab_sub_key": null, 
+                                            "scene_ui_name": null, 
+                                            "size": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    206.0, 
+                                                    74.5455
+                                                ]
+                                            }, 
+                                            "text": {
+                                                "__tuple__": true, 
+                                                "items": [
+                                                    "", 
+                                                    false
+                                                ]
+                                            }, 
+                                            "type": 3, 
+                                            "uid": "8732b6f8-5bd1-4615-909e-af72d1ddbf16"
+                                        }
+                                    ], 
+                                    "event_list": [], 
+                                    "mask_image": 999, 
+                                    "name": "title", 
+                                    "open_adapter": true, 
+                                    "pos_data": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            186.0, 
+                                            133.875, 
+                                            62.0, 
+                                            77.8909, 
+                                            1, 
+                                            1
+                                        ]
+                                    }, 
+                                    "prefab_sub_key": null, 
+                                    "scene_ui_name": null, 
+                                    "size": {
+                                        "__tuple__": true, 
+                                        "items": [
+                                            228.0, 
+                                            56.0
+                                        ]
+                                    }, 
+                                    "type": 7, 
+                                    "uid": "0de25f4a-0b56-4bcb-b409-3138a98d98f6"
+                                }
+                            ], 
+                            "event_list": [], 
+                            "mask_image": 999, 
+                            "name": "basic", 
+                            "open_adapter": true, 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    150.0, 
+                                    37.5, 
+                                    50.0, 
+                                    14.3678, 
+                                    0, 
+                                    0
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    300.0, 
+                                    171.875
+                                ]
+                            }, 
+                            "type": 7, 
+                            "uid": "c15dc81e-62f1-4960-a79a-9cbfd5892ab9"
+                        }
+                    ], 
+                    "event_list": [], 
+                    "layout_type": 1, 
+                    "name": "shopTip", 
+                    "open_adapter": true, 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            0.0, 
+                            0.0, 
+                            0.0, 
+                            0.0, 
+                            1, 
+                            1
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            300.0, 
+                            261.0
+                        ]
+                    }, 
+                    "size_change_according_children": true, 
+                    "type": 10, 
+                    "uid": "e2c0142d-8fa6-453d-85fd-c64d308fbc79"
+                }
+            ], 
+            "event_list": [], 
+            "mask_image": 999, 
+            "name": "\u7269\u54c1\u8bf4\u660e", 
+            "open_adapter": true, 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    682.1894, 
+                    540.0, 
+                    35.5307, 
+                    50.0, 
+                    1, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    300.0, 
+                    261.0
+                ]
+            }, 
+            "type": 7, 
+            "uid": "ecd84705-2bbc-4783-883f-504bd644bf52"
+        }
+    ], 
+    "name": "\u7269\u54c1\u8bf4\u660e", 
+    "opacity": 1.0, 
+    "script_name": "", 
+    "type": 2, 
+    "ui_anims": [], 
+    "uid": "35274c25-43dc-428d-9e1c-0e4135e65b74", 
+    "visible": false, 
+    "zorder": 400
+}

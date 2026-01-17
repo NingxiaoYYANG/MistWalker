@@ -1,0 +1,281 @@
+{
+    "adapt_mode": 1, 
+    "anim_data": {}, 
+    "auto_create": true, 
+    "children": [
+        {
+            "adapter_option": [
+                false, 
+                false, 
+                false, 
+                false, 
+                -20.9506, 
+                -17.4816, 
+                -7.5911, 
+                -4.5976
+            ], 
+            "anchor": {
+                "__tuple__": true, 
+                "items": [
+                    0.4889, 
+                    0.4852
+                ]
+            }, 
+            "cap_insets": {
+                "__tuple__": true, 
+                "items": [
+                    469.0, 
+                    264.0, 
+                    469.0, 
+                    264.0
+                ]
+            }, 
+            "children": [
+                {
+                    "alignment": {
+                        "__tuple__": true, 
+                        "items": [
+                            2, 
+                            8
+                        ]
+                    }, 
+                    "children": [], 
+                    "event_list": [], 
+                    "font": {
+                        "__tuple__": true, 
+                        "items": [
+                            "MSYH", 
+                            39
+                        ]
+                    }, 
+                    "name": "loading...", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            967.9995, 
+                            116.0004, 
+                            50.0986, 
+                            10.3717, 
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            718.1818, 
+                            100.0
+                        ]
+                    }, 
+                    "text": {
+                        "__tuple__": true, 
+                        "items": [
+                            "\u6b63\u5728\u52a0\u8f7d\u5730\u5f62...", 
+                            false
+                        ]
+                    }, 
+                    "type": 3, 
+                    "uid": "be4b60c0-8f5c-4e06-be14-4f227c1e33d0"
+                }, 
+                {
+                    "children": [
+                        {
+                            "children": [], 
+                            "event_list": [], 
+                            "font": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "MSYH", 
+                                    32
+                                ]
+                            }, 
+                            "name": "tip_title", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    134.9996, 
+                                    50.0, 
+                                    15.5226, 
+                                    50.0, 
+                                    0, 
+                                    0
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    269.697, 
+                                    100.0
+                                ]
+                            }, 
+                            "text": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "\u5c0f\u8d34\u58eb\uff1a", 
+                                    false
+                                ]
+                            }, 
+                            "type": 3, 
+                            "uid": "0a2e891a-a33d-40bb-a271-1b1ff70ead6b"
+                        }, 
+                        {
+                            "anchor": {
+                                "__tuple__": true, 
+                                "items": [
+                                    0.0, 
+                                    0.5
+                                ]
+                            }, 
+                            "children": [], 
+                            "event_list": [], 
+                            "font": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "MSYH", 
+                                    28
+                                ]
+                            }, 
+                            "name": "tip_content", 
+                            "pos_data": {
+                                "__tuple__": true, 
+                                "items": [
+                                    114.5452, 
+                                    50.0, 
+                                    13.1707, 
+                                    50.0, 
+                                    0, 
+                                    0
+                                ]
+                            }, 
+                            "prefab_sub_key": null, 
+                            "scene_ui_name": null, 
+                            "size": {
+                                "__tuple__": true, 
+                                "items": [
+                                    894.2709, 
+                                    68.75
+                                ]
+                            }, 
+                            "text": {
+                                "__tuple__": true, 
+                                "items": [
+                                    "", 
+                                    false
+                                ]
+                            }, 
+                            "text_bind": {
+                                "__tuple__": true, 
+                                "items": [
+                                    2, 
+                                    "\u968f\u673a\u8d34\u58eb"
+                                ]
+                            }, 
+                            "type": 3, 
+                            "uid": "b2e328d9-9aab-4139-827c-fea5a5ceda29"
+                        }
+                    ], 
+                    "event_list": [], 
+                    "name": "tips", 
+                    "pos_data": {
+                        "__tuple__": true, 
+                        "items": [
+                            967.9995, 
+                            49.9995, 
+                            50.0986, 
+                            4.4705, 
+                            0, 
+                            0
+                        ]
+                    }, 
+                    "prefab_sub_key": null, 
+                    "scene_ui_name": null, 
+                    "size": {
+                        "__tuple__": true, 
+                        "items": [
+                            869.697, 
+                            100.0
+                        ]
+                    }, 
+                    "type": 7, 
+                    "uid": "9ea58140-baca-445d-9a55-287ea9586332"
+                }
+            ], 
+            "event_list": [], 
+            "image": 134272469, 
+            "name": "bg", 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    937.056, 
+                    525.1817, 
+                    48.805, 
+                    48.6279, 
+                    0, 
+                    0
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    1932.1887, 
+                    1118.4322
+                ]
+            }, 
+            "type": 4, 
+            "uid": "e45d71e0-a979-4c32-94ee-ae79a343fd41"
+        }, 
+        {
+            "adapter_option": [
+                true, 
+                false, 
+                true, 
+                false, 
+                0.1662, 
+                1008.167, 
+                -0.5006, 
+                1659.5006
+            ], 
+            "children": [], 
+            "event_list": [], 
+            "image": 903956, 
+            "name": "kk_logo", 
+            "open_adapter": true, 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    129.9994, 
+                    1044.0004, 
+                    6.7708, 
+                    96.6667, 
+                    1, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    261.0, 
+                    71.6667
+                ]
+            }, 
+            "type": 4, 
+            "uid": "c7cebcf1-a1d6-4c4f-a334-c76adfa2cf12"
+        }
+    ], 
+    "name": "fake_loading", 
+    "opacity": 1.0, 
+    "script_name": "", 
+    "type": 2, 
+    "ui_anims": [], 
+    "uid": "9e278a95-d028-40c1-9b14-545bc005f006", 
+    "visible": true, 
+    "zorder": 500
+}

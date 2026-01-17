@@ -1,0 +1,34 @@
+{
+    "describe": -1321407167, 
+    "editor_res": false, 
+    "key": 202135, 
+    "map_name": "Festival", 
+    "model_id": 507684, 
+    "name": -91026208, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Cartoon", 
+            "code_Yellow", 
+            "code_Roast chicken", 
+            "P4(\u8282\u65e5\u5e86\u5178\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/202135", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Prop,code_Food,code_Meat", 
+    "rigidbody_offset": [
+        0.0, 
+        0.3225, 
+        0.0
+    ], 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "", 
+    "uid": "editor_model_202135"
+}

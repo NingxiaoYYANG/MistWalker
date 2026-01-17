@@ -1,0 +1,40 @@
+{
+    "describe": 1884896620, 
+    "editor_res": false, 
+    "key": 200982, 
+    "map_name": "h70t2", 
+    "model_id": 220314, 
+    "name": -1225296763, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Modern", 
+            "code_Doomsday", 
+            "code_FPS", 
+            "code_Buildings", 
+            "code_Building components", 
+            "code_Metal", 
+            "code_Grey", 
+            "code_Door", 
+            "P7(\u672b\u4e16\u751f\u5b58\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/200982", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Building,code_Building part", 
+    "rigidbody_offset": [
+        0.0, 
+        0.5750000000000001, 
+        0.0
+    ], 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_200982"
+}

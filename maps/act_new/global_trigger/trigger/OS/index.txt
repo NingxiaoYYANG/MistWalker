@@ -1,0 +1,12 @@
+{
+    "Attack & Use Item.json": 2, 
+    "Collect.json": 5, 
+    "Drop.json": 6, 
+    "Esc.json": 8, 
+    "Move.json": 0, 
+    "MoveUpdate.json": 1, 
+    "Reload.json": 9, 
+    "Rotate.json": 7, 
+    "SideAttack.json": 3, 
+    "Sprint.json": 4
+}

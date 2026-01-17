@@ -1,0 +1,39 @@
+{
+    "describe": -832652409, 
+    "editor_res": false, 
+    "key": 207854, 
+    "model_id": 557684, 
+    "name": 1356159616, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "\u5199\u5b9e", 
+            "\u6b66\u5668", 
+            "\u73b0\u4ee3\u6b66\u5668", 
+            "\u4e2d\u4e16\u7eaa", 
+            "\u624b\u67aa", 
+            "\u91d1\u8272", 
+            "\u9ed1\u8272", 
+            "P17(\u90fd\u5e02\u672b\u4e16\u7cfb\u5217)"
+        ]
+    }, 
+    "pickbound": {
+        "__tuple__": true, 
+        "items": [
+            0.5, 
+            0.22
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/207854", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_Role,code_Weapon", 
+    "select_effect_scale": 0.5, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_207854"
+}

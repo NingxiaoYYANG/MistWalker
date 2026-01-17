@@ -1,0 +1,129 @@
+{
+    "_custom_": true, 
+    "_ref_": 11116, 
+    "attached_ability": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "attached_agility": 0.0, 
+    "attached_critical_chance": 0.0, 
+    "attached_dodge_rate": 0.0, 
+    "attached_hit_rate": 0.0, 
+    "attached_hp_max": 0.0, 
+    "attached_hp_rec": 0.0, 
+    "attached_intelligence": 0.0, 
+    "attached_passive_abilities": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "attached_pene_mag": 0.0, 
+    "attached_pene_phy": 0.0, 
+    "attached_strength": 0.0, 
+    "auto_use": false, 
+    "base_color_mod": 1, 
+    "base_tint_color": {
+        "__tuple__": true, 
+        "items": [
+            255, 
+            255, 
+            255, 
+            0.5
+        ]
+    }, 
+    "body_size": 0.8, 
+    "buy_res_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "cd_type": "", 
+    "click_name_pick_up": false, 
+    "compose_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "cur_charge": 0, 
+    "cur_stack": 1, 
+    "delete_on_discard": false, 
+    "desc": -1772983976, 
+    "description": -1772983976, 
+    "disable_overlapping": false, 
+    "discard_enable": true, 
+    "discard_when_dead": true, 
+    "drop_stay_time": 9999, 
+    "effect_list": {}, 
+    "fresnel_color": {
+        "__tuple__": true, 
+        "items": [
+            255, 
+            255, 
+            255, 
+            0.5
+        ]
+    }, 
+    "fresnel_emissive_color_strength": 1, 
+    "fresnel_exp": 10, 
+    "hp_max": 100, 
+    "icon": 134280509, 
+    "init_stock": 5, 
+    "item_billboard_type": 1, 
+    "key": 11116, 
+    "kv": {}, 
+    "level": 1, 
+    "material_alpha": 0.8, 
+    "material_change": 19, 
+    "material_color": [
+        80, 
+        80, 
+        155
+    ], 
+    "material_color_intensity": 0.8, 
+    "max_stock": 5, 
+    "maximum_charging": 5, 
+    "maximum_stacking": 999, 
+    "model": 201315, 
+    "model_opacity": 1, 
+    "name": -2071039772, 
+    "name_margin": {
+        "__tuple__": true, 
+        "items": [
+            0, 
+            0, 
+            0, 
+            0
+        ]
+    }, 
+    "name_not_occlusion": false, 
+    "precondition_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "preview_name_click_range": false, 
+    "refresh_interval": 1, 
+    "sale_enable": true, 
+    "sell_res_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "sound_event_list": [
+        [
+            "ITEM_USE_EVENT", 
+            10001007, 
+            11
+        ]
+    ], 
+    "stack_type": 2, 
+    "start_rft": 1, 
+    "suffix": "111116", 
+    "tags": {
+        "__tuple__": true, 
+        "items": [
+            "\u6d88\u8017\u54c1", 
+            "\u4efb\u52a1\u6d88\u8017\u54c1"
+        ]
+    }, 
+    "uid": "11116", 
+    "use_base_tint_color": false, 
+    "use_consume": 0, 
+    "use_fresnel": false, 
+    "use_virtual_light": false
+}

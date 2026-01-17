@@ -1,0 +1,45 @@
+{
+    "describe": -797884321, 
+    "editor_res": false, 
+    "key": 204826, 
+    "map_name": "S2", 
+    "model_id": 210722, 
+    "name": -1518536617, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Magical", 
+            "code_Middle ages", 
+            "code_White", 
+            "code_Metal", 
+            "code_Key", 
+            "P2(\u897f\u65b9\u9057\u8ff9\u7cfb\u5217)"
+        ]
+    }, 
+    "pickbound": {
+        "__tuple__": true, 
+        "items": [
+            0.5, 
+            0.06
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/204826", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_identify": "all", 
+    "res_type": "code_model_Scene,code_Prop,code_Functional props", 
+    "rigidbody_offset": [
+        0.0, 
+        0.03, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_204826"
+}
